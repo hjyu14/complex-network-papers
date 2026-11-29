@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T03:10:58.974299+00:00",
+  "generated_at": "2026-11-29T03:37:43.848423+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-11-28",
-  "window_days": 89,
+  "window_end": "2026-11-29",
+  "window_days": 90,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
   "reading_notes_sha256": "3253528b720cf2c9e50dc48b529e252bafa53f17b99da7b089dcdbccd658ac6d",
-  "author_metadata_sha256": "e65d3f955306ba4b2e3ae76c039f491d44b83c22ab488c310586bfbac1ffcd40",
+  "author_metadata_sha256": "955cd45b726ed7ceb406f1b265bf6486be540a7485976eb322c13509c9fbd88b",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -3992,6 +3992,50 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-11-28-to-29-01",
+      "config_sha256": "613850342ec1e07d0339f9c20fb5723a5cec4980d091c027328c80912e5082da",
+      "window_start": "2026-11-28",
+      "window_end": "2026-11-29",
+      "rule_sha256": "cac1c41f37909204ea5caf82ce4dbb7a19d111e155f25e412bc45a240ea38e30",
+      "screening_log_sha256": "adb12f3e5b6e6ea3f082c29c0d934312b089f31fb19a1ba26f5cdcd66247079a",
+      "candidate_sha256": "8c0f6801796f623db68bfd65c47e1ce8d42c3c313c69f14b4657f38617ce3f79",
+      "author_metadata_sha256": "621a8aab6a778c51d3b4ca2dafe107cb8f1b6d3c55ea1da10ef0658b0cf76fdc",
+      "run_manifest_sha256": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-11-28-to-29-01",
+          "files": {
+            "candidates.json": "8c0f6801796f623db68bfd65c47e1ce8d42c3c313c69f14b4657f38617ce3f79",
+            "coverage.json": "fe20a1d9dadb74a84a964abd20a2c12c1ec5af49992118389e68f808980a711b",
+            "collection-log.jsonl": "5659b776356b9e442e62fcc4da78389a33881e642e7d07ce5601bea4a1ef5c6c",
+            "screening-log.jsonl": "901f29b3537a0df5344301191c7ad959f7bdad80878811bac742c6df40c892a8",
+            "inputs/manifest.json": "99fbc1c5957e1391a743eb4d98aa727be4c7e2292382c6184433cae2e45831ee",
+            "inputs/sources.json": "8edb93fb4845838361d0011e18acecc204fd2b3319cde04c2d3790c166659576",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "8c0f6801796f623db68bfd65c47e1ce8d42c3c313c69f14b4657f38617ce3f79",
+          "rule_sha256": "cac1c41f37909204ea5caf82ce4dbb7a19d111e155f25e412bc45a240ea38e30",
+          "screening_log_sha256": "adb12f3e5b6e6ea3f082c29c0d934312b089f31fb19a1ba26f5cdcd66247079a"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "621a8aab6a778c51d3b4ca2dafe107cb8f1b6d3c55ea1da10ef0658b0cf76fdc",
+          "audit": {
+            "path": "reports/runs/2026-11-28-to-29-01/screening-log.jsonl",
+            "sha256": "901f29b3537a0df5344301191c7ad959f7bdad80878811bac742c6df40c892a8"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "3245797b2a813df2c836ce0b39847cbf7806e17e5c332a8ffa968b61b119d0ce"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
   "author_available_count": 390,
@@ -4704,6 +4748,15 @@
           "publisher_verified_inventory_count": 8,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "Nature",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -5235,13 +5288,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2456,
-      "publisher_verified_inventory_count": 2448,
+      "candidate_count": 2468,
+      "publisher_verified_inventory_count": 2460,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5755,6 +5817,15 @@
           "journal": "NC",
           "candidate_count": 21,
           "publisher_verified_inventory_count": 21,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "NC",
+          "candidate_count": 12,
+          "publisher_verified_inventory_count": 12,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -6279,6 +6350,15 @@
           "publisher_verified_inventory_count": 4,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "NMI",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -6796,6 +6876,15 @@
         {
           "window_start": "2026-11-27",
           "window_end": "2026-11-28",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
           "journal": "NCS",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -7323,6 +7412,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "PRX",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -7840,6 +7938,15 @@
         {
           "window_start": "2026-11-27",
           "window_end": "2026-11-28",
+          "journal": "PRL",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
           "journal": "PRL",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -8367,6 +8474,15 @@
           "publisher_verified_inventory_count": 42,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -8889,13 +9005,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "PNAS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "CP",
-      "candidate_count": 131,
-      "publisher_verified_inventory_count": 131,
+      "candidate_count": 132,
+      "publisher_verified_inventory_count": 132,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9411,13 +9536,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "CP",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 508,
-      "publisher_verified_inventory_count": 508,
+      "candidate_count": 511,
+      "publisher_verified_inventory_count": 511,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9931,6 +10065,15 @@
           "journal": "PRResearch",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "PRResearch",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -10450,6 +10593,15 @@
         {
           "window_start": "2026-11-27",
           "window_end": "2026-11-28",
+          "journal": "PRE",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
           "journal": "PRE",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -10977,6 +11129,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "Chaos",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -11454,13 +11615,22 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-28",
+          "window_end": "2026-11-29",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 9254,
+  "candidate_count": 9270,
   "screening_counts": {
-    "excluded": 8862,
+    "excluded": 8878,
     "core": 339,
     "transferable_application": 51,
     "aps_accepted_awaiting_publication": 2,
@@ -11471,13 +11641,10 @@
   "published_count": 336,
   "accepted_count": 54,
   "latest_update": {
-    "run": "reports/runs/2026-11-27-to-28-01",
-    "reviewed_at": "2026-11-28T03:03:16.864378+00:00",
-    "newly_included_count": 2,
-    "newly_included_dois": [
-      "10.1038/s41467-026-79822-w",
-      "10.1126/sciadv.aej2249"
-    ],
+    "run": "reports/runs/2026-11-28-to-29-01",
+    "reviewed_at": "2026-11-29T03:30:29.331277+00:00",
+    "newly_included_count": 0,
+    "newly_included_dois": [],
     "accepted_to_published_count": 0,
     "accepted_to_published_dois": [],
     "aps_accepted_awaiting_publication_dois": [
@@ -46101,9 +46268,168 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "bbe3c22901f90e758fe0dc73610abbdb65858f4b21375c900cf1e3d7141dd7c8"
+    },
+    {
+      "current_run": "reports/runs/2026-11-28-to-29-01",
+      "candidate_sha256": "8c0f6801796f623db68bfd65c47e1ce8d42c3c313c69f14b4657f38617ce3f79",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c"
+      },
+      "counts": {
+        "in_window": 16,
+        "newly_reviewed": 16,
+        "historically_reviewed": 0,
+        "state_updates": 0,
+        "categories": {
+          "excluded": 16
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "c8774e410319d20f58d03230cc01d795c37d755e2797c31f30dcee8144212ba8"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1103/ywrq-rpzh",
+      "recommended_on": "2026-11-29",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-11-24-to-25-01",
+      "publication_sha256": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+      "assessment_sha256": "8e93c02d89e658b7942716005f821344bb308d2aec951c83965b02d250c1a3a6",
+      "input_sha256": "32efaa9aed337b930dd46ad8ad19e44e870d44523a66fa446917ef3e4dcd0598",
+      "evidence_sha256": "23fbd867579c34bb772542dc9a3ba3ec3358091c9f1c41aa77595ab3ced056f4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-11-29T03:24:39.284306+00:00",
+      "question": {
+        "en": "What is the least total edge weight needed to reach a specified diffusion timescale on an existing network?",
+        "zh": "要让现有网络的扩散达到指定时间尺度，至少需要增加多少边权，又该加在哪些边上？"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "en": "Check whether the target is feasible",
+            "zh": "先判断目标能否达到"
+          },
+          "text": {
+            "en": "Figure 1 and Appendix A use the quotient graph formed by contracting the adjustable edges to determine the limiting speedup. This gives a way to test target feasibility before solving the allocation problem.",
+            "zh": "图 1 和附录 A 把可调边收缩为商图，由此得到加权所能逼近的时间尺度下界。这个检查可以放在求最优分配之前。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Look for cooperation and reversal",
+            "zh": "观察边权何时分摊、排序何时反转"
+          },
+          "text": {
+            "en": "Figures 2 and 3 show how the correlation between two adjustable edges can favor sharing the added weight. In the same graph, tightening the target changes which edge receives the larger increment.",
+            "zh": "图 2 和图 3 用同一张图展示了两种变化：边之间的谱相关可以让分摊权重更省，而更严格的时间目标可以改变应优先加权的边。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Benchmark the all-edge heuristic",
+            "zh": "用凸优化衡量启发式代价"
+          },
+          "text": {
+            "en": "The Fiedler-vector heuristic comes close to the semidefinite optimum on the karate club example. Appendix D reports a larger gap on the tested scale-free graphs, giving readers a concrete benchmark to repeat on their own data.",
+            "zh": "基于 Fiedler 向量的启发式在空手道俱乐部网络上接近半定规划最优值，在附录 D 测试的无标度网络上差距更明显。读者可以用同样的比较检查自己的图。"
+          }
+        }
+      ],
+      "audience": {
+        "en": "Readers studying spectral graph theory, network diffusion, or targeted reinforcement under a weight budget.",
+        "zh": "适合研究谱图理论、网络扩散或预算约束下定向增强网络的读者。"
+      },
+      "reading_caveat": {
+        "en": "Read the 11-page publisher version. The model assumes linear diffusion on a known, connected undirected graph and allows nonnegative increments to existing edges. The exact two-edge formula uses a generic nonsingular case. The all-edge procedure is a heuristic, with accuracy assessed on the authors' examples.",
+        "zh": "已阅读 11 页出版方正式版。模型采用已知、连通无向图上的线性扩散，对现有边施加非负权重增量。两边闭式解使用一般非奇异情形。全边分配使用启发式，精度来自论文算例。"
+      },
+      "reading_comment": {
+        "en": [
+          "Read Figures 2 and 3 together to connect edge correlation, shared allocation and the change in edge priority. Then compare Figure 4 with Appendix D before applying the all-edge algorithm to a different graph."
+        ],
+        "zh": [
+          "建议把图 2 和图 3 对照起来，理解边间相关性如何影响是否分摊边权，以及目标改变时优先边为何会切换。再把图 4 的结果与附录 D 的误差比较一起看。"
+        ]
+      },
+      "fulltext_review": {
+        "doi": "10.1103/ywrq-rpzh",
+        "title": "Optimal weight allocation for steering network dynamics to a target timescale",
+        "sha256": "a0958a07c258ca92a7f3206c71fa07c017b1b0a53c8b991dd3826076e8f3d86b",
+        "version": "Publisher Version of Record, Physical Review Research 8, 043193 (2026)",
+        "source_url": "https://journals.aps.org/prresearch/pdf/10.1103/ywrq-rpzh",
+        "source_kind": "publisher_fulltext",
+        "pages": 11,
+        "read_scope": "Main version of record pages 1–11, including the model, optimization, allocation modes, simulations, Appendices A–D, captions and references. Figures 2, 4 and 5 inspected visually. Numerical examples and external code were not independently reproduced.",
+        "reviewed_at": "2026-11-29T03:24:39.284306+00:00"
+      }
+    },
     {
       "doi": "10.1038/s41467-026-79822-w",
       "recommended_on": "2026-11-28",
@@ -54346,6 +54672,82 @@
       "publication_sha256": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c"
     },
     {
+      "doi": "10.1103/ywrq-rpzh",
+      "recommended_on": "2026-11-29",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-11-24-to-25-01",
+      "publication_sha256": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+      "assessment_sha256": "8e93c02d89e658b7942716005f821344bb308d2aec951c83965b02d250c1a3a6",
+      "input_sha256": "32efaa9aed337b930dd46ad8ad19e44e870d44523a66fa446917ef3e4dcd0598",
+      "evidence_sha256": "23fbd867579c34bb772542dc9a3ba3ec3358091c9f1c41aa77595ab3ced056f4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-11-29T03:24:39.284306+00:00",
+      "question": {
+        "en": "What is the least total edge weight needed to reach a specified diffusion timescale on an existing network?",
+        "zh": "要让现有网络的扩散达到指定时间尺度，至少需要增加多少边权，又该加在哪些边上？"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "en": "Check whether the target is feasible",
+            "zh": "先判断目标能否达到"
+          },
+          "text": {
+            "en": "Figure 1 and Appendix A use the quotient graph formed by contracting the adjustable edges to determine the limiting speedup. This gives a way to test target feasibility before solving the allocation problem.",
+            "zh": "图 1 和附录 A 把可调边收缩为商图，由此得到加权所能逼近的时间尺度下界。这个检查可以放在求最优分配之前。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Look for cooperation and reversal",
+            "zh": "观察边权何时分摊、排序何时反转"
+          },
+          "text": {
+            "en": "Figures 2 and 3 show how the correlation between two adjustable edges can favor sharing the added weight. In the same graph, tightening the target changes which edge receives the larger increment.",
+            "zh": "图 2 和图 3 用同一张图展示了两种变化：边之间的谱相关可以让分摊权重更省，而更严格的时间目标可以改变应优先加权的边。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Benchmark the all-edge heuristic",
+            "zh": "用凸优化衡量启发式代价"
+          },
+          "text": {
+            "en": "The Fiedler-vector heuristic comes close to the semidefinite optimum on the karate club example. Appendix D reports a larger gap on the tested scale-free graphs, giving readers a concrete benchmark to repeat on their own data.",
+            "zh": "基于 Fiedler 向量的启发式在空手道俱乐部网络上接近半定规划最优值，在附录 D 测试的无标度网络上差距更明显。读者可以用同样的比较检查自己的图。"
+          }
+        }
+      ],
+      "audience": {
+        "en": "Readers studying spectral graph theory, network diffusion, or targeted reinforcement under a weight budget.",
+        "zh": "适合研究谱图理论、网络扩散或预算约束下定向增强网络的读者。"
+      },
+      "reading_caveat": {
+        "en": "Read the 11-page publisher version. The model assumes linear diffusion on a known, connected undirected graph and allows nonnegative increments to existing edges. The exact two-edge formula uses a generic nonsingular case. The all-edge procedure is a heuristic, with accuracy assessed on the authors' examples.",
+        "zh": "已阅读 11 页出版方正式版。模型采用已知、连通无向图上的线性扩散，对现有边施加非负权重增量。两边闭式解使用一般非奇异情形。全边分配使用启发式，精度来自论文算例。"
+      },
+      "reading_comment": {
+        "en": [
+          "Read Figures 2 and 3 together to connect edge correlation, shared allocation and the change in edge priority. Then compare Figure 4 with Appendix D before applying the all-edge algorithm to a different graph."
+        ],
+        "zh": [
+          "建议把图 2 和图 3 对照起来，理解边间相关性如何影响是否分摊边权，以及目标改变时优先边为何会切换。再把图 4 的结果与附录 D 的误差比较一起看。"
+        ]
+      },
+      "fulltext_review": {
+        "doi": "10.1103/ywrq-rpzh",
+        "title": "Optimal weight allocation for steering network dynamics to a target timescale",
+        "sha256": "a0958a07c258ca92a7f3206c71fa07c017b1b0a53c8b991dd3826076e8f3d86b",
+        "version": "Publisher Version of Record, Physical Review Research 8, 043193 (2026)",
+        "source_url": "https://journals.aps.org/prresearch/pdf/10.1103/ywrq-rpzh",
+        "source_kind": "publisher_fulltext",
+        "pages": 11,
+        "read_scope": "Main version of record pages 1–11, including the model, optimization, allocation modes, simulations, Appendices A–D, captions and references. Figures 2, 4 and 5 inspected visually. Numerical examples and external code were not independently reproduced.",
+        "reviewed_at": "2026-11-29T03:24:39.284306+00:00"
+      }
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -54425,5 +54827,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "a818139b7e578804a758491ca537e1345353c15b03ab7055582e5d8cd440d270"
+  "daily_suggestions_sha256": "62770ae432ac155f7f900a00d5981b062f1c206673b565e189e7ce25a7f07988"
 }

@@ -4108,6 +4108,82 @@
         ]
       },
       "publication_sha256": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c"
+    },
+    {
+      "doi": "10.1103/ywrq-rpzh",
+      "recommended_on": "2026-11-29",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-11-24-to-25-01",
+      "publication_sha256": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+      "assessment_sha256": "8e93c02d89e658b7942716005f821344bb308d2aec951c83965b02d250c1a3a6",
+      "input_sha256": "32efaa9aed337b930dd46ad8ad19e44e870d44523a66fa446917ef3e4dcd0598",
+      "evidence_sha256": "23fbd867579c34bb772542dc9a3ba3ec3358091c9f1c41aa77595ab3ced056f4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-11-29T03:24:39.284306+00:00",
+      "question": {
+        "en": "What is the least total edge weight needed to reach a specified diffusion timescale on an existing network?",
+        "zh": "要让现有网络的扩散达到指定时间尺度，至少需要增加多少边权，又该加在哪些边上？"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "en": "Check whether the target is feasible",
+            "zh": "先判断目标能否达到"
+          },
+          "text": {
+            "en": "Figure 1 and Appendix A use the quotient graph formed by contracting the adjustable edges to determine the limiting speedup. This gives a way to test target feasibility before solving the allocation problem.",
+            "zh": "图 1 和附录 A 把可调边收缩为商图，由此得到加权所能逼近的时间尺度下界。这个检查可以放在求最优分配之前。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Look for cooperation and reversal",
+            "zh": "观察边权何时分摊、排序何时反转"
+          },
+          "text": {
+            "en": "Figures 2 and 3 show how the correlation between two adjustable edges can favor sharing the added weight. In the same graph, tightening the target changes which edge receives the larger increment.",
+            "zh": "图 2 和图 3 用同一张图展示了两种变化：边之间的谱相关可以让分摊权重更省，而更严格的时间目标可以改变应优先加权的边。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Benchmark the all-edge heuristic",
+            "zh": "用凸优化衡量启发式代价"
+          },
+          "text": {
+            "en": "The Fiedler-vector heuristic comes close to the semidefinite optimum on the karate club example. Appendix D reports a larger gap on the tested scale-free graphs, giving readers a concrete benchmark to repeat on their own data.",
+            "zh": "基于 Fiedler 向量的启发式在空手道俱乐部网络上接近半定规划最优值，在附录 D 测试的无标度网络上差距更明显。读者可以用同样的比较检查自己的图。"
+          }
+        }
+      ],
+      "audience": {
+        "en": "Readers studying spectral graph theory, network diffusion, or targeted reinforcement under a weight budget.",
+        "zh": "适合研究谱图理论、网络扩散或预算约束下定向增强网络的读者。"
+      },
+      "reading_caveat": {
+        "en": "Read the 11-page publisher version. The model assumes linear diffusion on a known, connected undirected graph and allows nonnegative increments to existing edges. The exact two-edge formula uses a generic nonsingular case. The all-edge procedure is a heuristic, with accuracy assessed on the authors' examples.",
+        "zh": "已阅读 11 页出版方正式版。模型采用已知、连通无向图上的线性扩散，对现有边施加非负权重增量。两边闭式解使用一般非奇异情形。全边分配使用启发式，精度来自论文算例。"
+      },
+      "reading_comment": {
+        "en": [
+          "Read Figures 2 and 3 together to connect edge correlation, shared allocation and the change in edge priority. Then compare Figure 4 with Appendix D before applying the all-edge algorithm to a different graph."
+        ],
+        "zh": [
+          "建议把图 2 和图 3 对照起来，理解边间相关性如何影响是否分摊边权，以及目标改变时优先边为何会切换。再把图 4 的结果与附录 D 的误差比较一起看。"
+        ]
+      },
+      "fulltext_review": {
+        "doi": "10.1103/ywrq-rpzh",
+        "title": "Optimal weight allocation for steering network dynamics to a target timescale",
+        "sha256": "a0958a07c258ca92a7f3206c71fa07c017b1b0a53c8b991dd3826076e8f3d86b",
+        "version": "Publisher Version of Record, Physical Review Research 8, 043193 (2026)",
+        "source_url": "https://journals.aps.org/prresearch/pdf/10.1103/ywrq-rpzh",
+        "source_kind": "publisher_fulltext",
+        "pages": 11,
+        "read_scope": "Main version of record pages 1–11, including the model, optimization, allocation modes, simulations, Appendices A–D, captions and references. Figures 2, 4 and 5 inspected visually. Numerical examples and external code were not independently reproduced.",
+        "reviewed_at": "2026-11-29T03:24:39.284306+00:00"
+      }
     }
   ],
   "revisions": [
