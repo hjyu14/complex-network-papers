@@ -4184,6 +4184,82 @@
         "read_scope": "Main version of record pages 1–11, including the model, optimization, allocation modes, simulations, Appendices A–D, captions and references. Figures 2, 4 and 5 inspected visually. Numerical examples and external code were not independently reproduced.",
         "reviewed_at": "2026-11-29T03:24:39.284306+00:00"
       }
+    },
+    {
+      "doi": "10.1103/9mgt-48mf",
+      "recommended_on": "2026-11-30",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-11-25-to-26-01",
+      "publication_sha256": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+      "assessment_sha256": "30e64124a0dfb9904e72e32be5b636f21959c824b81043e201d934ba8daf1037",
+      "input_sha256": "6ddefb1a7629a2ab366da4d3347cbb55116a01a4044cf966f8aa6bec22e9af91",
+      "evidence_sha256": "a968a2316bee9882ce0704ed92f351a1997ab5b16dd29832651614f00c5e5107",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-11-30T03:31:17.883360+00:00",
+      "question": {
+        "en": "How can flow correlations reveal network communities at more than one propagation scale?",
+        "zh": "网络流动的相关性，如何揭示不同传播尺度上的社群？"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "en": "Connect leakage with modularity",
+            "zh": "从相关性泄漏推到模块度"
+          },
+          "text": {
+            "en": "The paper compares leakage from each partition with a degree-preserving baseline. For diffusion at zero time, minimizing the difference recovers modularity maximization.",
+            "zh": "论文将分区的相关性泄漏与保度基线比较。对扩散过程，在零时间尺度最小化该差值等价于最大化模块度。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Separate time from walker inertia",
+            "zh": "分开考察传播尺度与游走惯性"
+          },
+          "text": {
+            "en": "Figure 1 shows two planted blocks merging at longer times. Figures 3 and 4 show how giving a random walker a chance to stay put changes the visibility of small groups in the tested networks.",
+            "zh": "图 1 展示两个预设群组在较长时间尺度合并。图 3 和图 4 展示让随机游走者可以停留后，基准网络的小群组是否更易识别。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Match the metric to the evidence",
+            "zh": "让验证指标与证据相匹配"
+          },
+          "text": {
+            "en": "The flight-network example uses geographical distance to score compactness. It gives a concrete comparison for networks without ground-truth labels and clarifies what the score actually measures.",
+            "zh": "航线网络示例用地理距离评价分区紧凑性，为缺乏真实标签的网络提供了比较方法，也说明了这一分数衡量的具体性质。"
+          }
+        }
+      ],
+      "audience": {
+        "en": "Readers studying multiscale community detection, network diffusion, or validation of network partitions.",
+        "zh": "适合研究多尺度社群检测、网络扩散或网络分区验证的读者。"
+      },
+      "reading_caveat": {
+        "en": "Read the 17-page publisher version. The tests focus on continuous random walks, nonoverlapping partitions and a greedy optimizer. Flight-network results rely on geographical compactness, with no ground-truth community labels.",
+        "zh": "已阅读全文 17 页出版方正式版。数值比较以连续随机游走、不重叠分区和贪心优化为主。航线网络缺少真实社群标签，结果依赖地理紧凑性这一评价口径。"
+      },
+      "reading_comment": {
+        "en": [
+          "Read the zero-time derivation in Appendix A alongside Figure 1. Figures 4 and 7 then separate planted-partition recovery from geographical compactness in a real network."
+        ],
+        "zh": [
+          "建议先对照附录 A 的零时刻推导和图 1，再读图 4 与图 7，比较预设社群的恢复能力和真实航线分区的地理紧凑性。"
+        ]
+      },
+      "fulltext_review": {
+        "doi": "10.1103/9mgt-48mf",
+        "title": "Thermodynamic characterization of mesoscale organization via network density matrices",
+        "sha256": "166e42444455ee756582fcb83453806260abfb898ec81fd269ba371c73f98eeb",
+        "source_url": "https://journals.aps.org/pre/pdf/10.1103/9mgt-48mf",
+        "source_kind": "publisher_fulltext",
+        "version": "Publisher Version of Record, Physical Review E 114, 054313 (2026)",
+        "pages": 17,
+        "reviewed_at": "2026-11-30T03:31:17.883360+00:00",
+        "read_scope": "Publisher pages 1–17 including the model, modularity derivation, resolution limit, benchmarks, empirical example, appendices and references. Figures 1, 4, 6 and 7 visually checked. Numerical examples and external code were not independently reproduced."
+      }
     }
   ],
   "revisions": [
