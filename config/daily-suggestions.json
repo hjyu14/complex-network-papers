@@ -4260,6 +4260,84 @@
         "reviewed_at": "2026-11-30T03:31:17.883360+00:00",
         "read_scope": "Publisher pages 1–17 including the model, modularity derivation, resolution limit, benchmarks, empirical example, appendices and references. Figures 1, 4, 6 and 7 visually checked. Numerical examples and external code were not independently reproduced."
       }
+    },
+    {
+      "doi": "10.1073/pnas.2627574123",
+      "recommended_on": "2026-12-01",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-11-30-to-12-01-01",
+      "assessment_sha256": "b85ee31ea51fc9fc07cf3491d99907f35ea5506f5f5c5114a43878ad24a3cd52",
+      "input_sha256": "63cdcc6d71362399ffa2da844da6222e67d31c213f8cfb7e7eefea8cc985a3e4",
+      "evidence_sha256": "977460fe97aaa2ac22fbcd0abf53c6650c36c48cb0d9fe9d663ed52a52065182",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2627574123",
+        "title": "Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination",
+        "sha256": "cfbdaf892d1344cd511a47da80dad6650e1bfadae88d41030fe43e620ae2b595",
+        "version": "PNAS 123(49), e2627574123, Version of Record, first online 2026-11-30",
+        "source_kind": "publisher_fulltext",
+        "source_url": "https://www.pnas.org/doi/epdf/10.1073/pnas.2627574123",
+        "pages": 8,
+        "read_scope": "Read all 8 pages of the published article, including methods, limitations, Figures 1–3, Table 1 and references. Visually checked Figures 1 and 3 and Table 1. Online supplement and code were not reviewed. Estimates were not reproduced.",
+        "reviewed_at": "2026-12-01T04:04:09.652953+00:00"
+      },
+      "reviewed_at": "2026-12-01T04:04:09.652953+00:00",
+      "question": {
+        "zh": "同样靠近污染地块，社区处在河网的上游还是下游，怎样改变我们对儿童健康风险的估计？",
+        "en": "How does upstream versus downstream position change estimates of child health risk near oil-contaminated land?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让流向定义暴露",
+            "en": "Use flow direction to define exposure"
+          },
+          "text": {
+            "zh": "图 1 把遥感污染图与有向河网和调查社区对齐。作者把中、下游合并为暴露组，并按结局选择上游或孤立社区作为对照。这种设计适合检验风险是否沿物理路径传播。",
+            "en": "Figure 1 aligns mapped contamination, directed waterways and surveyed communities. The authors pool midstream and downstream communities and vary the comparison group by outcome. This design helps test whether risk follows a physical pathway."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把尺度与取水纳入敏感性分析",
+            "en": "Vary scale and water-source controls"
+          },
+          "text": {
+            "zh": "图 3 与表 1 比较不同河道邻近尺度。放宽样本且省去家庭取水来源后，较小尺度的腹泻关联不稳定，10 和 15 公里设定下仍可观察到下游关联。",
+            "en": "Figure 3 and Table 1 compare river-proximity scales. In the expanded sample without water-source controls, the diarrhea estimates are less consistent at shorter distances and remain positive at 10 and 15 km."
+          }
+        },
+        {
+          "heading": {
+            "zh": "检查结局的选择偏差",
+            "en": "Check who enters each outcome sample"
+          },
+          "text": {
+            "zh": "把存活儿童的血红蛋白结果与纳入死亡的敏感性分析并读，可以看到样本选择怎样改变结论。研究用零值编码死亡来表示最严重结局，这是一种敏感性设定。",
+            "en": "Compare survivor-only hemoglobin estimates with the mortality-inclusive sensitivity analysis. Coding deaths as zero is a way to test the effect of outcome selection on the estimated burden."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究有向空间网络、环境暴露、河流传播与观察数据因果推断的读者。",
+        "en": "Readers studying directed spatial networks, environmental exposure, river transport or causal inference from observational data."
+      },
+      "reading_caveat": {
+        "zh": "读完出版方 8 页正式版，核对图 1、图 3 和表 1。材料和研究结论限于文中使用的尼日尔三角洲观察数据及其模型。小尺度估计受取水变量影响，仍可能存在未测混杂。补充材料与代码未复核。",
+        "en": "Read all eight pages of the version of record and inspected Figures 1 and 3 and Table 1. The findings use observational data and model assumptions in the Niger Delta. Short-distance estimates are sensitive to water-source information, and unmeasured confounding remains possible. The supplement and code were not reviewed."
+      },
+      "reading_comment": {
+        "zh": [
+          "这篇最值得看的是对照组怎么选。把社区接到有流向的河网上，研究者就能问：离污染点同样近时，风险是否更集中在可能接收来水的下游？",
+          "阅读时可并排看图 3 和表 1。对照取水信息齐全与扩展样本两种结果，再检查结局如何受样本选择影响。这些步骤比记下单个系数更容易迁移到自己的空间网络研究。"
+        ],
+        "en": [
+          "The most reusable part of this paper is the choice of comparison group. Putting communities on a directed river network tests whether risk tracks downstream pathways as well as geographic proximity.",
+          "Read Figure 3 alongside Table 1. Compare results across water-source specifications and check how outcome selection changes the sample. Those checks are more transferable than any single estimated coefficient."
+        ]
+      },
+      "publication_sha256": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98"
     }
   ],
   "revisions": [

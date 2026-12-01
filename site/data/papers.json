@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T03:50:19.808835+00:00",
+  "generated_at": "2026-12-01T04:12:22.104121+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-11-30",
-  "window_days": 91,
+  "window_end": "2026-12-01",
+  "window_days": 92,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "3253528b720cf2c9e50dc48b529e252bafa53f17b99da7b089dcdbccd658ac6d",
-  "author_metadata_sha256": "f56db16f97a8c5ce956d4e53ebea2b27f4a764e3382812037354393d332cf64d",
+  "reading_notes_sha256": "e951dc833b73238e873c881575d3dffda25c89e98b77c92a2ee5d77bb634b2be",
+  "author_metadata_sha256": "a23ead879e5eae29394b8c0e47eb9ea955d6fda8b0699ed727a50b3b52c7c052",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4080,9 +4080,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-11-30-to-12-01-01",
+      "config_sha256": "c7b578ed347f59afdf8cfb32589494b8cf3d265143acd5733d48fa15e2b80de3",
+      "window_start": "2026-11-30",
+      "window_end": "2026-12-01",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "screening_log_sha256": "efcdf09e454a0b32fe3c1dd60c5be6d7bb0bbbbc50e7b9c8b9cf6819d361bd4b",
+      "candidate_sha256": "43b563bff90d5a7bca03d546710bb909223c30215cb26caf0eabcce54d4a3d25",
+      "author_metadata_sha256": "e171799a16b49058e77ae1d762ac62437341fd048d911727174df249916a3a45",
+      "run_manifest_sha256": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-11-30-to-12-01-01",
+          "files": {
+            "candidates.json": "43b563bff90d5a7bca03d546710bb909223c30215cb26caf0eabcce54d4a3d25",
+            "coverage.json": "dd443dbe71b7e207d3212fef877f4ad04b9195dc71f25b4c53293a9e08efcd75",
+            "collection-log.jsonl": "5abfde2a65f8b8fe58d96c0d5479a78808caa96409417eabca8a5e6d578d4b14",
+            "screening-log.jsonl": "55118855c26ba1ad816cf31485cc742ac0d405e48da2d12c4c598ab3bfb98943",
+            "inputs/manifest.json": "7514dbcd12174e60387fd5d7963517a86c899ee4f19c85ee1f7e9dcfd2224450",
+            "inputs/sources.json": "dc5198479a04a636fb36184598c77ed82948ca7127d47a89a4a97967e5b44f34",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "43b563bff90d5a7bca03d546710bb909223c30215cb26caf0eabcce54d4a3d25",
+          "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+          "screening_log_sha256": "efcdf09e454a0b32fe3c1dd60c5be6d7bb0bbbbc50e7b9c8b9cf6819d361bd4b"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "e171799a16b49058e77ae1d762ac62437341fd048d911727174df249916a3a45",
+          "audit": {
+            "path": "reports/runs/2026-11-30-to-12-01-01/screening-log.jsonl",
+            "sha256": "55118855c26ba1ad816cf31485cc742ac0d405e48da2d12c4c598ab3bfb98943"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "6aee7feb48548d0269788f26e807426d69b9e3ebe3f225e2073db51a4040543f"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 390,
+  "author_available_count": 397,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -4232,8 +4276,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1159,
-      "publisher_verified_inventory_count": 1159,
+      "candidate_count": 1169,
+      "publisher_verified_inventory_count": 1169,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -4810,6 +4854,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "Nature",
+          "candidate_count": 10,
+          "publisher_verified_inventory_count": 10,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -5359,13 +5412,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2472,
-      "publisher_verified_inventory_count": 2464,
+      "candidate_count": 2524,
+      "publisher_verified_inventory_count": 2516,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5897,6 +5959,15 @@
           "journal": "NC",
           "candidate_count": 4,
           "publisher_verified_inventory_count": 4,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "NC",
+          "candidate_count": 52,
+          "publisher_verified_inventory_count": 52,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -6434,6 +6505,15 @@
         {
           "window_start": "2026-11-29",
           "window_end": "2026-11-30",
+          "journal": "NMI",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
           "journal": "NMI",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -6979,13 +7059,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 122,
-      "publisher_verified_inventory_count": 122,
+      "candidate_count": 123,
+      "publisher_verified_inventory_count": 123,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7519,13 +7608,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "PRX",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 968,
-      "publisher_verified_inventory_count": 968,
+      "candidate_count": 983,
+      "publisher_verified_inventory_count": 983,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -8057,6 +8155,15 @@
           "journal": "PRL",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "PRL",
+          "candidate_count": 34,
+          "publisher_verified_inventory_count": 34,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -8599,13 +8706,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1235,
-      "publisher_verified_inventory_count": 1235,
+      "candidate_count": 1262,
+      "publisher_verified_inventory_count": 1262,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9139,13 +9255,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "PNAS",
+          "candidate_count": 27,
+          "publisher_verified_inventory_count": 27,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "CP",
-      "candidate_count": 132,
-      "publisher_verified_inventory_count": 132,
+      "candidate_count": 135,
+      "publisher_verified_inventory_count": 135,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9677,6 +9802,15 @@
           "journal": "CP",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "CP",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -10219,13 +10353,22 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "PRResearch",
+          "candidate_count": 6,
+          "publisher_verified_inventory_count": 6,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRE",
-      "candidate_count": 686,
-      "publisher_verified_inventory_count": 686,
+      "candidate_count": 702,
+      "publisher_verified_inventory_count": 702,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10757,6 +10900,15 @@
           "journal": "PRE",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "PRE",
+          "candidate_count": 37,
+          "publisher_verified_inventory_count": 37,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -11299,13 +11451,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "Chaos",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NP",
-      "candidate_count": 104,
-      "publisher_verified_inventory_count": 104,
+      "candidate_count": 105,
+      "publisher_verified_inventory_count": 105,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11794,29 +11955,49 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-30",
+          "window_end": "2026-12-01",
+          "journal": "NP",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 9276,
+  "candidate_count": 9401,
   "screening_counts": {
-    "excluded": 8884,
-    "core": 339,
-    "transferable_application": 51,
+    "excluded": 9002,
+    "core": 344,
+    "transferable_application": 53,
     "aps_accepted_awaiting_publication": 2,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 390
+    "included": 397
   },
-  "published_count": 336,
-  "accepted_count": 54,
+  "published_count": 341,
+  "accepted_count": 56,
   "latest_update": {
-    "run": "reports/runs/2026-11-29-to-30-01",
-    "reviewed_at": "2026-11-30T03:42:42.219724+00:00",
-    "newly_included_count": 0,
-    "newly_included_dois": [],
-    "accepted_to_published_count": 0,
-    "accepted_to_published_dois": [],
+    "run": "reports/runs/2026-11-30-to-12-01-01",
+    "reviewed_at": "2026-12-01T04:02:36.000580+00:00",
+    "newly_included_count": 7,
+    "newly_included_dois": [
+      "10.1038/s42005-026-02959-z",
+      "10.1038/s42005-026-02976-y",
+      "10.1073/pnas.2627574123",
+      "10.1103/3k55-p1h6",
+      "10.1103/jmqh-dzrb",
+      "10.1103/r4v7-hl2z",
+      "10.1103/x4r4-7qdk"
+    ],
+    "accepted_to_published_count": 2,
+    "accepted_to_published_dois": [
+      "10.1103/67cd-tpzb",
+      "10.1103/scdp-4dsj"
+    ],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/mv7d-n229",
       "10.1103/xcv2-qlby"
@@ -11830,6 +12011,735 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1103/x4r4-7qdk",
+      "url": "https://journals.aps.org/pre/accepted/10.1103/x4r4-7qdk",
+      "title": "Component structure and percolation in block models",
+      "authors": [
+        "Riccardo Franchi",
+        "M. E. J. Newman"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "644a81da1bf5482a7de47019f5b02d2c35bcfd1b9c33637782d77a4d4d68cd34",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fx4r4-7qdk",
+      "author_retrieved_at": "2026-12-01T02:41:06.868143+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-11-30",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/pre/accepted/10.1103/x4r4-7qdk",
+        "accepted_date": "2026-11-30",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/x4r4-7qdk",
+          "https://journals.aps.org/pre/accepted?page=1"
+        ]
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-11-30",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "对随机区块模型及度修正变体给出分量分布和点／边渗流阈值的生成函数结果，比较生成系综并刻画群落结构的连通性。",
+        "material_sha256": "ca6118f4c87adfd648788264d1851012f4fcba88184ba4e0b630b5d1c4daaba8",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/x4r4-7qdk"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_spreading"
+      ],
+      "scope_class": "core",
+      "note_en": "Generating functions yield component statistics and percolation thresholds for block models and degree-corrected variants.",
+      "note_zh": "用生成函数刻画区块模型及度修正版的连通分量统计与渗流阈值。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "30d5ce28c52b276a1636049685cc8788e40b8393675507f3c593fc82347cb27d",
+      "input_sha256": "60df33088aede410fc7ed6ebe0740207591e253ac0e0302d223fafcf6ce13401",
+      "material_sha256": "ca6118f4c87adfd648788264d1851012f4fcba88184ba4e0b630b5d1c4daaba8",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "ca6118f4c87adfd648788264d1851012f4fcba88184ba4e0b630b5d1c4daaba8",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "对随机区块模型及度修正变体给出分量分布和点／边渗流阈值的生成函数结果，比较生成系综并刻画群落结构的连通性。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fx4r4-7qdk",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/x4r4-7qdk",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/scdp-4dsj",
+      "url": "https://doi.org/10.1103/scdp-4dsj",
+      "title": "Adaptive higher-order interactions induce explosive desynchronization in coupled pendulum oscillators",
+      "authors": [
+        "Xueqi Li",
+        "Palash Kumar Pal",
+        "Youming Lei",
+        "Hongye Wang",
+        "Dibakar Ghosh",
+        "Michael Small"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "ca3b2c8060998b55b7400baa8560767c11a61f0dc28c9f7446ed7de2c0bea5de",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fscdp-4dsj",
+      "author_retrieved_at": "2026-12-01T02:41:05.150405+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-11-30",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/scdp-4dsj",
+        "published_date": "2026-11-30",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/scdp-4dsj",
+          "https://journals.aps.org/pre/recent?page=1"
+        ]
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-09",
+      "published_date": "2026-11-30",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "以自适应三体单纯形耦合研究振子网络，解析比较正向同步阈值与不同学习率、噪声下的反向突变去同步。",
+        "material_sha256": "2a50ec0d4cf96b2798d9855b8ca4e1feeac8d17ad365431b101db412b7e1af09",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/scdp-4dsj"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Adaptive three-body coupling sharpens the loss of pendulum synchronization, while stronger noise can smooth the transition.",
+      "note_zh": "自适应三体耦合可使钟摆群体突变去同步，较强噪声可缓和这一转变。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "dc9db3ad4864d7b72b53955a37efc4066188e3536df007ea5708ed9cc7e9e3c2",
+      "input_sha256": "13c4a212abb8d16b6c06f40e82dfb6caf2a22757d8a514687ccad053a84c3b84",
+      "material_sha256": "2a50ec0d4cf96b2798d9855b8ca4e1feeac8d17ad365431b101db412b7e1af09",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "2a50ec0d4cf96b2798d9855b8ca4e1feeac8d17ad365431b101db412b7e1af09",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "以自适应三体单纯形耦合研究振子网络，解析比较正向同步阈值与不同学习率、噪声下的反向突变去同步。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fscdp-4dsj",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/scdp-4dsj",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-09",
+        "published_date": "2026-11-30",
+        "previous_run": "reports/runs/2026-11-09-to-10-02",
+        "source_run": "reports/runs/2026-11-30-to-12-01-01",
+        "audit_sha256": "6a8b84c3e24bd50e26a0bd6ac76539e6714ef91f0c1fc3e21f919b8abe523fed",
+        "previous_assessment_sha256": "8ef8a0d3e9f54d74d51f38109c920b847100b06ccf78bee7407507f1726c2a19",
+        "assessment_sha256": "dc9db3ad4864d7b72b53955a37efc4066188e3536df007ea5708ed9cc7e9e3c2"
+      }
+    },
+    {
+      "doi": "10.1103/r4v7-hl2z",
+      "url": "https://journals.aps.org/pre/accepted/10.1103/r4v7-hl2z",
+      "title": "Overload-based cascades in multiplex flow networks with partial functionality",
+      "authors": [
+        "Orkun İrsoy",
+        "Osman Yağan"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "9b20d2d08c60991d8805ee31749f41ba59603917fa74673bc72ad08978057f19",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fr4v7-hl2z",
+      "author_retrieved_at": "2026-12-01T02:41:03.280909+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-11-30",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/pre/accepted/10.1103/r4v7-hl2z",
+        "accepted_date": "2026-11-30",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/r4v7-hl2z",
+          "https://journals.aps.org/pre/accepted?page=1"
+        ]
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-11-30",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "建立层间共享容量但可部分失效的多层流网络模型，推导级联存活递推并识别单层存活区间，对比随机初始移除下的容量分配策略。",
+        "material_sha256": "0f5f22a1f4747db4750111a9bd951fd4127c2765c61250793d869c6e55c2974e",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/r4v7-hl2z"
+        ]
+      },
+      "categories": [
+        "network_resilience"
+      ],
+      "scope_class": "core",
+      "note_en": "Partial functionality in multiplex flow networks creates regimes in which one layer survives an overload cascade.",
+      "note_zh": "在可部分失效的多层流网络中，过载级联可产生只有一层存活的参数区间。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "103488b731226cd6066aace31f51927980315c773e92fd7ac79ecaa6eade3a5c",
+      "input_sha256": "ceeae038e81911f5c66f9a04cc93e82ee9aaa9b9abeed58565e3c2dca4aa22e0",
+      "material_sha256": "0f5f22a1f4747db4750111a9bd951fd4127c2765c61250793d869c6e55c2974e",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "0f5f22a1f4747db4750111a9bd951fd4127c2765c61250793d869c6e55c2974e",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "建立层间共享容量但可部分失效的多层流网络模型，推导级联存活递推并识别单层存活区间，对比随机初始移除下的容量分配策略。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fr4v7-hl2z",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/r4v7-hl2z",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/jmqh-dzrb",
+      "url": "https://journals.aps.org/pre/accepted/10.1103/jmqh-dzrb",
+      "title": "Morphological description of transport sensitivity to barriers formed within multi-element percolation networks",
+      "authors": [
+        "S. Philliber",
+        "C. A. Marlow",
+        "R. P. Taylor"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "2135516c461466674ee01f7db91eedfffeae3a2a707c4289b747cea9000bf6b9",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fjmqh-dzrb",
+      "author_retrieved_at": "2026-12-01T02:41:01.583746+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-11-30",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/pre/accepted/10.1103/jmqh-dzrb",
+        "accepted_date": "2026-11-30",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/jmqh-dzrb",
+          "https://journals.aps.org/pre/accepted?page=1"
+        ]
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-11-30",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "建设双组元渗流传输网络的障碍形态描述，比较障碍大小、位置与数量对逐个阻断后的网络电流灵敏度，并对照两类元件几何。",
+        "material_sha256": "f1529fc1737d69a053d55aa4e7796f8b444f56c4d2a72bea2b327261491ed03c",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/jmqh-dzrb"
+        ]
+      },
+      "categories": [
+        "network_spreading",
+        "network_resilience"
+      ],
+      "scope_class": "core",
+      "note_en": "Barrier shape, location and multiplicity organize current sensitivity in a two-component percolation network.",
+      "note_zh": "比较双组元渗流网络中障碍的形态、位置和数量如何改变传输灵敏度。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "0e58d5593f91c730f64784f5103a7bda8b66e640772111d0668f712fb7468757",
+      "input_sha256": "5023e026d9b1ee1fa5a9dfe2ac347e24d24f20ebfbb772d7bd0d289061d01e85",
+      "material_sha256": "f1529fc1737d69a053d55aa4e7796f8b444f56c4d2a72bea2b327261491ed03c",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "f1529fc1737d69a053d55aa4e7796f8b444f56c4d2a72bea2b327261491ed03c",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "建设双组元渗流传输网络的障碍形态描述，比较障碍大小、位置与数量对逐个阻断后的网络电流灵敏度，并对照两类元件几何。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fjmqh-dzrb",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/jmqh-dzrb",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/67cd-tpzb",
+      "url": "https://doi.org/10.1103/67cd-tpzb",
+      "title": "Antihyperuniformity in point processes associated with nucleation and growth",
+      "authors": [
+        "J. M. Rickman"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "9e37a361bd0e08d32052c0ff8c548bfe31e5e41f2166d5c758f24977e34f8174",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F67cd-tpzb",
+      "author_retrieved_at": "2026-12-01T02:40:55.958366+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-11-30",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/67cd-tpzb",
+        "published_date": "2026-11-30",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/67cd-tpzb",
+          "https://journals.aps.org/pre/recent?page=1"
+        ]
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-10",
+      "published_date": "2026-11-30",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "保留馆藏接收稿的 core 分类。正式摘要复核成核点空间相关与由晶粒相邻关系构造的网络拉普拉斯谱的直接联系。",
+        "material_sha256": "3b4c53d221c15d2a450a819cd87837698762730bc6531406cac64dd8ae6879f0",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/67cd-tpzb"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Links clustered nucleation patterns to the Laplacian spectrum of the resulting grain adjacency networks.",
+      "note_zh": "把成核点的反超均匀性与生长后晶粒邻接网络的拉普拉斯谱联系起来。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "fa6521813fb827ecec89b2ce66060ab4a0c42a59a5ee7c9b9e8d747b767118ca",
+      "input_sha256": "e6999401d553a990c6a0db5352479e18f5df8ddec9ff13f69db7be3d1becc1e8",
+      "material_sha256": "3b4c53d221c15d2a450a819cd87837698762730bc6531406cac64dd8ae6879f0",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "3b4c53d221c15d2a450a819cd87837698762730bc6531406cac64dd8ae6879f0",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "保留馆藏接收稿的 core 分类。正式摘要复核成核点空间相关与由晶粒相邻关系构造的网络拉普拉斯谱的直接联系。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F67cd-tpzb",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/67cd-tpzb",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-10",
+        "published_date": "2026-11-30",
+        "previous_run": "reports/runs/2026-11-10-to-11-01",
+        "source_run": "reports/runs/2026-11-30-to-12-01-01",
+        "audit_sha256": "6a8b84c3e24bd50e26a0bd6ac76539e6714ef91f0c1fc3e21f919b8abe523fed",
+        "previous_assessment_sha256": "c3bfa5a2e4553a1ffbb8b8145dca200a2d8d7255b0c64b0ee02b608725dcff11",
+        "assessment_sha256": "fa6521813fb827ecec89b2ce66060ab4a0c42a59a5ee7c9b9e8d747b767118ca"
+      }
+    },
+    {
+      "doi": "10.1103/3k55-p1h6",
+      "url": "https://journals.aps.org/pre/accepted/10.1103/3k55-p1h6",
+      "title": "Mean-field dynamics of coupled oscillators with switching interactions",
+      "authors": [
+        "Shaoqing Chen",
+        "Ruyu Yang",
+        "Chuangqi Ma",
+        "Chunming Zheng"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "283610475c82e04adcf93a69382e93f60ec3d1f4242b095cebf58cf7b68f45c7",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F3k55-p1h6",
+      "author_retrieved_at": "2026-12-01T02:40:54.182831+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-11-30",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/pre/accepted/10.1103/3k55-p1h6",
+        "accepted_date": "2026-11-30",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/3k55-p1h6",
+          "https://journals.aps.org/pre/accepted?page=1"
+        ]
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-11-30",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "以吸引与排斥子群之间的随机切换定义时变有符号耦合，建立相位分布降阶，刻画切换速率对群体同步和相位差跃迁的影响。",
+        "material_sha256": "9a07b5d2834ecc9b34f455f3224de64b37f4f0c6df5eabd2b43429f25baebd92",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/3k55-p1h6"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Random switching between attractive and repulsive coupling changes collective phase dynamics and synchronization.",
+      "note_zh": "研究吸引和排斥耦合随机切换时，切换速率如何改变振子的相位分布与同步。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "59f9346f2bd7beca642fda93ea7ab93aaad9994a7820f32b587c4de9e176d3bb",
+      "input_sha256": "f237122f2808822deaf55ae8db9a9522f32a2a4c282595a669721fe1cb36f19b",
+      "material_sha256": "9a07b5d2834ecc9b34f455f3224de64b37f4f0c6df5eabd2b43429f25baebd92",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "9a07b5d2834ecc9b34f455f3224de64b37f4f0c6df5eabd2b43429f25baebd92",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "以吸引与排斥子群之间的随机切换定义时变有符号耦合，建立相位分布降阶，刻画切换速率对群体同步和相位差跃迁的影响。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F3k55-p1h6",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/3k55-p1h6",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1073/pnas.2627574123",
+      "url": "https://doi.org/10.1073/pnas.2627574123",
+      "title": "Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination",
+      "authors": [
+        "Runmin Dong",
+        "Bin Chen",
+        "Jiafu An",
+        "Chen Lin",
+        "Peng Gong"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "7554bdfc1b57c36ceba7e718cef82a4f31a85ba01bc4c203f61b0900f3063770",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2627574123",
+      "author_retrieved_at": "2026-12-01T02:40:57.938235+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-11-30",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2627574123",
+        "published_date": "2026-11-30",
+        "sources": [
+          "https://api.crossref.org/works/10.1073%2Fpnas.2627574123",
+          "https://www.pnas.org/doi/10.1073/pnas.2627574123",
+          "https://www.pnas.org/toc/pnas/123/49"
+        ]
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-11-30",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Explicit publisher official directory label.",
+        "sources": [
+          "https://api.crossref.org/works/10.1073%2Fpnas.2627574123",
+          "https://www.pnas.org/doi/10.1073/pnas.2627574123",
+          "https://www.pnas.org/toc/pnas/123/49"
+        ]
+      },
+      "categories": [
+        "network_inference"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "A directed upstream–downstream comparison tests a waterborne pathway. In Niger Delta survey data, downstream contamination is associated with higher childhood diarrhea and infant mortality risk.",
+      "note_zh": "以有向河网的上、下游对照检验水传播暴露。尼日尔三角洲观察数据中，下游污染与儿童腹泻和婴儿死亡风险升高相关。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "b85ee31ea51fc9fc07cf3491d99907f35ea5506f5f5c5114a43878ad24a3cd52",
+      "input_sha256": "63cdcc6d71362399ffa2da844da6222e67d31c213f8cfb7e7eefea8cc985a3e4",
+      "material_sha256": "977460fe97aaa2ac22fbcd0abf53c6650c36c48cb0d9fe9d663ed52a52065182",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "977460fe97aaa2ac22fbcd0abf53c6650c36c48cb0d9fe9d663ed52a52065182",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": "PNAS",
+      "evidence": [
+        "出版方 Research Article 的摘要和 Significance 明确将河网方向关系纳入暴露识别，用上下游对照把沿水传播与一般空间邻近分开。该有向流域对照是独立可迁移的网络方法，论文的正文方法细节未访问。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2627574123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2627574123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s42005-026-02976-y",
+      "url": "https://doi.org/10.1038/s42005-026-02976-y",
+      "title": "Feedback percolation on complex networks",
+      "authors": [
+        "Hoseung Jang",
+        "Ginestra Bianconi",
+        "Byungjoon Min"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "aa2aab313283f27351edc823760d9dc7c7519353729e3a2dd0e1aef2ee081206",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs42005-026-02976-y",
+      "author_retrieved_at": "2026-12-01T02:40:52.196402+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Communications Physics",
+      "journal_short": "CP",
+      "issns": [
+        "2399-3650"
+      ],
+      "date": "2026-11-30",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.nature.com/articles/s42005-026-02976-y",
+        "published_date": "2026-11-30",
+        "sources": [
+          "https://www.nature.com/articles/s42005-026-02976-y",
+          "https://www.nature.com/commsphys/articles?year=2026&page=1&sort=PubDate&searchType=journalSearch"
+        ]
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-11-30",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit publisher official directory label.",
+        "sources": [
+          "https://www.nature.com/articles/s42005-026-02976-y",
+          "https://www.nature.com/commsphys/articles?year=2026&page=1&sort=PubDate&searchType=journalSearch"
+        ]
+      },
+      "categories": [
+        "network_spreading",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Feedback from the largest connected component can turn network percolation into oscillatory or chaotic dynamics.",
+      "note_zh": "让最大连通分量反过来调节激活概率，解释渗流模型中跃迁、振荡和混沌的出现。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "7294fbc989b571cfbf156c27ea5645133fcc9bd917f0cf30bb494f1574253fb6",
+      "input_sha256": "266e535c958952a32dca16f26fca549816205998e5d1eee12146e037c850ee05",
+      "material_sha256": "5bd85f014ae1975e12734d2c70713e2cea23d16f7bf2f0e6073e7cf765531764",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "5bd85f014ae1975e12734d2c70713e2cea23d16f7bf2f0e6073e7cf765531764",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "用最大连通分量反馈调节网络激活概率并联合迭代，通过解析与模拟说明何时出现跃迁、周期振荡和混沌。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs42005-026-02976-y",
+      "evidence_url": "https://www.nature.com/articles/s42005-026-02976-y",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s42005-026-02959-z",
+      "url": "https://doi.org/10.1038/s42005-026-02959-z",
+      "title": "Spatially convergent partial cross mapping for identifying direct causal influence in cross-sectional data",
+      "authors": [
+        "Wenbo Lyu",
+        "Yiming Qin",
+        "Pengcheng Zhang",
+        "Wen Yi",
+        "Yongze Song",
+        "Xiao Li",
+        "Shaoqing Dai",
+        "Tianyu Yuan",
+        "Chunmiao Zheng",
+        "Alfred Stein",
+        "Wufan Zhao"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "fe8d447768e658ca338c34fe4ba01b9f71bfc42b732069b7ea556826b708f11b",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs42005-026-02959-z",
+      "author_retrieved_at": "2026-12-01T02:40:50.445760+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Communications Physics",
+      "journal_short": "CP",
+      "issns": [
+        "2399-3650"
+      ],
+      "date": "2026-11-30",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-11-30",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.nature.com/articles/s42005-026-02959-z",
+        "published_date": "2026-11-30",
+        "sources": [
+          "https://www.nature.com/articles/s42005-026-02959-z",
+          "https://www.nature.com/commsphys/articles?year=2026&page=1&sort=PubDate&searchType=journalSearch"
+        ]
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-11-30",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit publisher official directory label.",
+        "sources": [
+          "https://www.nature.com/articles/s42005-026-02959-z",
+          "https://www.nature.com/commsphys/articles?year=2026&page=1&sort=PubDate&searchType=journalSearch"
+        ]
+      },
+      "categories": [
+        "network_inference"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "A spatial cross-mapping method tests direct links in causal networks inferred from cross-sectional data.",
+      "note_zh": "用空间截面上的条件交叉映射推断直接因果连边，并用已知结构的基准检验。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "6a0b3d990785382e536b66061aba9685b7bd2a2055cf93e7600c40ccae64ec97",
+      "input_sha256": "ff2fd2453687b01104e89fd2d76aa3f5f484993d174ab8950be0c8f6f1f003c3",
+      "material_sha256": "a24b873bec94208f1fdb6c5711b8ffde1fa65420edaecf70628cd007943a9d8b",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "a24b873bec94208f1fdb6c5711b8ffde1fa65420edaecf70628cd007943a9d8b",
+      "rule_sha256": "326d47cc638bebca9bf02c36fd5f1129de165900028d85dfa8d509a5c97b8018",
+      "featured": null,
+      "evidence": [
+        "以空间配对与条件交叉映射辨别变量间直接因果联系，在已知连接结构基准及实际案例检验空间截面因果网络推断。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs42005-026-02959-z",
+      "evidence_url": "https://www.nature.com/articles/s42005-026-02959-z",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1126/sciadv.aej2249",
       "url": "https://doi.org/10.1126/sciadv.aej2249",
@@ -20654,84 +21564,6 @@
       "screening_version": "newflow-1"
     },
     {
-      "doi": "10.1103/67cd-tpzb",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/67cd-tpzb",
-      "title": "Antihyperuniformity in point processes associated with nucleation and growth",
-      "authors": [
-        "J. M. Rickman"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "c00c976cb649bec858c635fd34e980add016868b339090586adbd2d2a0799e15",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2F67cd-tpzb",
-      "author_retrieved_at": "2026-11-11T00:11:31.528469+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-11-10",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-10",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-10",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/67cd-tpzb"
-        ],
-        "basis_detail": "Actual current official directory date; included published transition additionally verified on current formal article header and Abstract. Accepted date not claimed as published date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-10",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "95f59f32cd186abb8524024fd35f69b957bf59217756243ed6c3a1314bb39a1c",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/67cd-tpzb"
-        ],
-        "basis": "Primary actual explicit Abstract reading confirms original research; exact official subtype not invented.",
-        "supporting_reason": "Nucleation-and-growth point processes connect large-scale clustering and antihyperuniformity to key Laplacian eigenvalues of the resulting microstructure networks, linking geometric organization to network spectral properties."
-      },
-      "categories": [
-        "network_structure"
-      ],
-      "scope_class": "core",
-      "note_en": "Studies antihyperuniform point processes in nucleation and growth, linking large-scale clustering to Laplacian spectral properties of the resulting microstructure networks. Currently accepted.",
-      "note_zh": "研究成核与生长中的反超均匀点过程，并将大尺度聚集特征联系到所形成微结构网络的拉普拉斯谱，当前为接收稿。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "c3bfa5a2e4553a1ffbb8b8145dca200a2d8d7255b0c64b0ee02b608725dcff11",
-      "input_sha256": "43b90d382d14aea8bcf8eafcb0b42cc1ee94edad893285b59b61486307746e16",
-      "material_sha256": "95f59f32cd186abb8524024fd35f69b957bf59217756243ed6c3a1314bb39a1c",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "95f59f32cd186abb8524024fd35f69b957bf59217756243ed6c3a1314bb39a1c",
-      "rule_sha256": "6deb60a44a559f1076b66b2765ec3f4bf9d36e42f93e018bafbf2a06c5863455",
-      "featured": null,
-      "evidence": [
-        "Nucleation-and-growth point processes connect large-scale clustering and antihyperuniformity to key Laplacian eigenvalues of the resulting microstructure networks, linking geometric organization to network spectral properties."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2F67cd-tpzb",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/67cd-tpzb",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
       "doi": "10.1103/wlyc-rtgs",
       "url": "https://doi.org/10.1103/wlyc-rtgs",
       "title": "Promotion of cooperation in deme-structured populations with growth-merging dynamics",
@@ -20820,89 +21652,6 @@
         "previous_assessment_sha256": "2e86e9235a88e9a0b52a92cc924672574aaedac0a2d11b7b784e96c3724b18d7",
         "assessment_sha256": "3aa89fb6e66b78318d8dfee1777d72a3b11aba22cce8a6d95fd6580173622b03"
       }
-    },
-    {
-      "doi": "10.1103/scdp-4dsj",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/scdp-4dsj",
-      "title": "Adaptive higher-order interactions induce explosive desynchronization in coupled pendulum oscillators",
-      "authors": [
-        "Xueqi Li",
-        "Palash Kumar Pal",
-        "Youming Lei",
-        "Hongye Wang",
-        "Dibakar Ghosh",
-        "Michael Small"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "96e7442788ab7f3ea24933f82dbe5e303df0a918d5e10ef182ba0d170f3bf3ac",
-      "author_source_url": "https://journals.aps.org/pre/accepted/10.1103/scdp-4dsj",
-      "author_retrieved_at": "2026-11-10T00:37:48.397597+00:00",
-      "author_basis": "Actual official accepted page visible full byline; DOI/title/PRE identity matched to frozen record; exact complete six names read in browser.",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-11-09",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-09",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-09",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/scdp-4dsj"
-        ],
-        "basis_detail": "Actual official dated page and frozen current publisher directory checked; accepted date is not a publication date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-09",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "910ab11fdb43d5c5b6f292e726b1dcb2b337322dbd7f1bc089017d4d8d2fa5e1",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/scdp-4dsj"
-        ],
-        "basis": "Actual explicit official Abstract verifies original research; exact official subtype is not invented.",
-        "supporting_reason": "Adaptive Hebbian-like 2-simplex couplings in noisy inertial pendulum networks alter backward desynchronization discontinuity. Linear stability and simulations separate a continuous forward onset from adaptation/noise-controlled explosive desynchronization."
-      },
-      "categories": [
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "Adaptive 2-simplex coupling competes with noise to alter backward desynchronization in inertial pendulum networks, while the tested forward onset remains continuous; currently accepted.",
-      "note_zh": "自适应2-单纯形耦合与噪声竞争，改变惯性摆振子网络的反向失同步突变，而所测正向起始保持连续；当前为接收稿。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "8ef8a0d3e9f54d74d51f38109c920b847100b06ccf78bee7407507f1726c2a19",
-      "input_sha256": "0c8f393138cc4e33d717aa9c8903872315e7ebe9e2e7e513f1e0b3d1a44036c3",
-      "material_sha256": "910ab11fdb43d5c5b6f292e726b1dcb2b337322dbd7f1bc089017d4d8d2fa5e1",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "910ab11fdb43d5c5b6f292e726b1dcb2b337322dbd7f1bc089017d4d8d2fa5e1",
-      "rule_sha256": "dc8107697dbfc9b2e05d5abfb4bced06ca5aa97396be15f149d6b6f21bfd0cac",
-      "featured": null,
-      "evidence": [
-        "Adaptive Hebbian-like 2-simplex couplings in noisy inertial pendulum networks alter backward desynchronization discontinuity. Linear stability and simulations separate a continuous forward onset from adaptation/noise-controlled explosive desynchronization."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fscdp-4dsj",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/scdp-4dsj",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
     },
     {
       "doi": "10.1103/pgt1-cs46",
@@ -46605,9 +47354,174 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "903cea2220249812dff803b6b38392d2f9bfa56cb0e23c3ca86799f81bc3eadf"
+    },
+    {
+      "current_run": "reports/runs/2026-11-30-to-12-01-01",
+      "candidate_sha256": "43b563bff90d5a7bca03d546710bb909223c30215cb26caf0eabcce54d4a3d25",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47"
+      },
+      "counts": {
+        "in_window": 173,
+        "newly_reviewed": 125,
+        "historically_reviewed": 133,
+        "state_updates": 44,
+        "categories": {
+          "excluded": 164,
+          "transferable_application": 2,
+          "core": 7
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "6a8b84c3e24bd50e26a0bd6ac76539e6714ef91f0c1fc3e21f919b8abe523fed"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1073/pnas.2627574123",
+      "recommended_on": "2026-12-01",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-11-30-to-12-01-01",
+      "assessment_sha256": "b85ee31ea51fc9fc07cf3491d99907f35ea5506f5f5c5114a43878ad24a3cd52",
+      "input_sha256": "63cdcc6d71362399ffa2da844da6222e67d31c213f8cfb7e7eefea8cc985a3e4",
+      "evidence_sha256": "977460fe97aaa2ac22fbcd0abf53c6650c36c48cb0d9fe9d663ed52a52065182",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2627574123",
+        "title": "Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination",
+        "sha256": "cfbdaf892d1344cd511a47da80dad6650e1bfadae88d41030fe43e620ae2b595",
+        "version": "PNAS 123(49), e2627574123, Version of Record, first online 2026-11-30",
+        "source_kind": "publisher_fulltext",
+        "source_url": "https://www.pnas.org/doi/epdf/10.1073/pnas.2627574123",
+        "pages": 8,
+        "read_scope": "Read all 8 pages of the published article, including methods, limitations, Figures 1–3, Table 1 and references. Visually checked Figures 1 and 3 and Table 1. Online supplement and code were not reviewed. Estimates were not reproduced.",
+        "reviewed_at": "2026-12-01T04:04:09.652953+00:00"
+      },
+      "reviewed_at": "2026-12-01T04:04:09.652953+00:00",
+      "question": {
+        "zh": "同样靠近污染地块，社区处在河网的上游还是下游，怎样改变我们对儿童健康风险的估计？",
+        "en": "How does upstream versus downstream position change estimates of child health risk near oil-contaminated land?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让流向定义暴露",
+            "en": "Use flow direction to define exposure"
+          },
+          "text": {
+            "zh": "图 1 把遥感污染图与有向河网和调查社区对齐。作者把中、下游合并为暴露组，并按结局选择上游或孤立社区作为对照。这种设计适合检验风险是否沿物理路径传播。",
+            "en": "Figure 1 aligns mapped contamination, directed waterways and surveyed communities. The authors pool midstream and downstream communities and vary the comparison group by outcome. This design helps test whether risk follows a physical pathway."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把尺度与取水纳入敏感性分析",
+            "en": "Vary scale and water-source controls"
+          },
+          "text": {
+            "zh": "图 3 与表 1 比较不同河道邻近尺度。放宽样本且省去家庭取水来源后，较小尺度的腹泻关联不稳定，10 和 15 公里设定下仍可观察到下游关联。",
+            "en": "Figure 3 and Table 1 compare river-proximity scales. In the expanded sample without water-source controls, the diarrhea estimates are less consistent at shorter distances and remain positive at 10 and 15 km."
+          }
+        },
+        {
+          "heading": {
+            "zh": "检查结局的选择偏差",
+            "en": "Check who enters each outcome sample"
+          },
+          "text": {
+            "zh": "把存活儿童的血红蛋白结果与纳入死亡的敏感性分析并读，可以看到样本选择怎样改变结论。研究用零值编码死亡来表示最严重结局，这是一种敏感性设定。",
+            "en": "Compare survivor-only hemoglobin estimates with the mortality-inclusive sensitivity analysis. Coding deaths as zero is a way to test the effect of outcome selection on the estimated burden."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究有向空间网络、环境暴露、河流传播与观察数据因果推断的读者。",
+        "en": "Readers studying directed spatial networks, environmental exposure, river transport or causal inference from observational data."
+      },
+      "reading_caveat": {
+        "zh": "读完出版方 8 页正式版，核对图 1、图 3 和表 1。材料和研究结论限于文中使用的尼日尔三角洲观察数据及其模型。小尺度估计受取水变量影响，仍可能存在未测混杂。补充材料与代码未复核。",
+        "en": "Read all eight pages of the version of record and inspected Figures 1 and 3 and Table 1. The findings use observational data and model assumptions in the Niger Delta. Short-distance estimates are sensitive to water-source information, and unmeasured confounding remains possible. The supplement and code were not reviewed."
+      },
+      "reading_comment": {
+        "zh": [
+          "这篇最值得看的是对照组怎么选。把社区接到有流向的河网上，研究者就能问：离污染点同样近时，风险是否更集中在可能接收来水的下游？",
+          "阅读时可并排看图 3 和表 1。对照取水信息齐全与扩展样本两种结果，再检查结局如何受样本选择影响。这些步骤比记下单个系数更容易迁移到自己的空间网络研究。"
+        ],
+        "en": [
+          "The most reusable part of this paper is the choice of comparison group. Putting communities on a directed river network tests whether risk tracks downstream pathways as well as geographic proximity.",
+          "Read Figure 3 alongside Table 1. Compare results across water-source specifications and check how outcome selection changes the sample. Those checks are more transferable than any single estimated coefficient."
+        ]
+      },
+      "publication_sha256": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98"
+    },
     {
       "doi": "10.1103/9mgt-48mf",
       "recommended_on": "2026-11-30",
@@ -55154,6 +56068,84 @@
       }
     },
     {
+      "doi": "10.1073/pnas.2627574123",
+      "recommended_on": "2026-12-01",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-11-30-to-12-01-01",
+      "assessment_sha256": "b85ee31ea51fc9fc07cf3491d99907f35ea5506f5f5c5114a43878ad24a3cd52",
+      "input_sha256": "63cdcc6d71362399ffa2da844da6222e67d31c213f8cfb7e7eefea8cc985a3e4",
+      "evidence_sha256": "977460fe97aaa2ac22fbcd0abf53c6650c36c48cb0d9fe9d663ed52a52065182",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2627574123",
+        "title": "Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination",
+        "sha256": "cfbdaf892d1344cd511a47da80dad6650e1bfadae88d41030fe43e620ae2b595",
+        "version": "PNAS 123(49), e2627574123, Version of Record, first online 2026-11-30",
+        "source_kind": "publisher_fulltext",
+        "source_url": "https://www.pnas.org/doi/epdf/10.1073/pnas.2627574123",
+        "pages": 8,
+        "read_scope": "Read all 8 pages of the published article, including methods, limitations, Figures 1–3, Table 1 and references. Visually checked Figures 1 and 3 and Table 1. Online supplement and code were not reviewed. Estimates were not reproduced.",
+        "reviewed_at": "2026-12-01T04:04:09.652953+00:00"
+      },
+      "reviewed_at": "2026-12-01T04:04:09.652953+00:00",
+      "question": {
+        "zh": "同样靠近污染地块，社区处在河网的上游还是下游，怎样改变我们对儿童健康风险的估计？",
+        "en": "How does upstream versus downstream position change estimates of child health risk near oil-contaminated land?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让流向定义暴露",
+            "en": "Use flow direction to define exposure"
+          },
+          "text": {
+            "zh": "图 1 把遥感污染图与有向河网和调查社区对齐。作者把中、下游合并为暴露组，并按结局选择上游或孤立社区作为对照。这种设计适合检验风险是否沿物理路径传播。",
+            "en": "Figure 1 aligns mapped contamination, directed waterways and surveyed communities. The authors pool midstream and downstream communities and vary the comparison group by outcome. This design helps test whether risk follows a physical pathway."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把尺度与取水纳入敏感性分析",
+            "en": "Vary scale and water-source controls"
+          },
+          "text": {
+            "zh": "图 3 与表 1 比较不同河道邻近尺度。放宽样本且省去家庭取水来源后，较小尺度的腹泻关联不稳定，10 和 15 公里设定下仍可观察到下游关联。",
+            "en": "Figure 3 and Table 1 compare river-proximity scales. In the expanded sample without water-source controls, the diarrhea estimates are less consistent at shorter distances and remain positive at 10 and 15 km."
+          }
+        },
+        {
+          "heading": {
+            "zh": "检查结局的选择偏差",
+            "en": "Check who enters each outcome sample"
+          },
+          "text": {
+            "zh": "把存活儿童的血红蛋白结果与纳入死亡的敏感性分析并读，可以看到样本选择怎样改变结论。研究用零值编码死亡来表示最严重结局，这是一种敏感性设定。",
+            "en": "Compare survivor-only hemoglobin estimates with the mortality-inclusive sensitivity analysis. Coding deaths as zero is a way to test the effect of outcome selection on the estimated burden."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究有向空间网络、环境暴露、河流传播与观察数据因果推断的读者。",
+        "en": "Readers studying directed spatial networks, environmental exposure, river transport or causal inference from observational data."
+      },
+      "reading_caveat": {
+        "zh": "读完出版方 8 页正式版，核对图 1、图 3 和表 1。材料和研究结论限于文中使用的尼日尔三角洲观察数据及其模型。小尺度估计受取水变量影响，仍可能存在未测混杂。补充材料与代码未复核。",
+        "en": "Read all eight pages of the version of record and inspected Figures 1 and 3 and Table 1. The findings use observational data and model assumptions in the Niger Delta. Short-distance estimates are sensitive to water-source information, and unmeasured confounding remains possible. The supplement and code were not reviewed."
+      },
+      "reading_comment": {
+        "zh": [
+          "这篇最值得看的是对照组怎么选。把社区接到有流向的河网上，研究者就能问：离污染点同样近时，风险是否更集中在可能接收来水的下游？",
+          "阅读时可并排看图 3 和表 1。对照取水信息齐全与扩展样本两种结果，再检查结局如何受样本选择影响。这些步骤比记下单个系数更容易迁移到自己的空间网络研究。"
+        ],
+        "en": [
+          "The most reusable part of this paper is the choice of comparison group. Putting communities on a directed river network tests whether risk tracks downstream pathways as well as geographic proximity.",
+          "Read Figure 3 alongside Table 1. Compare results across water-source specifications and check how outcome selection changes the sample. Those checks are more transferable than any single estimated coefficient."
+        ]
+      },
+      "publication_sha256": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98"
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -55233,5 +56225,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "7b37ff216edf11ec1bdf691f8ffc5e6f02fc94d55df4540a2d0026da29585c1d"
+  "daily_suggestions_sha256": "873c5f7934e58c114b64f9917970977cca70944d5aaf6c5a8175177651a8d9ec"
 }
