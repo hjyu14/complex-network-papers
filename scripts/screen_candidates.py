@@ -263,7 +263,18 @@ def validate_non_target_type(record, events, decision):
                 or not mapping.get('reviewer') or canonical not in NON_TARGET_TYPES
                 or original not in types):
             raise ValueError('Non-target section mapping needs reviewed record-bound official evidence')
-        safe_url(mapping['source_url'])
+        source = mapping['source_url']
+        item_url = mapping.get('item_url')
+        directory_entry = next((p for p in record.get('publisher_records', [])
+                                if item_url and p.get('directory_url') == source
+                                and p.get('article_url') == item_url
+                                and p.get('article_type') == original), None)
+        # The frozen directory may carry pagination parameters. Bind a
+        # directory-based mapping to its clean article URL in that same entry.
+        if directory_entry and urlsplit(source).hostname == urlsplit(item_url).hostname:
+            safe_url(item_url)
+            source = urlsplit(source)._replace(query='').geturl()
+        safe_url(source)
         types.remove(original)
         types.add(canonical)
     check = decision['hard_checks']['type']

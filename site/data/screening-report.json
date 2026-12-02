@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T04:12:22.104121+00:00",
+  "generated_at": "2026-12-02T01:37:37.543532+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-01",
-  "window_days": 92,
+  "window_end": "2026-12-02",
+  "window_days": 93,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "e951dc833b73238e873c881575d3dffda25c89e98b77c92a2ee5d77bb634b2be",
-  "author_metadata_sha256": "a23ead879e5eae29394b8c0e47eb9ea955d6fda8b0699ed727a50b3b52c7c052",
+  "reading_notes_sha256": "5aec5de8f2147ddd6aaddba3eabba59ec02e9867b84f2d8395cec689f01e6143",
+  "author_metadata_sha256": "c079a14e51ddef137885955fbeaf685bcf395ff6671549765e229ea243da43f3",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4124,38 +4124,76 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-01-to-02-01",
+      "config_sha256": "c870fae403879abc4e000c93f53ded8a0b47a50024a8a3a91429070532e529fa",
+      "window_start": "2026-12-01",
+      "window_end": "2026-12-02",
+      "rule_sha256": "c34dd696033a4673af63d80c6cdbbfa42935a104bc0510f702d228f781658455",
+      "screening_log_sha256": "2efbbaefbb83bff0ce86631e836f3b438068661cf6d254018cc1e6c8f2b15721",
+      "candidate_sha256": "2b091caffeb8694cc50c7fa37089717b8904c4ef8f81c1655ea606a176afbbc3",
+      "author_metadata_sha256": "ff1fe9a32b21cbb3cf67747d8836a972e79daf9f9a89e947e98a5c0173cba285",
+      "run_manifest_sha256": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-01-to-02-01",
+          "files": {
+            "candidates.json": "2b091caffeb8694cc50c7fa37089717b8904c4ef8f81c1655ea606a176afbbc3",
+            "coverage.json": "92d02b284337644ed636bdf09a8a7525ded1b452ef1b363ea17275837d3e46bf",
+            "collection-log.jsonl": "6f5b9d5fa2a5838fcd259723943bbbe16292eebd2d127098b18c7d99a514eb86",
+            "screening-log.jsonl": "50a0b18ec7acbdc9afe6fa30824459d52e6e3154c1c39e6cdee4ebb0855ae94d",
+            "inputs/manifest.json": "fee10b91b3ba01057df860932119764ddb8354d5b8f7ffdc5dfcc61da4272d8c",
+            "inputs/sources.json": "aa050e2a5b6528fab9331d899a2029d1a2b8adbb82c9e1c2ad7b4f3731fb466b",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "2b091caffeb8694cc50c7fa37089717b8904c4ef8f81c1655ea606a176afbbc3",
+          "rule_sha256": "c34dd696033a4673af63d80c6cdbbfa42935a104bc0510f702d228f781658455",
+          "screening_log_sha256": "2efbbaefbb83bff0ce86631e836f3b438068661cf6d254018cc1e6c8f2b15721"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "ff1fe9a32b21cbb3cf67747d8836a972e79daf9f9a89e947e98a5c0173cba285",
+          "audit": {
+            "path": "reports/runs/2026-12-01-to-02-01/screening-log.jsonl",
+            "sha256": "50a0b18ec7acbdc9afe6fa30824459d52e6e3154c1c39e6cdee4ebb0855ae94d"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "fd42f72769046bd1987e5e7901bb7d9313bddb9d0ceb187cbc93cf667aacd5b9"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 397,
-  "candidate_count": 9401,
+  "author_available_count": 399,
+  "candidate_count": 9494,
   "screening_counts": {
-    "excluded": 9002,
-    "core": 344,
+    "excluded": 9093,
+    "core": 346,
     "transferable_application": 53,
     "aps_accepted_awaiting_publication": 2,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 397
+    "included": 399
   },
-  "published_count": 341,
+  "published_count": 343,
   "accepted_count": 56,
   "latest_update": {
-    "run": "reports/runs/2026-11-30-to-12-01-01",
-    "reviewed_at": "2026-12-01T04:02:36.000580+00:00",
-    "newly_included_count": 7,
+    "run": "reports/runs/2026-12-01-to-02-01",
+    "reviewed_at": "2026-12-02T00:08:17.697079+00:00",
+    "newly_included_count": 2,
     "newly_included_dois": [
-      "10.1038/s42005-026-02959-z",
-      "10.1038/s42005-026-02976-y",
-      "10.1073/pnas.2627574123",
-      "10.1103/3k55-p1h6",
-      "10.1103/jmqh-dzrb",
-      "10.1103/r4v7-hl2z",
-      "10.1103/x4r4-7qdk"
+      "10.1063/5.0357068",
+      "10.1103/1x61-y5pv"
     ],
-    "accepted_to_published_count": 2,
+    "accepted_to_published_count": 1,
     "accepted_to_published_dois": [
-      "10.1103/67cd-tpzb",
-      "10.1103/scdp-4dsj"
+      "10.1103/ntf2-p2jl"
     ],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/mv7d-n229",
@@ -7619,9 +7657,138 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "6a8b84c3e24bd50e26a0bd6ac76539e6714ef91f0c1fc3e21f919b8abe523fed"
+    },
+    {
+      "current_run": "reports/runs/2026-12-01-to-02-01",
+      "candidate_sha256": "2b091caffeb8694cc50c7fa37089717b8904c4ef8f81c1655ea606a176afbbc3",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98"
+      },
+      "counts": {
+        "in_window": 141,
+        "newly_reviewed": 93,
+        "historically_reviewed": 133,
+        "state_updates": 42,
+        "categories": {
+          "excluded": 138,
+          "core": 3
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "c271b3464cfa7f564ea966d78c96a0d5723c7fbd83ea307c91ee0ff913cac048"
     }
   ],
   "included_assessments": [
+    {
+      "doi": "10.1103/ntf2-p2jl",
+      "scope_class": "core",
+      "publication_status": "published",
+      "assessment_sha256": "5817d0a833281b16247e8bd8b250ede839cb575eb4502558d9177bdde1441ef0",
+      "input_sha256": "21481212c2842bd64bb970cb8c7bc636a1c9fcc29de3d000007193e72af07f70",
+      "material_sha256": "9ec26a9cdece2e74eb035c8751f7984df169da6b6b03e751c6f6fd9aaa3c3153",
+      "review_evidence_kind": "abstract",
+      "review_evidence_sha256": "9ec26a9cdece2e74eb035c8751f7984df169da6b6b03e751c6f6fd9aaa3c3153",
+      "rule_sha256": "c34dd696033a4673af63d80c6cdbbfa42935a104bc0510f702d228f781658455",
+      "scope_authority": "assistant_abstract_screening",
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "6d9a17513063eba9cd7beb5f6bc0dfd68256a69b9b8b179cb3a6183f6b557823"
+    },
+    {
+      "doi": "10.1103/1x61-y5pv",
+      "scope_class": "core",
+      "publication_status": "accepted",
+      "assessment_sha256": "2047fc1adcdab01b98a837f49d66f9924334d0bd7421bc5269aa569f6ab61073",
+      "input_sha256": "5ae41f52e15a3cc79c305bc30b6a4ea158c56c6ffb67446870785355b1c23b16",
+      "material_sha256": "16d80b9d74f0b4a1b6c290d82340e9f9910f7087cda51783d7d558246e677541",
+      "review_evidence_kind": "abstract",
+      "review_evidence_sha256": "16d80b9d74f0b4a1b6c290d82340e9f9910f7087cda51783d7d558246e677541",
+      "rule_sha256": "c34dd696033a4673af63d80c6cdbbfa42935a104bc0510f702d228f781658455",
+      "scope_authority": "assistant_abstract_screening",
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "28c1a3625701c6472da8825190186f8754c291071ded5be31bfe7532502c3d80"
+    },
+    {
+      "doi": "10.1063/5.0357068",
+      "scope_class": "core",
+      "publication_status": "published",
+      "assessment_sha256": "c144d94fd58eb1674946bfd72b0d77c15dfe05f9a15cd345fc91023f868ae470",
+      "input_sha256": "b634af7bee1dd30653a934a8bee74f66fc7192054ffd5c459eee15da45d45857",
+      "material_sha256": "858ef65388c574ce40936c6588150d4e50c7ca2bee8d7053b49f2612072183f8",
+      "review_evidence_kind": "abstract",
+      "review_evidence_sha256": "858ef65388c574ce40936c6588150d4e50c7ca2bee8d7053b49f2612072183f8",
+      "rule_sha256": "c34dd696033a4673af63d80c6cdbbfa42935a104bc0510f702d228f781658455",
+      "scope_authority": "assistant_abstract_screening",
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "d4123de034e45580e9d6f60aa532d422c0c99054a808840967095749b81ba737"
+    },
     {
       "doi": "10.1103/x4r4-7qdk",
       "scope_class": "core",
@@ -8769,20 +8936,6 @@
       "scope_authority": "assistant_abstract_screening",
       "author_metadata_status": "available",
       "author_metadata_sha256": "6b0cf8ff1b0fdf3b24a04b219f33b0cc87fbbcb181d973bad1d3557b4d791d55"
-    },
-    {
-      "doi": "10.1103/ntf2-p2jl",
-      "scope_class": "core",
-      "publication_status": "accepted",
-      "assessment_sha256": "799b7bf8166073e06edd3104d51040be25d655d751f32b384a0006e2acb7a1b6",
-      "input_sha256": "37829a5edc6606ba8b5d9c2db2a7cd34d5c6eb23282796a6c7c95715143a3ca0",
-      "material_sha256": "ff29ea4d5bdf07b747f914dc84213bfbaeb772f60e844745d10863dbd3d0de7f",
-      "review_evidence_kind": "abstract",
-      "review_evidence_sha256": "ff29ea4d5bdf07b747f914dc84213bfbaeb772f60e844745d10863dbd3d0de7f",
-      "rule_sha256": "44e680a71a23b89d69c22310e8b0bced4f60a580bf2efef120dfbd84362940f9",
-      "scope_authority": "assistant_abstract_screening",
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "0ff5f7c6a641cf1b8bd4793927634e456aaa269b453f38e107c413eac9b5dafd"
     },
     {
       "doi": "10.1103/kwr4-pzn2",
@@ -13181,5 +13334,5 @@
       "author_metadata_sha256": "c91705c243afb46ad8699fee9ad0a4dbb45ff276879200732a8a6435ae823232"
     }
   ],
-  "daily_suggestions_sha256": "873c5f7934e58c114b64f9917970977cca70944d5aaf6c5a8175177651a8d9ec"
+  "daily_suggestions_sha256": "55f026acb2812fb925ac79889691322f5b07a737d730cd66d58a6360080ee019"
 }

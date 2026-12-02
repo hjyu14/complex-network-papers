@@ -64,6 +64,22 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             s.validate_non_target_type(conflicting,[{'kind':events[0]['kind'],'data':{**mapping,'record_sha256':s.digest(conflicting)}}],decision)
 
+    def test_non_target_directory_mapping_requires_exact_frozen_entry(self):
+        article = 'https://example.org/article'
+        directory = 'https://example.org/articles?page=1'
+        record = {**self.r, 'publisher_records': [{'article_type':'World View',
+                  'article_url':article, 'directory_url':directory}]}
+        decision = {'category':'excluded','hard_checks':{'type':{'status':'verified','value':'Editorial'}}}
+        mapping = {'doi':record['doi'], 'official_type':'World View', 'article_type':'Editorial',
+                   'record_sha256':s.digest(record), 'reason':'Official authored opinion',
+                   'reviewer':'Actual reviewer', 'source_url':directory, 'item_url':article}
+        s.validate_non_target_type(record, [{'kind':'publisher_type_mapping_reviewed','data':mapping}], decision)
+        for changes in [{'item_url':None}, {'item_url':'https://example.org/other'},
+                        {'source_url':directory.replace('page=1','page=2')}]:
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                events = [{'kind':'publisher_type_mapping_reviewed','data':{**mapping, **changes}}]
+                s.validate_non_target_type(record, events, decision)
+
     def test_official_news_section_names_remain_type_exclusions(self):
         for typ in ['Muse', 'Technology Feature', 'This Week In Pnas']:
             decision = {'category':'excluded','hard_checks':{'type':{'status':'verified','value':typ}}}
