@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T01:37:37.543532+00:00",
+  "generated_at": "2026-12-03T02:12:03.628494+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-02",
-  "window_days": 93,
+  "window_end": "2026-12-03",
+  "window_days": 94,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "5aec5de8f2147ddd6aaddba3eabba59ec02e9867b84f2d8395cec689f01e6143",
-  "author_metadata_sha256": "c079a14e51ddef137885955fbeaf685bcf395ff6671549765e229ea243da43f3",
+  "reading_notes_sha256": "13d12df8bd8a5f266586fcf0fc9c8aabfb25ba2e92de4a47be3aba970ca3809f",
+  "author_metadata_sha256": "fe007580e7b45a2db1a5c3cc53efc8eecb4c582b9e8de51a4eb91799c91719b4",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4168,9 +4168,97 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-11-23-nature-backfill-01",
+      "config_sha256": "8b949a894c816389ba97a6e0d757793822fc1f4515cc5d8de63efacee8865dd2",
+      "window_start": "2026-11-23",
+      "window_end": "2026-11-23",
+      "rule_sha256": "a38d9c3b6fc77ae1c7a54847eb1f278afdcd3c2b34ff56ad74005d8c3e15163f",
+      "screening_log_sha256": "1a77ca9cfa37856278675cf0d5a727fc5e707dbf6dbadc522a81f0ca11eb3695",
+      "candidate_sha256": "7d2ac16f4f5ce7352b731d9695e63fd6f4d069189f22a3c6ae328e66194818d9",
+      "author_metadata_sha256": "dd18df0ed3ce38f5aa5451b05d9fffa99c2997e360cb5f0f2db58e976163c6ee",
+      "run_manifest_sha256": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-11-23-nature-backfill-01",
+          "files": {
+            "candidates.json": "7d2ac16f4f5ce7352b731d9695e63fd6f4d069189f22a3c6ae328e66194818d9",
+            "coverage.json": "6f358c37d60db55f53c12bad671b7797990366bf54b34c41f5cdebed39b8ecd3",
+            "collection-log.jsonl": "eb6b2923d99fd8060a385faeb3a3a473efa0717537241373db300eeaa5c87d0f",
+            "screening-log.jsonl": "326bc7ba03b032ebea16a022493b2742104954417d8f65ce66dc9d77910647d9",
+            "inputs/manifest.json": "29311b72e3cac240af624abb97fdc548587259cc511eb3f5405d9ad39f442f3f",
+            "inputs/sources.json": "99dfea8f348f342588f6732588a9028fd6465db9f33203e351ee45aff3c0dc4c",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "7d2ac16f4f5ce7352b731d9695e63fd6f4d069189f22a3c6ae328e66194818d9",
+          "rule_sha256": "a38d9c3b6fc77ae1c7a54847eb1f278afdcd3c2b34ff56ad74005d8c3e15163f",
+          "screening_log_sha256": "1a77ca9cfa37856278675cf0d5a727fc5e707dbf6dbadc522a81f0ca11eb3695"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "dd18df0ed3ce38f5aa5451b05d9fffa99c2997e360cb5f0f2db58e976163c6ee",
+          "audit": {
+            "path": "reports/runs/2026-11-23-nature-backfill-01/screening-log.jsonl",
+            "sha256": "326bc7ba03b032ebea16a022493b2742104954417d8f65ce66dc9d77910647d9"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "dd3125cb137f1a984098bac3ec1f0c1837b9a94eabf9f902d40f2d939f6ba990"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-02-to-03-01",
+      "config_sha256": "82d1b732b10fa2c598accd71878195ecf2ac784166feb7171c0bf55b3bfa2cf9",
+      "window_start": "2026-12-02",
+      "window_end": "2026-12-03",
+      "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+      "screening_log_sha256": "ae6b2950bde177d0115eefa68e1d0b34dbf2612a105e42557ebf753f9a594bf0",
+      "candidate_sha256": "9c516da40f2738c8fe189bbdd19fa289b7f427b9513ecdbd201f1d8cbfec764c",
+      "author_metadata_sha256": "d4fb7c8b0cfe07fe208b42561ab37ec12cb1cebc72defc854fe7b12de0767e3b",
+      "run_manifest_sha256": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-02-to-03-01",
+          "files": {
+            "candidates.json": "9c516da40f2738c8fe189bbdd19fa289b7f427b9513ecdbd201f1d8cbfec764c",
+            "coverage.json": "9f7badd6822be9866d9c4848edd599491ca4c5c3ba94d46f3f40ab9b1dd014ab",
+            "collection-log.jsonl": "a4c05aa05da348a087ce45be6e144d8db9901c2cdab48eb9c9786ab99fc656b8",
+            "screening-log.jsonl": "41422c35921da5bccb1716fd0a01c2c68f41b9e94f11c10ec5e02b9c1c67a800",
+            "inputs/manifest.json": "81d7747092658ccc399c77115fdab006f1771528b962dfb07ecc052a275f67f0",
+            "inputs/sources.json": "cc9e088f8973f4d3311c0d0e39f721ca194874475fe7791fc1a196af61f709a6",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "9c516da40f2738c8fe189bbdd19fa289b7f427b9513ecdbd201f1d8cbfec764c",
+          "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+          "screening_log_sha256": "ae6b2950bde177d0115eefa68e1d0b34dbf2612a105e42557ebf753f9a594bf0"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "d4fb7c8b0cfe07fe208b42561ab37ec12cb1cebc72defc854fe7b12de0767e3b",
+          "audit": {
+            "path": "reports/runs/2026-12-02-to-03-01/screening-log.jsonl",
+            "sha256": "41422c35921da5bccb1716fd0a01c2c68f41b9e94f11c10ec5e02b9c1c67a800"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "69ff71533b5aaf520fded38055350647cb66a2cd809a3e6b8ce1ea92f610d6e7"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 399,
+  "author_available_count": 402,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -4320,8 +4408,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1181,
-      "publisher_verified_inventory_count": 1181,
+      "candidate_count": 1232,
+      "publisher_verified_inventory_count": 1232,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -4838,6 +4926,15 @@
         },
         {
           "window_start": "2026-11-23",
+          "window_end": "2026-11-23",
+          "journal": "Nature",
+          "candidate_count": 14,
+          "publisher_verified_inventory_count": 14,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-11-23",
           "window_end": "2026-11-24",
           "journal": "Nature",
           "candidate_count": 11,
@@ -4914,6 +5011,15 @@
           "journal": "Nature",
           "candidate_count": 12,
           "publisher_verified_inventory_count": 12,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "Nature",
+          "candidate_count": 49,
+          "publisher_verified_inventory_count": 49,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -5483,13 +5589,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2548,
-      "publisher_verified_inventory_count": 2540,
+      "candidate_count": 2572,
+      "publisher_verified_inventory_count": 2564,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6041,13 +6156,22 @@
           "publisher_verified_inventory_count": 24,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "NC",
+          "candidate_count": 24,
+          "publisher_verified_inventory_count": 24,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NMI",
-      "candidate_count": 42,
-      "publisher_verified_inventory_count": 42,
+      "candidate_count": 43,
+      "publisher_verified_inventory_count": 43,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -6594,6 +6718,15 @@
         {
           "window_start": "2026-12-01",
           "window_end": "2026-12-02",
+          "journal": "NMI",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
           "journal": "NMI",
           "candidate_count": 1,
           "publisher_verified_inventory_count": 1,
@@ -7157,13 +7290,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 125,
-      "publisher_verified_inventory_count": 125,
+      "candidate_count": 126,
+      "publisher_verified_inventory_count": 126,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7715,13 +7857,22 @@
           "publisher_verified_inventory_count": 4,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "PRX",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1002,
-      "publisher_verified_inventory_count": 1002,
+      "candidate_count": 1015,
+      "publisher_verified_inventory_count": 1015,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -8273,13 +8424,22 @@
           "publisher_verified_inventory_count": 46,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "PRL",
+          "candidate_count": 23,
+          "publisher_verified_inventory_count": 23,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "SA",
-      "candidate_count": 1123,
-      "publisher_verified_inventory_count": 1123,
+      "candidate_count": 1162,
+      "publisher_verified_inventory_count": 1162,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -8831,13 +8991,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "SA",
+          "candidate_count": 39,
+          "publisher_verified_inventory_count": 39,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1283,
-      "publisher_verified_inventory_count": 1283,
+      "candidate_count": 1300,
+      "publisher_verified_inventory_count": 1300,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9387,6 +9556,15 @@
           "journal": "PNAS",
           "candidate_count": 21,
           "publisher_verified_inventory_count": 21,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "PNAS",
+          "candidate_count": 17,
+          "publisher_verified_inventory_count": 17,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -9947,13 +10125,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "CP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 520,
-      "publisher_verified_inventory_count": 520,
+      "candidate_count": 530,
+      "publisher_verified_inventory_count": 530,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10505,13 +10692,22 @@
           "publisher_verified_inventory_count": 14,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "PRResearch",
+          "candidate_count": 14,
+          "publisher_verified_inventory_count": 14,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRE",
-      "candidate_count": 707,
-      "publisher_verified_inventory_count": 707,
+      "candidate_count": 712,
+      "publisher_verified_inventory_count": 712,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11063,13 +11259,22 @@
           "publisher_verified_inventory_count": 17,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "PRE",
+          "candidate_count": 12,
+          "publisher_verified_inventory_count": 12,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "Chaos",
-      "candidate_count": 150,
-      "publisher_verified_inventory_count": 150,
+      "candidate_count": 152,
+      "publisher_verified_inventory_count": 152,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11621,13 +11826,22 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "Chaos",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NP",
-      "candidate_count": 105,
-      "publisher_verified_inventory_count": 105,
+      "candidate_count": 107,
+      "publisher_verified_inventory_count": 107,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12134,33 +12348,45 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-02",
+          "window_end": "2026-12-03",
+          "journal": "NP",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 9494,
+  "candidate_count": 9659,
   "screening_counts": {
-    "excluded": 9093,
-    "core": 346,
+    "excluded": 9255,
+    "core": 349,
     "transferable_application": 53,
     "aps_accepted_awaiting_publication": 2,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 399
+    "included": 402
   },
-  "published_count": 343,
-  "accepted_count": 56,
+  "published_count": 349,
+  "accepted_count": 53,
   "latest_update": {
-    "run": "reports/runs/2026-12-01-to-02-01",
-    "reviewed_at": "2026-12-02T00:08:17.697079+00:00",
-    "newly_included_count": 2,
+    "run": "reports/runs/2026-12-02-to-03-01",
+    "reviewed_at": "2026-12-03T02:01:00.459801+00:00",
+    "newly_included_count": 3,
     "newly_included_dois": [
-      "10.1063/5.0357068",
-      "10.1103/1x61-y5pv"
+      "10.1038/s41586-026-11343-4",
+      "10.1063/5.0358557",
+      "10.1073/pnas.2609991123"
     ],
-    "accepted_to_published_count": 1,
+    "accepted_to_published_count": 3,
     "accepted_to_published_dois": [
-      "10.1103/ntf2-p2jl"
+      "10.1103/kghv-ffjq",
+      "10.1103/m49t-nsyx",
+      "10.1103/ssn3-44gk"
     ],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/mv7d-n229",
@@ -12175,6 +12401,480 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1103/ssn3-44gk",
+      "url": "https://doi.org/10.1103/ssn3-44gk",
+      "title": "Emergence of Open Chemical Reaction Network Thermodynamics within Closed Systems",
+      "authors": [
+        "Benedikt Remlein",
+        "Massimiliano Esposito",
+        "Francesco Avanzini"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "19e7e6abca19799bbb91c937c90346224f8297e432f587c2aa96ec76248b75e6",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fssn3-44gk",
+      "author_retrieved_at": "2026-12-03T00:31:08.111032+00:00",
+      "author_basis": "Crossref author list; exact DOI, normalized publisher title and whitelist ISSN independently confirmed.",
+      "journal": "Physical Review X",
+      "journal_short": "PRX",
+      "issns": [
+        "2160-3308"
+      ],
+      "date": "2026-12-02",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-02",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/prx/abstract/10.1103/ssn3-44gk",
+        "published_date": "2026-12-02"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-10-15",
+      "published_date": "2026-12-02",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "正式版核对结论一致。开放反应网络的动力学和热力学由有限封闭网络在时间尺度与物种丰度分离时涌现，并给出适用时间。",
+        "material_sha256": "74ff10c94591fbbdcc57894f9d40b421e511b05c271b6717f6df7ede612393f0",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prx/abstract/10.1103/ssn3-44gk"
+        ]
+      },
+      "categories": [
+        "other"
+      ],
+      "scope_class": "core",
+      "note_en": "Timescale and abundance separation explain when open-network thermodynamics emerges within finite closed reaction networks and how long that description holds.",
+      "note_zh": "时间尺度与丰度分离使有限闭合化学反应网络表现出开放网络热力学，并限定这一描述的适用时间。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "5ae7954d335803dd6a14fa355ecfd4110e1cb84ddcf38bf0f91aa1f1d9fad535",
+      "input_sha256": "2e72a01cab52ce3795faa7228eb0cf310bd99976d39a004d8663ff4fd6e05d43",
+      "material_sha256": "74ff10c94591fbbdcc57894f9d40b421e511b05c271b6717f6df7ede612393f0",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "74ff10c94591fbbdcc57894f9d40b421e511b05c271b6717f6df7ede612393f0",
+      "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+      "featured": "PRX",
+      "evidence": [
+        "正式版核对结论一致。开放反应网络的动力学和热力学由有限封闭网络在时间尺度与物种丰度分离时涌现，并给出适用时间。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fssn3-44gk",
+      "evidence_url": "https://journals.aps.org/prx/abstract/10.1103/ssn3-44gk",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-10-15",
+        "published_date": "2026-12-02",
+        "previous_run": "reports/runs/2026-10-15-to-16-01",
+        "source_run": "reports/runs/2026-12-02-to-03-01",
+        "audit_sha256": "a92a89ef40007061b2200cb32c32f394927521ad3016259e44f367e290616fd8",
+        "previous_assessment_sha256": "c63c225ec0bf06229723adc81bada499df986d734c1b3bd510d10cd008ae6f9b",
+        "assessment_sha256": "5ae7954d335803dd6a14fa355ecfd4110e1cb84ddcf38bf0f91aa1f1d9fad535"
+      }
+    },
+    {
+      "doi": "10.1103/m49t-nsyx",
+      "url": "https://doi.org/10.1103/m49t-nsyx",
+      "title": "Micromechanical statistical model links induced nematic order to mechanical response in fiber networks",
+      "authors": [
+        "Ehud Haimov",
+        "Yoni Koren",
+        "Ayelet Lesman",
+        "Jonathan V. Selinger",
+        "Yair Shokef"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "136ddd163984f39caccbde9e56a93f7a84f6f975771c40d9aa318d0dcbc0ff62",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fm49t-nsyx",
+      "author_retrieved_at": "2026-12-03T00:31:11.352089+00:00",
+      "author_basis": "Crossref author list; exact DOI, normalized publisher title and whitelist ISSN independently confirmed.",
+      "journal": "Physical Review Research",
+      "journal_short": "PRResearch",
+      "issns": [
+        "2643-1564"
+      ],
+      "date": "2026-12-02",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-02",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/prresearch/abstract/10.1103/m49t-nsyx",
+        "published_date": "2026-12-02"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-10",
+      "published_date": "2026-12-02",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "正式版明确以统计模型和离散网模拟比较取向、致密化与远程形变，延续原接收稿收录。",
+        "material_sha256": "8c27840541d2b1a8ae6063ddf6439d33418926b95713466867a0d1319920562e",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prresearch/abstract/10.1103/m49t-nsyx"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "A statistical model and discrete-network simulations link fiber reorientation, densification and buckling to the reach of cell-induced deformation.",
+      "note_zh": "比较统计理论与离散网络模拟，解释纤维的取向、致密化和屈曲如何影响细胞诱导变形的传播。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "e6371609007b0b15849a49405026a8fef65af4ad093c9d203cd8b66c1086f363",
+      "input_sha256": "cef9c77c3454f55c3edbcce9842515731e2510f3da004dc338ddb78948918cdc",
+      "material_sha256": "8c27840541d2b1a8ae6063ddf6439d33418926b95713466867a0d1319920562e",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "8c27840541d2b1a8ae6063ddf6439d33418926b95713466867a0d1319920562e",
+      "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+      "featured": null,
+      "evidence": [
+        "正式版明确以统计模型和离散网模拟比较取向、致密化与远程形变，延续原接收稿收录。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fm49t-nsyx",
+      "evidence_url": "https://journals.aps.org/prresearch/abstract/10.1103/m49t-nsyx",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-10",
+        "published_date": "2026-12-02",
+        "previous_run": "reports/runs/2026-11-10-to-11-01",
+        "source_run": "reports/runs/2026-12-02-to-03-01",
+        "audit_sha256": "a92a89ef40007061b2200cb32c32f394927521ad3016259e44f367e290616fd8",
+        "previous_assessment_sha256": "7b18cc504282254d2c12a621be7d8022dea68363bc3e8e1e62db3ac22154d3af",
+        "assessment_sha256": "e6371609007b0b15849a49405026a8fef65af4ad093c9d203cd8b66c1086f363"
+      }
+    },
+    {
+      "doi": "10.1103/kghv-ffjq",
+      "url": "https://doi.org/10.1103/kghv-ffjq",
+      "title": "Inferring concepts from noisy examples in Hopfield-like neural networks",
+      "authors": [
+        "Marco Benedetti",
+        "Victor Dotsenko",
+        "Giulia Fischetti",
+        "Enzo Marinari",
+        "Gleb Oshanin"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "2486028f536b286bf297a2cad44a9be504f84cdc67bba2dc0cdbea41d488798b",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fkghv-ffjq",
+      "author_retrieved_at": "2026-12-03T00:31:14.941603+00:00",
+      "author_basis": "Crossref author list; exact DOI, normalized publisher title and whitelist ISSN independently confirmed.",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-02",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-02",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/kghv-ffjq",
+        "published_date": "2026-12-02"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-12",
+      "published_date": "2026-12-02",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "正式版仍直接比较 Hopfield 型集体吸引子和学习规则导致的泛化及相变。",
+        "material_sha256": "aae9bc38be194a24468777f354a6d7ef76c8d20d0e69c210e7fd42468001acf3",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/kghv-ffjq"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "A learning rule that corrects correlations across examples changes concept generalization and collective attractor states in Hopfield-like networks.",
+      "note_zh": "改变 Hopfield 型吸引子网络学习中对示例相关性的校正，分析含噪样本的概念泛化与集体状态。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "3a9739a4992443e12a3430521c57d18c7ab8c2432bd3ceaaa77c7453dcb73f81",
+      "input_sha256": "929eaf43925a8f3cddf635fd9bf6d815e424e721bfbcf6e2c5316da3cb0c6dc1",
+      "material_sha256": "aae9bc38be194a24468777f354a6d7ef76c8d20d0e69c210e7fd42468001acf3",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "aae9bc38be194a24468777f354a6d7ef76c8d20d0e69c210e7fd42468001acf3",
+      "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+      "featured": null,
+      "evidence": [
+        "正式版仍直接比较 Hopfield 型集体吸引子和学习规则导致的泛化及相变。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fkghv-ffjq",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/kghv-ffjq",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-12",
+        "published_date": "2026-12-02",
+        "previous_run": "reports/runs/2026-11-12-to-13-01",
+        "source_run": "reports/runs/2026-12-02-to-03-01",
+        "audit_sha256": "a92a89ef40007061b2200cb32c32f394927521ad3016259e44f367e290616fd8",
+        "previous_assessment_sha256": "76caba491058f85a91cf338291b5764c6c1012e839883067f63b673c78ca742e",
+        "assessment_sha256": "3a9739a4992443e12a3430521c57d18c7ab8c2432bd3ceaaa77c7453dcb73f81"
+      }
+    },
+    {
+      "doi": "10.1073/pnas.2609991123",
+      "url": "https://doi.org/10.1073/pnas.2609991123",
+      "title": "Intrinsic fluctuations constrain mechanical information in active cytoskeletal networks",
+      "authors": [
+        "Xilai Xiao",
+        "Sheng Chen",
+        "Vikrant Yadav",
+        "Ian Linsmeier",
+        "Michael P. Murrell"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "65a7df1bffdfab73eb144edccda7e18a380a29ebd2912790d7b396a097785390",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2609991123",
+      "author_retrieved_at": "2026-12-03T00:31:17.744700+00:00",
+      "author_basis": "Crossref author list; exact DOI, normalized publisher title and whitelist ISSN independently confirmed.",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-02",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-02",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2609991123",
+        "published_date": "2026-12-02"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-02",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Explicit official title, journal and directory article type."
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "In a reconstituted active cytoskeletal network, local fluctuations limit mechanical resolution, while force propagation and filament bundling couple signals across sites.",
+      "note_zh": "在重构的活性细胞骨架网络中，局部涨落限制机械状态的分辨，力传播与丝束重组影响不同位置能否独立编码。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "cd9429db9c297465a5e2103c64887471cbc50d7cba2e2fcd007cb8f52d56a2cd",
+      "input_sha256": "c7f84b9d17033d084704e0a089ae92d16d5d6f627ae244a4bb130d4137affc2b",
+      "material_sha256": "91d6d367764ceeaf3ab7f14a978cf18face175bfad04366373ae0d22571e3607",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "91d6d367764ceeaf3ab7f14a978cf18face175bfad04366373ae0d22571e3607",
+      "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+      "featured": "PNAS",
+      "evidence": [
+        "以活性细胞骨架丝网为对象，区分局部涨落、跨位置的力传播与集体成束如何共同约束独立机械信息的分辨、编码和耦合。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2609991123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2609991123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1063/5.0358557",
+      "url": "https://doi.org/10.1063/5.0358557",
+      "title": "The effect of asymmetric aspirations and Q-learning on cooperation in dynamic higher-order networks",
+      "authors": [
+        "Yuping Li",
+        "Wensheng Jia"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "05fd993ca349e8a84e7797c95e08ab759cf218481dbc23f59fa82b07c5a89eb2",
+      "author_source_url": "https://api.crossref.org/works/10.1063%2F5.0358557",
+      "author_retrieved_at": "2026-12-03T00:31:24.108149+00:00",
+      "author_basis": "Crossref author list; exact DOI, normalized publisher title and whitelist ISSN independently confirmed.",
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "journal_short": "Chaos",
+      "issns": [
+        "1054-1500",
+        "1089-7682"
+      ],
+      "date": "2026-12-02",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-02",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://pubs.aip.org/aip/cha/article/36/12/123104/3409573/The-effect-of-asymmetric-aspirations-and-Q",
+        "published_date": "2026-12-02"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-02",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "建立策略与高阶组成员关系共同演化的模型，检验非对称抱负和强化学习如何改变组结构与合作，并指出强社会困境限制效果。",
+        "material_sha256": "58aa7702726d9f0638c9dcc59cb4c7db4d0c7cc7de1d8c3809fe949a74882ceb",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://api.crossref.org/works/10.1063%2F5.0358557"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Asymmetric aspirations and reinforcement learning promote cooperation in a model with adaptive higher-order groups, with weaker gains in stronger social dilemmas.",
+      "note_zh": "在策略与群组成员关系共同演化的高阶网络中，非对称抱负和强化学习促进合作，效果在冲突更强的博弈中减弱。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "44347b743ab6fd17dee75309616816ae568ece6d1a0315e9c3e0d44c6b2f76b2",
+      "input_sha256": "52e656e28303d8c6482cc0615eebbc4c4ef4c4426f77e9a5d9744dbe19fad0b0",
+      "material_sha256": "58aa7702726d9f0638c9dcc59cb4c7db4d0c7cc7de1d8c3809fe949a74882ceb",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "58aa7702726d9f0638c9dcc59cb4c7db4d0c7cc7de1d8c3809fe949a74882ceb",
+      "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+      "featured": null,
+      "evidence": [
+        "建立策略与高阶组成员关系共同演化的模型，检验非对称抱负和强化学习如何改变组结构与合作，并指出强社会困境限制效果。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1063%2F5.0358557",
+      "evidence_url": "https://api.crossref.org/works/10.1063%2F5.0358557",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41586-026-11343-4",
+      "url": "https://doi.org/10.1038/s41586-026-11343-4",
+      "title": "Topologically selective deconstruction of polymers",
+      "authors": [
+        "Anna G. Davis",
+        "Juan A. Cintron-Cruz",
+        "Sullivan Fitz",
+        "Myounguk Kim",
+        "Kwangwook Ko",
+        "Eduard O. Bobylev",
+        "Steven Worthington",
+        "Monica Olvera de la Cruz",
+        "Stephen L. Craig",
+        "Jeremiah A. Johnson"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "b2baedf4088d541925590d926f87afbab133ac1cd9d153e1bf415d9cddb158f9",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41586-026-11343-4",
+      "author_retrieved_at": "2026-12-03T00:31:20.925436+00:00",
+      "author_basis": "Crossref author list; exact DOI, normalized publisher title and whitelist ISSN independently confirmed.",
+      "journal": "Nature",
+      "journal_short": "Nature",
+      "issns": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "date": "2026-12-02",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-02",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.nature.com/articles/s41586-026-11343-4",
+        "published_date": "2026-12-02"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-02",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit official title, journal and directory article type."
+      },
+      "categories": [
+        "network_structure",
+        "network_resilience"
+      ],
+      "scope_class": "core",
+      "note_en": "Comparing bond cleavage at different topological positions in polymer networks shows how connection loss can be separated from stiffness loss during early deconstruction.",
+      "note_zh": "比较聚合物网络中不同拓扑位置的连接断裂，说明连接损失与刚度下降可以在降解早期分离。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "01ac930e8da95c21bdbc1295467820c5203895e1c88d082318ab014c892ec75f",
+      "input_sha256": "dc998d7b1e1017a802f949b77fef32b65496169f651db15feac54cc47f6b5b91",
+      "material_sha256": "be575b9060b30a9a0a290a65c4dc0953574646d3d0af54146b642350ca3ed289",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "be575b9060b30a9a0a290a65c4dc0953574646d3d0af54146b642350ca3ed289",
+      "rule_sha256": "3a333ded69f5ff09b9f9e3c84dde275c9d9feb0f5d03ba9126b66ba5f62facbe",
+      "featured": "Nature",
+      "evidence": [
+        "通过对比高分子网络中不同位置的连接断裂，检验环结构和网孔如何影响降解选择性，并区分化学连接损失与力学完整性。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41586-026-11343-4",
+      "evidence_url": "https://www.nature.com/articles/s41586-026-11343-4",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1103/ntf2-p2jl",
       "url": "https://doi.org/10.1103/ntf2-p2jl",
@@ -20889,88 +21589,6 @@
       }
     },
     {
-      "doi": "10.1103/kghv-ffjq",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/kghv-ffjq",
-      "title": "Inferring concepts from noisy examples in Hopfield-like neural networks",
-      "authors": [
-        "Marco Benedetti",
-        "Victor Dotsenko",
-        "Giulia Fischetti",
-        "Enzo Marinari",
-        "Gleb Oshanin"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "c8c0d9dcce6610e22231f4f49393d448163c77186cfd45ebc927ff70325de6e4",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fkghv-ffjq",
-      "author_retrieved_at": "2026-11-13T00:08:09.984860+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-11-12",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-12",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-12",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/kghv-ffjq"
-        ],
-        "basis_detail": "Actual current publisher directory date and Crossref checked; included former accepted papers additionally had their current published header/meta and explicit Abstract reread. Prior accepted dates retained from the effective earlier collection and its original bound sources, not inferred from publication date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-12",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "c7bda6b2f26806f86b0ed6f4e020cf45bf2113ed86d345e0386bb21a3694d892",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/kghv-ffjq"
-        ],
-        "basis": "Primary actual explicit Abstract reading verifies original research, not a precise official subtype.",
-        "supporting_reason": "A population-correlation-adjusted pseudo-inverse rule in Hopfield-like attractor networks changes memory/concept retrieval and generalization. Replica theory and simulations characterize coexisting thermodynamic attractor states, transitions and stronger replica-symmetry breaking, directly studying collective associative-network dynamics."
-      },
-      "categories": [
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "A population-correlation-adjusted learning rule changes memory retrieval, concept generalization and replica-symmetry breaking in Hopfield-like attractor networks.",
-      "note_zh": "在 Hopfield 类吸引子网络中调整群体相关性，分析含噪样本的记忆检索、概念泛化及副本对称破缺。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "76caba491058f85a91cf338291b5764c6c1012e839883067f63b673c78ca742e",
-      "input_sha256": "7c2b1e74ee73829c4e9212325beab123d9fd80b1cb5ab4058fd5fcc8d39c2741",
-      "material_sha256": "c7bda6b2f26806f86b0ed6f4e020cf45bf2113ed86d345e0386bb21a3694d892",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "c7bda6b2f26806f86b0ed6f4e020cf45bf2113ed86d345e0386bb21a3694d892",
-      "rule_sha256": "6b48b7075e53090beb85c85b11b52cac7da0ad8cdf63964b80a9465275366258",
-      "featured": null,
-      "evidence": [
-        "A population-correlation-adjusted pseudo-inverse rule in Hopfield-like attractor networks changes memory/concept retrieval and generalization. Replica theory and simulations characterize coexisting thermodynamic attractor states, transitions and stronger replica-symmetry breaking, directly studying collective associative-network dynamics."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fkghv-ffjq",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/kghv-ffjq",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
       "doi": "10.1103/jjkq-826w",
       "url": "https://journals.aps.org/pre/accepted/10.1103/jjkq-826w",
       "title": "Coevolution of epidemic dynamics and network topology driven by disease fatality and waning immunity",
@@ -21737,88 +22355,6 @@
         "previous_assessment_sha256": "4b52ace911af2a2d88ddaed002c694a83aa4eec69e504f70870677cb54c33d32",
         "assessment_sha256": "1d229ec6b3d5f4009fa54b95057e680ad73f00fb669cbc9fdef44adff430a454"
       }
-    },
-    {
-      "doi": "10.1103/m49t-nsyx",
-      "url": "https://journals.aps.org/prresearch/accepted/10.1103/m49t-nsyx",
-      "title": "Micromechanical statistical model links induced nematic order to mechanical response in fiber networks",
-      "authors": [
-        "Ehud Haimov",
-        "Yoni Koren",
-        "Ayelet Lesman",
-        "Jonathan V. Selinger",
-        "Yair Shokef"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "b43ef6ecc2c09b572f0d722f993b4a292eb8022b3cb1f5bdf03123aa819e9347",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fm49t-nsyx",
-      "author_retrieved_at": "2026-11-11T00:11:35.118687+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review Research",
-      "journal_short": "PRResearch",
-      "issns": [
-        "2643-1564"
-      ],
-      "date": "2026-11-10",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-10",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-10",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/prresearch/accepted/10.1103/m49t-nsyx"
-        ],
-        "basis_detail": "Actual current official directory date; included published transition additionally verified on current formal article header and Abstract. Accepted date not claimed as published date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-10",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "e4d242d9287593aaa0275d7aafb168749f48a51113befc2086951ebd10d6f357",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/prresearch/accepted/10.1103/m49t-nsyx"
-        ],
-        "basis": "Primary actual explicit Abstract reading confirms original research; exact official subtype not invented.",
-        "supporting_reason": "A statistical micromechanical model links fiber-network reorientation and densification to nonlinear mechanical response; network orientational organization predicts elasticity and the spatial propagation of cell-induced deformation, with discrete-network simulation comparisons."
-      },
-      "categories": [
-        "network_structure",
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "A statistical micromechanical model links fiber-network orientational order and densification to nonlinear mechanical response, with comparisons to discrete-network simulations. Currently accepted.",
-      "note_zh": "统计微观力学模型将纤维网络的取向有序化、致密化与非线性力学响应相联系，并与离散网络模拟比较，当前为接收稿。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "7b18cc504282254d2c12a621be7d8022dea68363bc3e8e1e62db3ac22154d3af",
-      "input_sha256": "0fd39d3e4160a60a87f909216cc45d9fd28267e62c583e9e0095381f69504898",
-      "material_sha256": "e4d242d9287593aaa0275d7aafb168749f48a51113befc2086951ebd10d6f357",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "e4d242d9287593aaa0275d7aafb168749f48a51113befc2086951ebd10d6f357",
-      "rule_sha256": "6deb60a44a559f1076b66b2765ec3f4bf9d36e42f93e018bafbf2a06c5863455",
-      "featured": null,
-      "evidence": [
-        "A statistical micromechanical model links fiber-network reorientation and densification to nonlinear mechanical response; network orientational organization predicts elasticity and the spatial propagation of cell-induced deformation, with discrete-network simulation comparisons."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fm49t-nsyx",
-      "evidence_url": "https://journals.aps.org/prresearch/accepted/10.1103/m49t-nsyx",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
     },
     {
       "doi": "10.1103/6873-nqff",
@@ -30254,78 +30790,6 @@
         "previous_assessment_sha256": "1f64472aaa0521e6413802ce6da9c74d08eaeb6d2bf83ed7feaf05246f17cdb9",
         "assessment_sha256": "588aed3113f2ef4410fab4f304ad89e099cda9d3634ee8f9404e50bcaf11c8fa"
       }
-    },
-    {
-      "doi": "10.1103/ssn3-44gk",
-      "url": "https://journals.aps.org/prx/accepted/10.1103/ssn3-44gk",
-      "title": "Emergence of open chemical reaction network thermodynamics within closed systems",
-      "authors": [
-        "Benedikt Remlein",
-        "Massimiliano Esposito",
-        "Francesco Avanzini"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "6eec72e76f7da7b7a158373f7fe48d0ccc1bb7a56a1bb0df898d446a0ab5595b",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fssn3-44gk",
-      "author_retrieved_at": "2026-10-16T00:45:39.739180+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review X",
-      "journal_short": "PRX",
-      "issns": [
-        "2160-3308"
-      ],
-      "date": "2026-10-15",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-10-15",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted"
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-10-15",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "1fdda946dd93b58dbebce8f31ab9fe38937b7e481a5ac95290cb0d2fdf5a80e3",
-        "sources": [
-          "https://journals.aps.org/prx/accepted/10.1103/ssn3-44gk"
-        ],
-        "basis": "Matching explicit abstract describes original methods and results; checked title and available publisher metadata, no special-type signal or conflict.",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion"
-      },
-      "categories": [
-        "other"
-      ],
-      "scope_class": "core",
-      "note_en": "Timescale and abundance separation make open-network thermodynamics emerge within finite closed reaction networks, with a bounded approximation timescale.",
-      "note_zh": "时间尺度与丰度分离使有限闭合化学反应网络涌现开放网络热力学，并限定该近似的适用时间。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "c63c225ec0bf06229723adc81bada499df986d734c1b3bd510d10cd008ae6f9b",
-      "input_sha256": "68ba9684457256f0821a7debb69a63826fb3f6ce860cf76b2b82bf009c35a0f8",
-      "material_sha256": "1fdda946dd93b58dbebce8f31ab9fe38937b7e481a5ac95290cb0d2fdf5a80e3",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "1fdda946dd93b58dbebce8f31ab9fe38937b7e481a5ac95290cb0d2fdf5a80e3",
-      "rule_sha256": "db26b0f82648118235325b9fbcceb28bb3ec88b2d352e8ae8aa707efd3de7e6a",
-      "featured": "PRX",
-      "evidence": [
-        "Timescale and abundance separation make open-network thermodynamics emerge from finite closed reaction networks."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fssn3-44gk",
-      "evidence_url": "https://journals.aps.org/prx/accepted/10.1103/ssn3-44gk",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
     },
     {
       "doi": "10.1103/s1kf-3dvn",
@@ -47864,9 +48328,263 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "c271b3464cfa7f564ea966d78c96a0d5723c7fbd83ea307c91ee0ff913cac048"
+    },
+    {
+      "current_run": "reports/runs/2026-11-23-nature-backfill-01",
+      "candidate_sha256": "7d2ac16f4f5ce7352b731d9695e63fd6f4d069189f22a3c6ae328e66194818d9",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6"
+      },
+      "counts": {
+        "in_window": 14,
+        "newly_reviewed": 3,
+        "historically_reviewed": 11,
+        "state_updates": 0,
+        "categories": {
+          "excluded": 14
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "1266192b8f9a173295933637258f4f71a6f803b0a6bad9901791db154825aa8f"
+    },
+    {
+      "current_run": "reports/runs/2026-12-02-to-03-01",
+      "candidate_sha256": "9c516da40f2738c8fe189bbdd19fa289b7f427b9513ecdbd201f1d8cbfec764c",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6"
+      },
+      "counts": {
+        "in_window": 186,
+        "newly_reviewed": 162,
+        "historically_reviewed": 82,
+        "state_updates": 20,
+        "categories": {
+          "excluded": 180,
+          "core": 6
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "a92a89ef40007061b2200cb32c32f394927521ad3016259e44f367e290616fd8"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1038/s41586-026-11343-4",
+      "recommended_on": "2026-12-03",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-02-to-03-01",
+      "assessment_sha256": "01ac930e8da95c21bdbc1295467820c5203895e1c88d082318ab014c892ec75f",
+      "input_sha256": "dc998d7b1e1017a802f949b77fef32b65496169f651db15feac54cc47f6b5b91",
+      "evidence_sha256": "be575b9060b30a9a0a290a65c4dc0953574646d3d0af54146b642350ca3ed289",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-03T01:51:39.413299+00:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41586-026-11343-4",
+        "title": "Topologically selective deconstruction of polymers",
+        "sha256": "b7ec261bbcea15ab3822f285747d098deb99d4e4b8c8bc611d7449590a43c3cb",
+        "version": "Nature, Version of Record, first published online 2026-12-02",
+        "source_url": "https://www.nature.com/articles/s41586-026-11343-4.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 10,
+        "read_scope": "Read all 10 publisher PDF pages, the main text, figures, Methods and references. Visually checked Figures 1–5. The separate supplementary file was outside the reading scope. No independent reproduction.",
+        "reviewed_at": "2026-12-03T01:51:39.413299+00:00"
+      },
+      "question": {
+        "zh": "化学组成相同的聚合物连接，是否会因所在的环不同而以不同速率断裂？这种选择性又怎样影响材料刚度？",
+        "en": "Can chemically identical bonds break at different rates because they occupy different places in a polymer network, and what does that mean for stiffness?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "给断键选择性一个基准",
+            "en": "Set a baseline for selective bond loss"
+          },
+          "text": {
+            "zh": "先看图 2，再读图 3a–c。完全拆解给出全网原生环的平均水平，部分拆解则告诉你哪些连接先被移除。早期产物中的原生环信号高于全网基准，是论文判断选择性的重要证据。",
+            "en": "Read Figure 2 before Figure 3a–c. Complete disassembly supplies a network-wide baseline. Partial disassembly shows which link environments are sampled first. Enrichment of primary-loop junctions in early products is the central indicator of selectivity."
+          }
+        },
+        {
+          "heading": {
+            "zh": "区分局部形状和全网可达性",
+            "en": "Separate junction shape from access"
+          },
+          "text": {
+            "zh": "并读图 4b、4c 和图 5。孤立的模型交联点揭示局部空间阻碍的作用，网络模拟和溶胀对照则显示，反应物相对网孔的大小同样会改变断键偏好。",
+            "en": "Compare Figures 4b, 4c and 5. Model junctions isolate local crowding, while the network simulations and swelling controls show how the size of a cleaving agent relative to the mesh influences which links break first."
+          }
+        },
+        {
+          "heading": {
+            "zh": "同时跟踪断键和刚度",
+            "en": "Track bond loss and stiffness together"
+          },
+          "text": {
+            "zh": "正文的水凝胶对照显示，优先断开原生环时，材料在降解初期保留了更多刚度。用断键进度和力学响应两条曲线描述失效，可以区分冗余连接先损失和承力路径开始受损。",
+            "en": "In the hydrogel comparison, preferential cleavage of primary loops preserved more early-stage stiffness. Tracking bond loss and mechanical response separately helps distinguish damage to redundant links from damage to load-bearing paths."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究网络鲁棒性、材料网络、拓扑缺陷或结构与功能关系的读者。",
+        "en": "Readers studying network robustness, polymer networks, topological defects or structure–function relations."
+      },
+      "reading_caveat": {
+        "zh": "审读 Nature 正式 PDF 10 页，含方法与参考文献，逐图核对图 1–5。未读独立补充材料，也未复现实验。选择性及刚度结果依赖所测材料、网孔和反应条件。",
+        "en": "Read all 10 pages of the Nature version of record, including Methods and references, and inspected Figures 1–5. The separate supplement was outside the reading scope. No experiments were replicated. The reported selectivity and stiffness effects depend on the materials, mesh and reaction conditions tested."
+      },
+      "reading_comment": {
+        "zh": [
+          "文章把一个网络鲁棒性问题变成了可测的材料实验。同样的化学键位于不同拓扑位置，会在不同阶段断开。",
+          "可以先看图 2 如何定义全网基准，再用图 3 和图 5 对照选择性何时出现、何时消失。这也解释了为什么仅凭失去多少连接，很难判断材料已经软化到什么程度。"
+        ],
+        "en": [
+          "The paper turns a network robustness question into a measurable materials experiment. Chemically equivalent bonds can break at different stages when their topological positions differ.",
+          "Start with the baseline in Figure 2, then compare Figures 3 and 5 to see when selectivity appears and disappears. That comparison helps explain why bond loss alone is a weak guide to how much a material has softened."
+        ]
+      },
+      "publication_sha256": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4"
+    },
     {
       "doi": "10.1063/5.0357068",
       "recommended_on": "2026-12-02",
@@ -56725,6 +57443,84 @@
       "publication_sha256": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6"
     },
     {
+      "doi": "10.1038/s41586-026-11343-4",
+      "recommended_on": "2026-12-03",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-02-to-03-01",
+      "assessment_sha256": "01ac930e8da95c21bdbc1295467820c5203895e1c88d082318ab014c892ec75f",
+      "input_sha256": "dc998d7b1e1017a802f949b77fef32b65496169f651db15feac54cc47f6b5b91",
+      "evidence_sha256": "be575b9060b30a9a0a290a65c4dc0953574646d3d0af54146b642350ca3ed289",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-03T01:51:39.413299+00:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41586-026-11343-4",
+        "title": "Topologically selective deconstruction of polymers",
+        "sha256": "b7ec261bbcea15ab3822f285747d098deb99d4e4b8c8bc611d7449590a43c3cb",
+        "version": "Nature, Version of Record, first published online 2026-12-02",
+        "source_url": "https://www.nature.com/articles/s41586-026-11343-4.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 10,
+        "read_scope": "Read all 10 publisher PDF pages, the main text, figures, Methods and references. Visually checked Figures 1–5. The separate supplementary file was outside the reading scope. No independent reproduction.",
+        "reviewed_at": "2026-12-03T01:51:39.413299+00:00"
+      },
+      "question": {
+        "zh": "化学组成相同的聚合物连接，是否会因所在的环不同而以不同速率断裂？这种选择性又怎样影响材料刚度？",
+        "en": "Can chemically identical bonds break at different rates because they occupy different places in a polymer network, and what does that mean for stiffness?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "给断键选择性一个基准",
+            "en": "Set a baseline for selective bond loss"
+          },
+          "text": {
+            "zh": "先看图 2，再读图 3a–c。完全拆解给出全网原生环的平均水平，部分拆解则告诉你哪些连接先被移除。早期产物中的原生环信号高于全网基准，是论文判断选择性的重要证据。",
+            "en": "Read Figure 2 before Figure 3a–c. Complete disassembly supplies a network-wide baseline. Partial disassembly shows which link environments are sampled first. Enrichment of primary-loop junctions in early products is the central indicator of selectivity."
+          }
+        },
+        {
+          "heading": {
+            "zh": "区分局部形状和全网可达性",
+            "en": "Separate junction shape from access"
+          },
+          "text": {
+            "zh": "并读图 4b、4c 和图 5。孤立的模型交联点揭示局部空间阻碍的作用，网络模拟和溶胀对照则显示，反应物相对网孔的大小同样会改变断键偏好。",
+            "en": "Compare Figures 4b, 4c and 5. Model junctions isolate local crowding, while the network simulations and swelling controls show how the size of a cleaving agent relative to the mesh influences which links break first."
+          }
+        },
+        {
+          "heading": {
+            "zh": "同时跟踪断键和刚度",
+            "en": "Track bond loss and stiffness together"
+          },
+          "text": {
+            "zh": "正文的水凝胶对照显示，优先断开原生环时，材料在降解初期保留了更多刚度。用断键进度和力学响应两条曲线描述失效，可以区分冗余连接先损失和承力路径开始受损。",
+            "en": "In the hydrogel comparison, preferential cleavage of primary loops preserved more early-stage stiffness. Tracking bond loss and mechanical response separately helps distinguish damage to redundant links from damage to load-bearing paths."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究网络鲁棒性、材料网络、拓扑缺陷或结构与功能关系的读者。",
+        "en": "Readers studying network robustness, polymer networks, topological defects or structure–function relations."
+      },
+      "reading_caveat": {
+        "zh": "审读 Nature 正式 PDF 10 页，含方法与参考文献，逐图核对图 1–5。未读独立补充材料，也未复现实验。选择性及刚度结果依赖所测材料、网孔和反应条件。",
+        "en": "Read all 10 pages of the Nature version of record, including Methods and references, and inspected Figures 1–5. The separate supplement was outside the reading scope. No experiments were replicated. The reported selectivity and stiffness effects depend on the materials, mesh and reaction conditions tested."
+      },
+      "reading_comment": {
+        "zh": [
+          "文章把一个网络鲁棒性问题变成了可测的材料实验。同样的化学键位于不同拓扑位置，会在不同阶段断开。",
+          "可以先看图 2 如何定义全网基准，再用图 3 和图 5 对照选择性何时出现、何时消失。这也解释了为什么仅凭失去多少连接，很难判断材料已经软化到什么程度。"
+        ],
+        "en": [
+          "The paper turns a network robustness question into a measurable materials experiment. Chemically equivalent bonds can break at different stages when their topological positions differ.",
+          "Start with the baseline in Figure 2, then compare Figures 3 and 5 to see when selectivity appears and disappears. That comparison helps explain why bond loss alone is a weak guide to how much a material has softened."
+        ]
+      },
+      "publication_sha256": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4"
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -56804,5 +57600,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "55f026acb2812fb925ac79889691322f5b07a737d730cd66d58a6360080ee019"
+  "daily_suggestions_sha256": "698a55af7decb748b56fa10f4dffb667fc9d245294e241ddb84ae552091c3fb7"
 }
