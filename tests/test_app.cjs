@@ -703,8 +703,31 @@ test('carryover preserves earlier transitions and binds the latest update', () =
   assert.equal(data.latest_update.accepted_to_published_count,stateChanges.length);
   // Earlier November7 additions remain alongside the November12 increment.
   const additions=data.papers.filter(p=>["10.1038/s41467-026-78777-2","10.1038/s41467-026-78879-x","10.1103/5h59-b6xz","10.1103/8dj9-xp98"].includes(p.doi));
-  assert.equal(additions.filter(p=>p.publication_status==='published').length,2);
-  assert.equal(additions.filter(p=>p.publication_status==='accepted').length,2);
+  assert.equal(additions.length,4);
+  for (const paper of additions) {
+    if (paper.doi.startsWith('10.1038/')) {
+      assert.equal(paper.publication_status,'published');
+      assert.equal(paper.published_date,'2026-11-06');
+      continue;
+    }
+    assert.equal(paper.accepted_date,'2026-11-06');
+    if (paper.publication_status==='accepted') {
+      assert.equal(paper.published_date,null);
+      assert.equal(paper.publication_transition,undefined);
+    } else {
+      assert.equal(paper.publication_status,'published');
+      assert.ok(paper.published_date>=paper.accepted_date);
+      const transition=paper.publication_transition;
+      assert.equal(transition.kind,'accepted_to_published');
+      assert.equal(transition.accepted_date,paper.accepted_date);
+      assert.equal(transition.published_date,paper.published_date);
+      assert.equal(transition.previous_run,'reports/runs/2026-11-06-to-07-01');
+      const sourceAudit=JSON.parse(reportText(`${transition.source_run}/evidence/cross-run-audit.json`));
+      const source=sourceAudit.records.find(row=>row.doi===paper.doi);
+      assert.equal(source.previous_assessment_sha256,transition.previous_assessment_sha256);
+      assert.equal(source.assessment_sha256,transition.assessment_sha256);
+    }
+  }
   const comment=additions.find(p=>p.doi==='10.1038/s41467-026-78879-x');
   assert.equal(comment.article_type,'Comment');
   assert.equal(comment.review_evidence_kind,'online_short_comment');
