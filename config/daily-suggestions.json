@@ -4494,6 +4494,84 @@
         ]
       },
       "publication_sha256": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4"
+    },
+    {
+      "doi": "10.1103/8dj9-xp98",
+      "recommended_on": "2026-12-04",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-12-03-to-04-01",
+      "publication_sha256": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+      "assessment_sha256": "ced3236a39f7a603afcc3aedebdd9c3acb17b426c63f2852eaccd7db614253fe",
+      "input_sha256": "8ce798848e5a998bf720a13807a6618f224ed9a0a7c5e322bfc3108434dd5e4a",
+      "evidence_sha256": "acf3a94ae6de0f609d208e79656b590947082501d11a9a41f7e673915557f213",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-04T07:53:49.977521+08:00",
+      "fulltext_review": {
+        "doi": "10.1103/8dj9-xp98",
+        "title": "Minimal Example of Quantum Network Bell Nonlocality",
+        "sha256": "832c334f2ed91f6f52ea0f21ca157af9a48aa4ad0cbaac9385f9fb75a0115afa",
+        "version": "Physical Review Letters 137, 230203 (2026), Version of Record, published 2026-12-03",
+        "source_url": "https://journals.aps.org/prl/pdf/10.1103/8dj9-xp98",
+        "source_kind": "publisher_fulltext",
+        "pages": 7,
+        "read_scope": "All seven pages of the publisher PDF, including the main equations and references. Figures 1 and 2 checked against page renders. Supplemental material and code not reviewed or reproduced.",
+        "reviewed_at": "2026-12-04T07:53:49.977521+08:00"
+      },
+      "question": {
+        "zh": "没有外部测量设置可选、每人只报一个比特时，量子相关性还能超出同一三角结构的经典模型吗？",
+        "en": "Can three parties, each reporting one bit with no external measurement setting, produce correlations beyond classical models on the same triangle?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让独立源约束显式化",
+            "en": "Make source independence explicit"
+          },
+          "text": {
+            "zh": "从图 1 和式 (1) 看出三个独立源如何限制三方联合分布，结构独立性在这里直接进入检验。",
+            "en": "Figure 1 and equation (1) show how independence of three sources constrains the joint distribution."
+          }
+        },
+        {
+          "heading": {
+            "zh": "减少交替优化的子问题",
+            "en": "Reduce the seesaw subproblems"
+          },
+          "text": {
+            "zh": "把每个源与相邻测量组成量子 tester，交替优化每轮从六个半正定规划减至三个。",
+            "en": "Pairing a source with a neighboring measurement as a quantum tester cuts each seesaw round from six semidefinite programs to three."
+          }
+        },
+        {
+          "heading": {
+            "zh": "看懂混合为什么产生非局域性",
+            "en": "See how mixing produces nonlocality"
+          },
+          "text": {
+            "zh": "图 2 用两个经典源和一个两量子比特纠缠源构造反例，说明两种可分别经典解释的分布混合后为何会超出三角网络的经典模型。",
+            "en": "Figure 2 uses two classical sources and a two-qubit entangled source to explain why mixing two classically realizable distributions can exceed the classical triangle model."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合关注网络因果结构、潜变量与量子网络模型的读者。",
+        "en": "For readers interested in causal structure, latent variables, and models of quantum networks."
+      },
+      "reading_caveat": {
+        "zh": "结论针对三源独立、三方互不通信、无外部输入的二值三角形；经典排除用计算辅助证明，量子构造与目标分布在机器精度下匹配。未读补充材料或独立复现。",
+        "en": "The result concerns a binary-output triangle with independent sources, no communication, and no external inputs. Classical incompatibility uses a computer-assisted proof, and the construction matches the targets to machine precision. The supplement and code were outside the reading scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "这篇论文适合用来比较同一因果结构下的经典与量子模型。先看图 1 和式 (1)，确认每方能访问哪些源，以及源之间的独立性如何限制联合分布。",
+          "再看图 2。经典模型要在同一三角结构中解释混合后的数据，不能随共享源内部的条件任意改写其他源或第三方的响应。"
+        ],
+        "en": [
+          "This paper is a compact case study in comparing classical and quantum models on a fixed causal structure. Start with Figure 1 and equation (1) to see which sources each party can access and what independence requires.",
+          "Then inspect Figure 2. A classical explanation must account for the mixture on the same triangle while respecting the independence of the other sources and the third party."
+        ]
+      }
     }
   ],
   "revisions": [

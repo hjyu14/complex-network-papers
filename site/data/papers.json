@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T02:12:03.628494+00:00",
+  "generated_at": "2026-12-04T02:16:21.653745+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-03",
-  "window_days": 94,
+  "window_end": "2026-12-04",
+  "window_days": 95,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "13d12df8bd8a5f266586fcf0fc9c8aabfb25ba2e92de4a47be3aba970ca3809f",
-  "author_metadata_sha256": "fe007580e7b45a2db1a5c3cc53efc8eecb4c582b9e8de51a4eb91799c91719b4",
+  "reading_notes_sha256": "4ef6f57137c209fdfaa7eb3a88384f31e161c56fb2edf4d79bdb76097e6af207",
+  "author_metadata_sha256": "5def0d121d579f81d33dafbb5b8464400b6a1d85a2548f3104bf489d5a0c8181",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4256,9 +4256,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-03-to-04-01",
+      "config_sha256": "dae016f5a0d79ff179fd0e6cb82aeb58a83f7ed98c24fbada31b8724a98471d8",
+      "window_start": "2026-12-03",
+      "window_end": "2026-12-04",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "screening_log_sha256": "ca72b2f8e8f0a314caaa908235579a9ec6c2aa60e855c6e63f2343e679419157",
+      "candidate_sha256": "9ea2031c7b0a0bb103c2560bb4a0744eb136d355d68b331d9a3906ca79bf2fb7",
+      "author_metadata_sha256": "1fbe8e59b512179fafec9d1e1ce506e0e77e3479c69c85c494b752c8e769b7f6",
+      "run_manifest_sha256": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-03-to-04-01",
+          "files": {
+            "candidates.json": "9ea2031c7b0a0bb103c2560bb4a0744eb136d355d68b331d9a3906ca79bf2fb7",
+            "coverage.json": "92d1d670e7ef1a59e3f9ed9a614c3bc13fe5a7345dfb70477c2c28521d7bbd70",
+            "collection-log.jsonl": "581bceff01e10ce51596e8e1b1ce909f2f5811ced4db2ecfccc49501c16e695f",
+            "screening-log.jsonl": "782a6483097b777e1ae6c4ca4038314731478c79e28e042ffa5b310f12f442b3",
+            "inputs/manifest.json": "2520feea130340c6ba9a0c7964f39451d98a3117a32c3ac3d4727d5759e3122b",
+            "inputs/sources.json": "042a276bcb0e922b857d0c66110153b98106378f5de6a16c3dbb90a07596c744",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "9ea2031c7b0a0bb103c2560bb4a0744eb136d355d68b331d9a3906ca79bf2fb7",
+          "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+          "screening_log_sha256": "ca72b2f8e8f0a314caaa908235579a9ec6c2aa60e855c6e63f2343e679419157"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "1fbe8e59b512179fafec9d1e1ce506e0e77e3479c69c85c494b752c8e769b7f6",
+          "audit": {
+            "path": "reports/runs/2026-12-03-to-04-01/screening-log.jsonl",
+            "sha256": "782a6483097b777e1ae6c4ca4038314731478c79e28e042ffa5b310f12f442b3"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "e1b6e7c1c3349105d4f45b7b2eab7de7c905e403bdb82f4cce900a300a12cd54"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": false
     }
   ],
-  "author_available_count": 402,
+  "author_available_count": 408,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -4408,8 +4452,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1232,
-      "publisher_verified_inventory_count": 1232,
+      "candidate_count": 1240,
+      "publisher_verified_inventory_count": 1240,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5022,13 +5066,22 @@
           "publisher_verified_inventory_count": 49,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "Nature",
+          "candidate_count": 8,
+          "publisher_verified_inventory_count": 8,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "Science",
-      "candidate_count": 530,
-      "publisher_verified_inventory_count": 530,
+      "candidate_count": 572,
+      "publisher_verified_inventory_count": 572,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5598,13 +5651,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "Science",
+          "candidate_count": 42,
+          "publisher_verified_inventory_count": 42,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": false
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2572,
-      "publisher_verified_inventory_count": 2564,
+      "candidate_count": 2606,
+      "publisher_verified_inventory_count": 2598,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6165,13 +6227,22 @@
           "publisher_verified_inventory_count": 24,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "NC",
+          "candidate_count": 34,
+          "publisher_verified_inventory_count": 34,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NMI",
-      "candidate_count": 43,
-      "publisher_verified_inventory_count": 43,
+      "candidate_count": 45,
+      "publisher_verified_inventory_count": 45,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -6730,6 +6801,15 @@
           "journal": "NMI",
           "candidate_count": 1,
           "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "NMI",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -7299,13 +7379,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 126,
-      "publisher_verified_inventory_count": 126,
+      "candidate_count": 127,
+      "publisher_verified_inventory_count": 127,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7866,13 +7955,22 @@
           "publisher_verified_inventory_count": 3,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "PRX",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1015,
-      "publisher_verified_inventory_count": 1015,
+      "candidate_count": 1038,
+      "publisher_verified_inventory_count": 1038,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -8431,6 +8529,15 @@
           "journal": "PRL",
           "candidate_count": 23,
           "publisher_verified_inventory_count": 23,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "PRL",
+          "candidate_count": 27,
+          "publisher_verified_inventory_count": 27,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -9000,13 +9107,22 @@
           "publisher_verified_inventory_count": 39,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1300,
-      "publisher_verified_inventory_count": 1300,
+      "candidate_count": 1310,
+      "publisher_verified_inventory_count": 1310,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9565,6 +9681,15 @@
           "journal": "PNAS",
           "candidate_count": 17,
           "publisher_verified_inventory_count": 17,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "PNAS",
+          "candidate_count": 10,
+          "publisher_verified_inventory_count": 10,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -10134,13 +10259,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "CP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 530,
-      "publisher_verified_inventory_count": 530,
+      "candidate_count": 534,
+      "publisher_verified_inventory_count": 534,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10701,13 +10835,22 @@
           "publisher_verified_inventory_count": 14,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "PRResearch",
+          "candidate_count": 6,
+          "publisher_verified_inventory_count": 6,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": false
         }
       ]
     },
     {
       "journal": "PRE",
-      "candidate_count": 712,
-      "publisher_verified_inventory_count": 712,
+      "candidate_count": 719,
+      "publisher_verified_inventory_count": 719,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11268,13 +11411,22 @@
           "publisher_verified_inventory_count": 12,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "PRE",
+          "candidate_count": 14,
+          "publisher_verified_inventory_count": 14,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "Chaos",
-      "candidate_count": 152,
-      "publisher_verified_inventory_count": 152,
+      "candidate_count": 154,
+      "publisher_verified_inventory_count": 154,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11835,13 +11987,22 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "Chaos",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NP",
-      "candidate_count": 107,
-      "publisher_verified_inventory_count": 107,
+      "candidate_count": 109,
+      "publisher_verified_inventory_count": 109,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12357,36 +12518,46 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-03",
+          "window_end": "2026-12-04",
+          "journal": "NP",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 9659,
+  "candidate_count": 9794,
   "screening_counts": {
-    "excluded": 9255,
-    "core": 349,
-    "transferable_application": 53,
+    "excluded": 9384,
+    "core": 353,
+    "transferable_application": 55,
     "aps_accepted_awaiting_publication": 2,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 402
+    "included": 408
   },
-  "published_count": 349,
-  "accepted_count": 53,
+  "published_count": 351,
+  "accepted_count": 57,
   "latest_update": {
-    "run": "reports/runs/2026-12-02-to-03-01",
-    "reviewed_at": "2026-12-03T02:01:00.459801+00:00",
-    "newly_included_count": 3,
+    "run": "reports/runs/2026-12-03-to-04-01",
+    "reviewed_at": "2026-12-04T02:07:17.520587+00:00",
+    "newly_included_count": 6,
     "newly_included_dois": [
-      "10.1038/s41586-026-11343-4",
-      "10.1063/5.0358557",
-      "10.1073/pnas.2609991123"
+      "10.1038/s41467-026-79603-5",
+      "10.1103/hgpw-33pw",
+      "10.1103/q8v8-gtdd",
+      "10.1103/s11t-qm2z",
+      "10.1103/srp1-24mk",
+      "10.1103/ycjf-ys22"
     ],
-    "accepted_to_published_count": 3,
+    "accepted_to_published_count": 1,
     "accepted_to_published_dois": [
-      "10.1103/kghv-ffjq",
-      "10.1103/m49t-nsyx",
-      "10.1103/ssn3-44gk"
+      "10.1103/8dj9-xp98"
     ],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/mv7d-n229",
@@ -12401,6 +12572,549 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1103/ycjf-ys22",
+      "url": "https://journals.aps.org/prresearch/accepted/10.1103/ycjf-ys22",
+      "title": "Freezing-induced interaction engineering in fixed-frequency transmon networks",
+      "authors": [
+        "Songbo Xie",
+        "Jiheng Duan",
+        "Sabre Kais"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "0c63562aa3dafa289018ec721c4bf7f2662d3839b8ee2c1f8a48fc06c1da43ea",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fycjf-ys22",
+      "author_retrieved_at": "2026-12-03T23:58:03.749739+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Research",
+      "journal_short": "PRResearch",
+      "issns": [
+        "2643-1564"
+      ],
+      "date": "2026-12-03",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-03",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/prresearch/accepted/10.1103/ycjf-ys22",
+        "accepted_date": "2026-12-03"
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-03",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "以冻结的局部驱动辅助单元改变枢纽节点的有效共振，在固定物理连边上选择性开放一侧交换或关闭两侧。四节点例子说明如何切换有效相互作用图，并可重复构件形成有序的激活边层。",
+        "material_sha256": "a1e2276afe04781ad3f45a213cdcd255863b79c3570a040f1d6c91de2268cd6b",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prresearch/accepted/10.1103/ycjf-ys22"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "Local driving selectively switches effective exchange links in a fixed-frequency transmon network. A four-node example demonstrates the control scheme.",
+      "note_zh": "在固定频率超导量子比特的硬件上，局部驱动可选择性开关有效交换边。四节点构型演示了这种控制。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "bfa4eeb5ff5e994189a14bb170cc82ea3aa607c0de7b1785df5920a2423f822a",
+      "input_sha256": "c01e5cfa02c2379082b5dcb305e36ccaeb884c6e2d106b740b137e5e7b61e0e0",
+      "material_sha256": "a1e2276afe04781ad3f45a213cdcd255863b79c3570a040f1d6c91de2268cd6b",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "a1e2276afe04781ad3f45a213cdcd255863b79c3570a040f1d6c91de2268cd6b",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "featured": null,
+      "evidence": [
+        "以冻结的局部驱动辅助单元改变枢纽节点的有效共振，在固定物理连边上选择性开放一侧交换或关闭两侧。四节点例子说明如何切换有效相互作用图，并可重复构件形成有序的激活边层。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fycjf-ys22",
+      "evidence_url": "https://journals.aps.org/prresearch/accepted/10.1103/ycjf-ys22",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/srp1-24mk",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/srp1-24mk",
+      "title": "Quantum simulation of the Sachdev-Ye-Kitaev model using time-dependent disorder in optical cavities",
+      "authors": [
+        "Rahel Baumgartner",
+        "Pietro Pelliconi",
+        "Soumik Bandyopadhyay",
+        "Francesca Orsi",
+        "Nick Sauerwein",
+        "Philipp Hauke",
+        "Jean-Philippe Brantut",
+        "Julian Sonner"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "50d2c06740a293d9b1026b46a4b44602e87dfa7e258d39cda72c21d1b5548d87",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fsrp1-24mk",
+      "author_retrieved_at": "2026-12-03T23:58:00.174347+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-03",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-03",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/prl/accepted/10.1103/srp1-24mk",
+        "accepted_date": "2026-12-03"
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-03",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "用时间循环的稀疏随机耦合构造有效稠密的无序耦合，并提出诊断稀疏到稠密收敛的方法。量子模拟是应用，文章明确将构造推广到多类无序相互作用模型。",
+        "material_sha256": "69d4e9504e921c60afbd0521631448e40c79d428b2656b9da2803354ead41e4b",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prl/accepted/10.1103/srp1-24mk"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "Time-dependent sparse random couplings in optical cavities approximate dense disorder, with diagnostics for the crossover from sparse to dense interactions.",
+      "note_zh": "在光腔中随时间切换稀疏随机耦合以逼近稠密无序模型，并用诊断量跟踪稀疏到稠密的收敛。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "454e60d6f5eb61bb845c6ae9cd600a0540c5434273da1eafb88732959c83439b",
+      "input_sha256": "cd8620797221bc6cef4219da26e293aab6fbf445e482ac52a864eea5c1412fb5",
+      "material_sha256": "69d4e9504e921c60afbd0521631448e40c79d428b2656b9da2803354ead41e4b",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "69d4e9504e921c60afbd0521631448e40c79d428b2656b9da2803354ead41e4b",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "featured": "PRL",
+      "evidence": [
+        "用时间循环的稀疏随机耦合构造有效稠密的无序耦合，并提出诊断稀疏到稠密收敛的方法。量子模拟是应用，文章明确将构造推广到多类无序相互作用模型。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fsrp1-24mk",
+      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/srp1-24mk",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/s11t-qm2z",
+      "url": "https://journals.aps.org/pre/accepted/10.1103/s11t-qm2z",
+      "title": "Physics-guided interpretable machine learning framework for anomalous transport in crowded media with tunable flexibility",
+      "authors": [
+        "Zakiya Shireen",
+        "Sujin B Babu"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "befe7ae898db5aa417f636ede03d0fd682109b8313e0a62e89e24b9126c3b00d",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fs11t-qm2z",
+      "author_retrieved_at": "2026-12-03T23:58:01.920387+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-03",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-03",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/pre/accepted/10.1103/s11t-qm2z",
+        "accepted_date": "2026-12-03"
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-03",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "以不可逆成键的胶体骨架为网络，分离拥挤、粒子组成和连边柔性对穿行输运的贡献。连边柔性在拓扑不变时促使局部重排和被困粒子释放，直接连接网络性质与集体输运。",
+        "material_sha256": "f390e9d4490b6f7c508d384b9cc3c91561ac81070f89c835def3f85c1697f8ae",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/s11t-qm2z"
+        ]
+      },
+      "categories": [
+        "network_spreading",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "In a bonded colloidal scaffold, the study separates the effects of crowding and flexibility on transport. Flexible bonds enable local rearrangements and release trapped particles.",
+      "note_zh": "以成键胶体为骨架，比较拥挤度和骨架柔性对粒子输运的作用。柔性促进局部重排和被困粒子的释放。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "eba743b4818fc51bb0bf0129bac58e96429bd8c04e189c8d5945a8629f182ce6",
+      "input_sha256": "a48905ef31dcd023a909714db021d42968b4b732f5f2483471f3525f0538bfb5",
+      "material_sha256": "f390e9d4490b6f7c508d384b9cc3c91561ac81070f89c835def3f85c1697f8ae",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "f390e9d4490b6f7c508d384b9cc3c91561ac81070f89c835def3f85c1697f8ae",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "featured": null,
+      "evidence": [
+        "以不可逆成键的胶体骨架为网络，分离拥挤、粒子组成和连边柔性对穿行输运的贡献。连边柔性在拓扑不变时促使局部重排和被困粒子释放，直接连接网络性质与集体输运。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fs11t-qm2z",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/s11t-qm2z",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/q8v8-gtdd",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/q8v8-gtdd",
+      "title": "Generalized master stability for phase-locked states in heterogeneous delay-coupled networks",
+      "authors": [
+        "Ana Elisa D. Barioni",
+        "Arthur N. Montanari",
+        "Adilson E. Motter"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "bc46dea5618bed49c55988892e47cdf95b515e360eef9142ea86da19f7dbe701",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fq8v8-gtdd",
+      "author_retrieved_at": "2026-12-03T23:57:58.471232+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-03",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-03",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/prl/accepted/10.1103/q8v8-gtdd",
+        "accepted_date": "2026-12-03"
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-03",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "将主稳定函数推广到度异质、加权且有向的时滞网络。比较异质和均匀拓扑的相锁稳定性并优化边权和方向，说明异质性及非互易性可在所研究条件下改善近同频相锁。",
+        "material_sha256": "e62d027a57760dd050c54afa8b59105e7e119d391d4ff6e62ecddea9b72afb1d",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prl/accepted/10.1103/q8v8-gtdd"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "A generalization of master-stability analysis shows how weights and directions can change phase-locking stability in heterogeneous delay-coupled networks.",
+      "note_zh": "把主稳定性分析推广到异质时滞网络，说明边权和方向如何改变近同频相锁的稳定性。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "d93a91bc720eac9e2c979d097f82dc0023c9c079520a4a9552e853a42ca1c9e2",
+      "input_sha256": "1fb9ad67a5e31457df7c0e519f6d877caf230e366a828f5696993e8f41ed1cc4",
+      "material_sha256": "e62d027a57760dd050c54afa8b59105e7e119d391d4ff6e62ecddea9b72afb1d",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "e62d027a57760dd050c54afa8b59105e7e119d391d4ff6e62ecddea9b72afb1d",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "featured": "PRL",
+      "evidence": [
+        "将主稳定函数推广到度异质、加权且有向的时滞网络。比较异质和均匀拓扑的相锁稳定性并优化边权和方向，说明异质性及非互易性可在所研究条件下改善近同频相锁。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fq8v8-gtdd",
+      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/q8v8-gtdd",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/hgpw-33pw",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw",
+      "title": "Symmetry-based selection rules for higher-order interactions in coupled oscillators",
+      "authors": [
+        "Iván Léon",
+        "Riccardo Muolo",
+        "Yuanzhao Zhang",
+        "Maxime Lucas"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "03736c84044fce893aeb9281430d631bf54669f4d20540b9b1d5b9cd03112fd6",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fhgpw-33pw",
+      "author_retrieved_at": "2026-12-03T23:57:56.640540+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-03",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-03",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw",
+        "accepted_date": "2026-12-03"
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-03",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "从单个振子的向量场和多体相互作用对称性推导哪些高阶相位谐波可以出现，无需求完整相位约化。结果给非成对耦合振子模型的构造提供通用选择规则。",
+        "material_sha256": "47ccac0f816253b551ff917982a82c6d76a817b25e3338a959eccd849dabcb6a",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Symmetries of oscillators and their interactions restrict which harmonics can appear in higher-order phase coupling, without requiring the full phase reduction.",
+      "note_zh": "由振子与相互作用的对称性预测哪些高阶相位耦合谐波可以出现，无需求完整相位约化。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "edb75bae19d5d554d28175eeae651a49d2841c4504a1d60bbb553d33f288c5bf",
+      "input_sha256": "e34fd6bac1e8c70fe31a79d6d1d2ea5618079c18ce39abf5e99e80871553869d",
+      "material_sha256": "47ccac0f816253b551ff917982a82c6d76a817b25e3338a959eccd849dabcb6a",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "47ccac0f816253b551ff917982a82c6d76a817b25e3338a959eccd849dabcb6a",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "featured": "PRL",
+      "evidence": [
+        "从单个振子的向量场和多体相互作用对称性推导哪些高阶相位谐波可以出现，无需求完整相位约化。结果给非成对耦合振子模型的构造提供通用选择规则。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fhgpw-33pw",
+      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/8dj9-xp98",
+      "url": "https://doi.org/10.1103/8dj9-xp98",
+      "title": "Minimal Example of Quantum Network Bell Nonlocality",
+      "authors": [
+        "Erwan Don",
+        "Jessica Bavaresco",
+        "Patryk Lipka-Bartosik",
+        "Nicolas Gisin",
+        "Nicolas Brunner",
+        "Alejandro Pozas-Kerstjens"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "035a96a23a8e9bcfab13618b7b9656cd6fac9e72d8b7195f262c1a9ed5bcc353",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F8dj9-xp98",
+      "author_retrieved_at": "2026-12-03T23:57:54.791972+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-03",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-03",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/8dj9-xp98",
+        "published_date": "2026-12-03"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-06",
+      "published_date": "2026-12-03",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "三个独立源构成三角形，三方无输入且输出二值；构造目标相关并排除经典网络模型，数值优化量子模型。这一网络结构及其独立源约束是主要贡献。",
+        "material_sha256": "acf3a94ae6de0f609d208e79656b590947082501d11a9a41f7e673915557f213",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prl/abstract/10.1103/8dj9-xp98"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "A computer-assisted test rules out classical models for selected correlations in an input-free binary triangle. An explicit quantum construction reproduces the target correlations to machine precision.",
+      "note_zh": "三个相互独立的源组成三角网络，三方各输出一个比特。计算辅助检验排除经典模型，显式量子模型在机器精度下逼近目标分布。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "ced3236a39f7a603afcc3aedebdd9c3acb17b426c63f2852eaccd7db614253fe",
+      "input_sha256": "8ce798848e5a998bf720a13807a6618f224ed9a0a7c5e322bfc3108434dd5e4a",
+      "material_sha256": "acf3a94ae6de0f609d208e79656b590947082501d11a9a41f7e673915557f213",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "acf3a94ae6de0f609d208e79656b590947082501d11a9a41f7e673915557f213",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "featured": "PRL",
+      "evidence": [
+        "三个独立源构成三角形，三方无输入且输出二值；构造目标相关并排除经典网络模型，数值优化量子模型。这一网络结构及其独立源约束是主要贡献。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F8dj9-xp98",
+      "evidence_url": "https://journals.aps.org/prl/abstract/10.1103/8dj9-xp98",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-06",
+        "published_date": "2026-12-03",
+        "previous_run": "reports/runs/2026-11-06-to-07-01",
+        "source_run": "reports/runs/2026-12-03-to-04-01",
+        "audit_sha256": "6367e0441b7594f4db8d107f8a60ab26b8fb2427bc1efbd4333f36fd1b851864",
+        "previous_assessment_sha256": "f00703b95c119663d2c7b1d9c7f115a501cf969178eba2d0ba358fdd7f36f2c4",
+        "assessment_sha256": "ced3236a39f7a603afcc3aedebdd9c3acb17b426c63f2852eaccd7db614253fe"
+      }
+    },
+    {
+      "doi": "10.1038/s41467-026-79603-5",
+      "url": "https://doi.org/10.1038/s41467-026-79603-5",
+      "title": "Realizing a long-missing uniform tiling in metal-organic frameworks via node-linker matching",
+      "authors": [
+        "Hong Kyu Lee",
+        "Joohan Nam",
+        "Jonghyeon Lee",
+        "Seoyun Jang",
+        "Dohyun Moon",
+        "Min Kim",
+        "Wonyoung Choe",
+        "Hoi Ri Moon"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "0c5349e125fe00ec6abe52e589c17307bd3592b5e97ac077e54accc36c80704c",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79603-5",
+      "author_retrieved_at": "2026-12-03T23:57:53.036334+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-03",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-03",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.nature.com/articles/s41467-026-79603-5",
+        "published_date": "2026-12-03"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-03",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Matching DOI and exact article type in the official directory.",
+        "sources": [
+          "https://www.nature.com/articles/s41467-026-79603-5"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Matching node and linker geometry to a uniform tiling guides the synthesis of the previously unrealized tfs topology in a metal–organic framework.",
+      "note_zh": "根据均匀铺砌匹配节点与连接体的几何，定向构造此前未在金属有机框架中实现的 tfs 拓扑。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "f13ac559971e7375b6446980d03df49eed948f6f5653b0b6a73dedb95c6e2dbc",
+      "input_sha256": "8247f430e28bac2c4c07e3555129a90bb08b0fe69a8611f79082e17d9a43f5a9",
+      "material_sha256": "f89f8471ff42b84ca0cf798953e572877254fd6e748303b410d49ae09384abc0",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "f89f8471ff42b84ca0cf798953e572877254fd6e748303b410d49ae09384abc0",
+      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
+      "featured": "NC",
+      "evidence": [
+        "以均匀铺砌规定周期网络的目标顶点几何，用节点和有机连接体的几何匹配指定连边拓扑，从而实现此前未构造的 tfs MOF 网络。单晶衍射核对拓扑，合成对照将几何相容性与通用连接化学区分开。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79603-5",
+      "evidence_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79603-5",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1103/ssn3-44gk",
       "url": "https://doi.org/10.1103/ssn3-44gk",
@@ -23290,89 +24004,6 @@
         "previous_assessment_sha256": "cf6e6bf8035f41adfc956baf92d2966c1e6bad206a5754d09bc7080618fe12cc",
         "assessment_sha256": "33418069d498e43e49f594c79ecaa08768f5812e085e6a3286791e1ec2b68602"
       }
-    },
-    {
-      "doi": "10.1103/8dj9-xp98",
-      "url": "https://journals.aps.org/prl/accepted/10.1103/8dj9-xp98",
-      "title": "Minimal example of quantum network Bell nonlocality",
-      "authors": [
-        "Erwan Don",
-        "Jessica Bavaresco",
-        "Patryk Lipka-Bartosik",
-        "Nicolas Gisin",
-        "Nicolas Brunner",
-        "Alejandro Pozas-Kerstjens"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "bab74563f443f2d8cb95f260b687a2b3450e9bf2ef06fce0a6d4a2ece584f917",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2F8dj9-xp98",
-      "author_retrieved_at": "2026-11-07T04:15:56.270450+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review Letters",
-      "journal_short": "PRL",
-      "issns": [
-        "0031-9007",
-        "1079-7114"
-      ],
-      "date": "2026-11-06",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-06",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "published_date": null,
-        "accepted_date": "2026-11-06",
-        "sources": [
-          "https://journals.aps.org/prl/accepted/10.1103/8dj9-xp98"
-        ],
-        "source_url": "https://journals.aps.org/prl/accepted/10.1103/8dj9-xp98",
-        "basis_detail": "Included papers: explicit individual Published/Accepted day in frozen official evidence. Excluded papers: independent scope/type exclusion; original date limitations retained and no claim all date checks passed."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-06",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "basis": "实际阅读官方接收版明确摘要：以三个独立源构成的三角量子网络为核心，证明无输入、二值输出的最小网络Bell非局域场景，并构建网络量子分布优化方法；网络结构约束和网络相关性生成是主要贡献，纳入核心网络科学。",
-        "material_sha256": "070de0f6a55d3cbbcb4bed46fe3cfb0ad3baa4e16e71e389b51cb420a28f34fa",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/prl/accepted/10.1103/8dj9-xp98"
-        ]
-      },
-      "categories": [
-        "network_structure"
-      ],
-      "scope_class": "core",
-      "note_en": "Constructs Bell-nonlocal distributions in a binary-output triangle quantum network without input choices and develops network-distribution optimization; currently accepted.",
-      "note_zh": "在无输入选择、二值输出的三角量子网络中构造Bell非局域分布，并提出网络量子分布优化方法；当前为接收稿。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "f00703b95c119663d2c7b1d9c7f115a501cf969178eba2d0ba358fdd7f36f2c4",
-      "input_sha256": "a159e719166652877f0f1d48c78e8c977815c79137f64bca0028189d25ac959d",
-      "material_sha256": "070de0f6a55d3cbbcb4bed46fe3cfb0ad3baa4e16e71e389b51cb420a28f34fa",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "070de0f6a55d3cbbcb4bed46fe3cfb0ad3baa4e16e71e389b51cb420a28f34fa",
-      "rule_sha256": "af97ebb0ab5bfc9c4f4ed6b86f33976b7c589fc06afa9eb17ec5cfaddccd3828",
-      "featured": "PRL",
-      "evidence": [
-        "实际阅读官方接收版明确摘要：以三个独立源构成的三角量子网络为核心，证明无输入、二值输出的最小网络Bell非局域场景，并构建网络量子分布优化方法；网络结构约束和网络相关性生成是主要贡献，纳入核心网络科学。"
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2F8dj9-xp98",
-      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/8dj9-xp98",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
     },
     {
       "doi": "10.1103/5h59-b6xz",
@@ -48504,9 +49135,178 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "a92a89ef40007061b2200cb32c32f394927521ad3016259e44f367e290616fd8"
+    },
+    {
+      "current_run": "reports/runs/2026-12-03-to-04-01",
+      "candidate_sha256": "9ea2031c7b0a0bb103c2560bb4a0744eb136d355d68b331d9a3906ca79bf2fb7",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4"
+      },
+      "counts": {
+        "in_window": 150,
+        "newly_reviewed": 135,
+        "historically_reviewed": 123,
+        "state_updates": 15,
+        "categories": {
+          "excluded": 143,
+          "transferable_application": 2,
+          "core": 5
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "6367e0441b7594f4db8d107f8a60ab26b8fb2427bc1efbd4333f36fd1b851864"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1103/8dj9-xp98",
+      "recommended_on": "2026-12-04",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-12-03-to-04-01",
+      "publication_sha256": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+      "assessment_sha256": "ced3236a39f7a603afcc3aedebdd9c3acb17b426c63f2852eaccd7db614253fe",
+      "input_sha256": "8ce798848e5a998bf720a13807a6618f224ed9a0a7c5e322bfc3108434dd5e4a",
+      "evidence_sha256": "acf3a94ae6de0f609d208e79656b590947082501d11a9a41f7e673915557f213",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-04T07:53:49.977521+08:00",
+      "fulltext_review": {
+        "doi": "10.1103/8dj9-xp98",
+        "title": "Minimal Example of Quantum Network Bell Nonlocality",
+        "sha256": "832c334f2ed91f6f52ea0f21ca157af9a48aa4ad0cbaac9385f9fb75a0115afa",
+        "version": "Physical Review Letters 137, 230203 (2026), Version of Record, published 2026-12-03",
+        "source_url": "https://journals.aps.org/prl/pdf/10.1103/8dj9-xp98",
+        "source_kind": "publisher_fulltext",
+        "pages": 7,
+        "read_scope": "All seven pages of the publisher PDF, including the main equations and references. Figures 1 and 2 checked against page renders. Supplemental material and code not reviewed or reproduced.",
+        "reviewed_at": "2026-12-04T07:53:49.977521+08:00"
+      },
+      "question": {
+        "zh": "没有外部测量设置可选、每人只报一个比特时，量子相关性还能超出同一三角结构的经典模型吗？",
+        "en": "Can three parties, each reporting one bit with no external measurement setting, produce correlations beyond classical models on the same triangle?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让独立源约束显式化",
+            "en": "Make source independence explicit"
+          },
+          "text": {
+            "zh": "从图 1 和式 (1) 看出三个独立源如何限制三方联合分布，结构独立性在这里直接进入检验。",
+            "en": "Figure 1 and equation (1) show how independence of three sources constrains the joint distribution."
+          }
+        },
+        {
+          "heading": {
+            "zh": "减少交替优化的子问题",
+            "en": "Reduce the seesaw subproblems"
+          },
+          "text": {
+            "zh": "把每个源与相邻测量组成量子 tester，交替优化每轮从六个半正定规划减至三个。",
+            "en": "Pairing a source with a neighboring measurement as a quantum tester cuts each seesaw round from six semidefinite programs to three."
+          }
+        },
+        {
+          "heading": {
+            "zh": "看懂混合为什么产生非局域性",
+            "en": "See how mixing produces nonlocality"
+          },
+          "text": {
+            "zh": "图 2 用两个经典源和一个两量子比特纠缠源构造反例，说明两种可分别经典解释的分布混合后为何会超出三角网络的经典模型。",
+            "en": "Figure 2 uses two classical sources and a two-qubit entangled source to explain why mixing two classically realizable distributions can exceed the classical triangle model."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合关注网络因果结构、潜变量与量子网络模型的读者。",
+        "en": "For readers interested in causal structure, latent variables, and models of quantum networks."
+      },
+      "reading_caveat": {
+        "zh": "结论针对三源独立、三方互不通信、无外部输入的二值三角形；经典排除用计算辅助证明，量子构造与目标分布在机器精度下匹配。未读补充材料或独立复现。",
+        "en": "The result concerns a binary-output triangle with independent sources, no communication, and no external inputs. Classical incompatibility uses a computer-assisted proof, and the construction matches the targets to machine precision. The supplement and code were outside the reading scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "这篇论文适合用来比较同一因果结构下的经典与量子模型。先看图 1 和式 (1)，确认每方能访问哪些源，以及源之间的独立性如何限制联合分布。",
+          "再看图 2。经典模型要在同一三角结构中解释混合后的数据，不能随共享源内部的条件任意改写其他源或第三方的响应。"
+        ],
+        "en": [
+          "This paper is a compact case study in comparing classical and quantum models on a fixed causal structure. Start with Figure 1 and equation (1) to see which sources each party can access and what independence requires.",
+          "Then inspect Figure 2. A classical explanation must account for the mixture on the same triangle while respecting the independence of the other sources and the third party."
+        ]
+      }
+    },
     {
       "doi": "10.1038/s41586-026-11343-4",
       "recommended_on": "2026-12-03",
@@ -57521,6 +58321,84 @@
       "publication_sha256": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4"
     },
     {
+      "doi": "10.1103/8dj9-xp98",
+      "recommended_on": "2026-12-04",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-12-03-to-04-01",
+      "publication_sha256": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+      "assessment_sha256": "ced3236a39f7a603afcc3aedebdd9c3acb17b426c63f2852eaccd7db614253fe",
+      "input_sha256": "8ce798848e5a998bf720a13807a6618f224ed9a0a7c5e322bfc3108434dd5e4a",
+      "evidence_sha256": "acf3a94ae6de0f609d208e79656b590947082501d11a9a41f7e673915557f213",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-04T07:53:49.977521+08:00",
+      "fulltext_review": {
+        "doi": "10.1103/8dj9-xp98",
+        "title": "Minimal Example of Quantum Network Bell Nonlocality",
+        "sha256": "832c334f2ed91f6f52ea0f21ca157af9a48aa4ad0cbaac9385f9fb75a0115afa",
+        "version": "Physical Review Letters 137, 230203 (2026), Version of Record, published 2026-12-03",
+        "source_url": "https://journals.aps.org/prl/pdf/10.1103/8dj9-xp98",
+        "source_kind": "publisher_fulltext",
+        "pages": 7,
+        "read_scope": "All seven pages of the publisher PDF, including the main equations and references. Figures 1 and 2 checked against page renders. Supplemental material and code not reviewed or reproduced.",
+        "reviewed_at": "2026-12-04T07:53:49.977521+08:00"
+      },
+      "question": {
+        "zh": "没有外部测量设置可选、每人只报一个比特时，量子相关性还能超出同一三角结构的经典模型吗？",
+        "en": "Can three parties, each reporting one bit with no external measurement setting, produce correlations beyond classical models on the same triangle?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让独立源约束显式化",
+            "en": "Make source independence explicit"
+          },
+          "text": {
+            "zh": "从图 1 和式 (1) 看出三个独立源如何限制三方联合分布，结构独立性在这里直接进入检验。",
+            "en": "Figure 1 and equation (1) show how independence of three sources constrains the joint distribution."
+          }
+        },
+        {
+          "heading": {
+            "zh": "减少交替优化的子问题",
+            "en": "Reduce the seesaw subproblems"
+          },
+          "text": {
+            "zh": "把每个源与相邻测量组成量子 tester，交替优化每轮从六个半正定规划减至三个。",
+            "en": "Pairing a source with a neighboring measurement as a quantum tester cuts each seesaw round from six semidefinite programs to three."
+          }
+        },
+        {
+          "heading": {
+            "zh": "看懂混合为什么产生非局域性",
+            "en": "See how mixing produces nonlocality"
+          },
+          "text": {
+            "zh": "图 2 用两个经典源和一个两量子比特纠缠源构造反例，说明两种可分别经典解释的分布混合后为何会超出三角网络的经典模型。",
+            "en": "Figure 2 uses two classical sources and a two-qubit entangled source to explain why mixing two classically realizable distributions can exceed the classical triangle model."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合关注网络因果结构、潜变量与量子网络模型的读者。",
+        "en": "For readers interested in causal structure, latent variables, and models of quantum networks."
+      },
+      "reading_caveat": {
+        "zh": "结论针对三源独立、三方互不通信、无外部输入的二值三角形；经典排除用计算辅助证明，量子构造与目标分布在机器精度下匹配。未读补充材料或独立复现。",
+        "en": "The result concerns a binary-output triangle with independent sources, no communication, and no external inputs. Classical incompatibility uses a computer-assisted proof, and the construction matches the targets to machine precision. The supplement and code were outside the reading scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "这篇论文适合用来比较同一因果结构下的经典与量子模型。先看图 1 和式 (1)，确认每方能访问哪些源，以及源之间的独立性如何限制联合分布。",
+          "再看图 2。经典模型要在同一三角结构中解释混合后的数据，不能随共享源内部的条件任意改写其他源或第三方的响应。"
+        ],
+        "en": [
+          "This paper is a compact case study in comparing classical and quantum models on a fixed causal structure. Start with Figure 1 and equation (1) to see which sources each party can access and what independence requires.",
+          "Then inspect Figure 2. A classical explanation must account for the mixture on the same triangle while respecting the independence of the other sources and the third party."
+        ]
+      }
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -57600,5 +58478,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "698a55af7decb748b56fa10f4dffb667fc9d245294e241ddb84ae552091c3fb7"
+  "daily_suggestions_sha256": "8b4730acb2b7909442385e5cc914a85dfb8b9633dbabb76c95fbc4fe68bc2d6d"
 }
