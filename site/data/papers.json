@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T02:16:21.653745+00:00",
+  "generated_at": "2026-12-05T04:03:23.582805+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-04",
-  "window_days": 95,
+  "window_end": "2026-12-05",
+  "window_days": 96,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "4ef6f57137c209fdfaa7eb3a88384f31e161c56fb2edf4d79bdb76097e6af207",
-  "author_metadata_sha256": "5def0d121d579f81d33dafbb5b8464400b6a1d85a2548f3104bf489d5a0c8181",
+  "reading_notes_sha256": "63ee3e1af5477b26de69004ff74296fdbedfe9ecf20852be15d1d23e34e2afd6",
+  "author_metadata_sha256": "82b8b168a183d684478efad624db1463d84271c43fae22f78966eedbe3eb82e7",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4300,9 +4300,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false
+    },
+    {
+      "run": "reports/runs/2026-12-04-to-05-01",
+      "config_sha256": "59f260272a8bf1c2cc64b23eba5322a056b42d6e9b91b8916510f3a130b6a9ff",
+      "window_start": "2026-12-04",
+      "window_end": "2026-12-05",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "screening_log_sha256": "965d4008247b2b54e3980ae4f6ba6de2f1c2c3a370562486c84d92b75572dea3",
+      "candidate_sha256": "42117af8096fd3ca1a31f716cfaf40345654ec4152b25887f657909eb4ce05cf",
+      "author_metadata_sha256": "f1c1cf7a2b4d718dbd0dcf9b4c3fdc3fdffb62fc066dcfe2e7316eb08930227c",
+      "run_manifest_sha256": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-04-to-05-01",
+          "files": {
+            "candidates.json": "42117af8096fd3ca1a31f716cfaf40345654ec4152b25887f657909eb4ce05cf",
+            "coverage.json": "2ada1453592aba27f7ed7bf4c10d22c347b73a86ec36cce9759992a4229e5dfe",
+            "collection-log.jsonl": "4cf6de9fdcc291515db7b0af8caf3f43e7a6a25680a517f137e04eca25817523",
+            "screening-log.jsonl": "c467d29f2f26d6d0df7d24fcbce2599e8921458a0b57da25aec7818df71feebe",
+            "inputs/manifest.json": "a7cc8597a792fa812c7b4f9722dd396cf4ad3a8fae8e75a9f21ac4cc27388c2f",
+            "inputs/sources.json": "3c77ead88168bfcd6845548ad176a3a21e84ed8eb7953b49d0e9c4b9ea751933",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "42117af8096fd3ca1a31f716cfaf40345654ec4152b25887f657909eb4ce05cf",
+          "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+          "screening_log_sha256": "965d4008247b2b54e3980ae4f6ba6de2f1c2c3a370562486c84d92b75572dea3"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "f1c1cf7a2b4d718dbd0dcf9b4c3fdc3fdffb62fc066dcfe2e7316eb08930227c",
+          "audit": {
+            "path": "reports/runs/2026-12-04-to-05-01/screening-log.jsonl",
+            "sha256": "c467d29f2f26d6d0df7d24fcbce2599e8921458a0b57da25aec7818df71feebe"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "03ff622e9064753ab3dab5c359c8c23470a3b8373190c7987ec4f8f4ab68e064"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 408,
+  "author_available_count": 415,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -4452,8 +4496,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1240,
-      "publisher_verified_inventory_count": 1240,
+      "candidate_count": 1249,
+      "publisher_verified_inventory_count": 1249,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5075,6 +5119,15 @@
           "publisher_verified_inventory_count": 8,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "Nature",
+          "candidate_count": 9,
+          "publisher_verified_inventory_count": 9,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -5660,13 +5713,22 @@
           "publisher_verified_inventory_count": 42,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": false
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2606,
-      "publisher_verified_inventory_count": 2598,
+      "candidate_count": 2639,
+      "publisher_verified_inventory_count": 2631,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6236,13 +6298,22 @@
           "publisher_verified_inventory_count": 34,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "NC",
+          "candidate_count": 33,
+          "publisher_verified_inventory_count": 33,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NMI",
-      "candidate_count": 45,
-      "publisher_verified_inventory_count": 45,
+      "candidate_count": 46,
+      "publisher_verified_inventory_count": 46,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -6810,6 +6881,15 @@
           "journal": "NMI",
           "candidate_count": 2,
           "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "NMI",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -7388,13 +7468,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 127,
-      "publisher_verified_inventory_count": 127,
+      "candidate_count": 128,
+      "publisher_verified_inventory_count": 128,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7964,13 +8053,22 @@
           "publisher_verified_inventory_count": 3,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "PRX",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1038,
-      "publisher_verified_inventory_count": 1038,
+      "candidate_count": 1043,
+      "publisher_verified_inventory_count": 1043,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -8540,13 +8638,22 @@
           "publisher_verified_inventory_count": 27,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "PRL",
+          "candidate_count": 20,
+          "publisher_verified_inventory_count": 20,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "SA",
-      "candidate_count": 1162,
-      "publisher_verified_inventory_count": 1162,
+      "candidate_count": 1203,
+      "publisher_verified_inventory_count": 1203,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9116,13 +9223,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "SA",
+          "candidate_count": 41,
+          "publisher_verified_inventory_count": 41,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1310,
-      "publisher_verified_inventory_count": 1310,
+      "candidate_count": 1319,
+      "publisher_verified_inventory_count": 1319,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9692,13 +9808,22 @@
           "publisher_verified_inventory_count": 10,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "PNAS",
+          "candidate_count": 9,
+          "publisher_verified_inventory_count": 9,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "CP",
-      "candidate_count": 135,
-      "publisher_verified_inventory_count": 135,
+      "candidate_count": 136,
+      "publisher_verified_inventory_count": 136,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10268,13 +10393,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "CP",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 534,
-      "publisher_verified_inventory_count": 534,
+      "candidate_count": 537,
+      "publisher_verified_inventory_count": 537,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10844,13 +10978,22 @@
           "publisher_verified_inventory_count": 6,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": false
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "PRResearch",
+          "candidate_count": 7,
+          "publisher_verified_inventory_count": 7,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRE",
-      "candidate_count": 719,
-      "publisher_verified_inventory_count": 719,
+      "candidate_count": 729,
+      "publisher_verified_inventory_count": 729,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11420,13 +11563,22 @@
           "publisher_verified_inventory_count": 14,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "PRE",
+          "candidate_count": 23,
+          "publisher_verified_inventory_count": 23,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "Chaos",
-      "candidate_count": 154,
-      "publisher_verified_inventory_count": 154,
+      "candidate_count": 155,
+      "publisher_verified_inventory_count": 155,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11996,13 +12148,22 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "Chaos",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NP",
-      "candidate_count": 109,
-      "publisher_verified_inventory_count": 109,
+      "candidate_count": 113,
+      "publisher_verified_inventory_count": 113,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12527,37 +12688,50 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-04",
+          "window_end": "2026-12-05",
+          "journal": "NP",
+          "candidate_count": 4,
+          "publisher_verified_inventory_count": 4,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 9794,
+  "candidate_count": 9912,
   "screening_counts": {
-    "excluded": 9384,
-    "core": 353,
-    "transferable_application": 55,
+    "excluded": 9495,
+    "core": 357,
+    "transferable_application": 58,
     "aps_accepted_awaiting_publication": 2,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 408
+    "included": 415
   },
-  "published_count": 351,
-  "accepted_count": 57,
+  "published_count": 360,
+  "accepted_count": 55,
   "latest_update": {
-    "run": "reports/runs/2026-12-03-to-04-01",
-    "reviewed_at": "2026-12-04T02:07:17.520587+00:00",
-    "newly_included_count": 6,
+    "run": "reports/runs/2026-12-04-to-05-01",
+    "reviewed_at": "2026-12-05T03:54:45.748006+00:00",
+    "newly_included_count": 7,
     "newly_included_dois": [
-      "10.1038/s41467-026-79603-5",
-      "10.1103/hgpw-33pw",
-      "10.1103/q8v8-gtdd",
-      "10.1103/s11t-qm2z",
-      "10.1103/srp1-24mk",
-      "10.1103/ycjf-ys22"
+      "10.1038/s41467-026-80217-0",
+      "10.1063/5.0355382",
+      "10.1073/pnas.2600085123",
+      "10.1103/xjtt-xqtw",
+      "10.1103/zld5-njgn",
+      "10.1126/sciadv.aeh0530",
+      "10.1126/sciadv.aej6790"
     ],
-    "accepted_to_published_count": 1,
+    "accepted_to_published_count": 4,
     "accepted_to_published_dois": [
-      "10.1103/8dj9-xp98"
+      "10.1103/5mf2-5hhn",
+      "10.1103/655g-h9xq",
+      "10.1103/pc11-sxwn",
+      "10.1103/zff5-ldcy"
     ],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/mv7d-n229",
@@ -12572,6 +12746,885 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1126/sciadv.aej6790",
+      "url": "https://doi.org/10.1126/sciadv.aej6790",
+      "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+      "authors": [
+        "James B. Aimone"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "50939a4f166f6eb677a1dc1ac0f60d4bcc7be327f3ae7995d13e443c21f7e4fc",
+      "author_source_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aej6790",
+      "author_retrieved_at": "2026-12-05T03:21:23.238065+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Science Advances",
+      "journal_short": "SA",
+      "issns": [
+        "2375-2548"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "publisher.directory_item_date",
+        "publication_status": "published",
+        "source_url": "https://www.science.org/doi/10.1126/sciadv.aej6790",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-04",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "The framework distinguishes the circuit's fixed interaction structure from the executed event trace. It identifies when sparse or decaying activity can reduce energy even without a generic time or footprint advantage.",
+        "material_sha256": "611362957f5f9798842bb326cdbf77c51686d7df6c5fd15080a2fb4f09a776f4",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://api.crossref.org/works/10.1126%2Fsciadv.aej6790"
+        ]
+      },
+      "categories": [
+        "network_collective",
+        "network_structure"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "Separates instantiated circuit connections from the executed event trace to identify when sparse activity can give neuromorphic computing an energy advantage.",
+      "note_zh": "区分固有电路连接与实际发生的计算事件，指出稀疏执行何时能降低神经形态计算的能耗。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "b2e46a4c00d2bf6e3dd936993afc28daeaebc080debca4f65d7b71e6c55160ba",
+      "input_sha256": "35c08babababa4a78d8fd30c8a3cbfe5c5e4d1b5ac321bd47f204d30dd373d49",
+      "material_sha256": "611362957f5f9798842bb326cdbf77c51686d7df6c5fd15080a2fb4f09a776f4",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "611362957f5f9798842bb326cdbf77c51686d7df6c5fd15080a2fb4f09a776f4",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": "SA",
+      "evidence": [
+        "The framework distinguishes the circuit's fixed interaction structure from the executed event trace."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aej6790",
+      "evidence_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aej6790",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh0530",
+      "url": "https://doi.org/10.1126/sciadv.aeh0530",
+      "title": "Entanglement distillation rates exceeding the direct transmission bound",
+      "authors": [
+        "Farzad Ghafari",
+        "Josephine Dias",
+        "L. Krister Shalm",
+        "Varun B. Verma",
+        "Sergei Slussarenko",
+        "Timothy C. Ralph",
+        "Geoff J. Pryde"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "097348c6bf8dd4774e1d9af22b2d658663f0305a82343c160046fc001968419c",
+      "author_source_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh0530",
+      "author_retrieved_at": "2026-12-05T03:21:11.915092+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Science Advances",
+      "journal_short": "SA",
+      "issns": [
+        "2375-2548"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "publisher.directory_item_date",
+        "publication_status": "published",
+        "source_url": "https://www.science.org/doi/10.1126/sciadv.aeh0530",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-04",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "The experiment finds that placing loss before and after the amplification step raises the end-to-end success rate of entanglement distribution beyond the direct-transmission bound. The measured result concerns link arrangement and distribution rates.",
+        "material_sha256": "003537ca0c34556388d7ce262556dacd04e446207dcaa7ac611074c3ad503e84",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://api.crossref.org/works/10.1126%2Fsciadv.aeh0530"
+        ]
+      },
+      "categories": [
+        "network_spreading"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "In an optical experiment, distributing loss around the amplification step raises the entanglement distribution rate above the direct-transmission bound.",
+      "note_zh": "实验表明，把传输损耗分配到放大步骤两侧，可使该光学纠缠分发方案的成功率超过直接传输界。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "418708c23cc832e9d421a5a6d69e65bb32a8efccc351d36853c015a378b18b53",
+      "input_sha256": "8ba26b25d3a0a6d6af55f023a56b335c4227f48243f30138f69fcf2df79a3a5f",
+      "material_sha256": "003537ca0c34556388d7ce262556dacd04e446207dcaa7ac611074c3ad503e84",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "003537ca0c34556388d7ce262556dacd04e446207dcaa7ac611074c3ad503e84",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": "SA",
+      "evidence": [
+        "The experiment finds that placing loss before and after the amplification step raises the end-to-end success rate of entanglement distribution beyond the direct-transmission bound."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh0530",
+      "evidence_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh0530",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/zld5-njgn",
+      "url": "https://journals.aps.org/pre/accepted/10.1103/zld5-njgn",
+      "title": "Mutual bounds between average occurrence times in Markov jump processes at fixed fluxes",
+      "authors": [
+        "Alberto Garilli",
+        "Diego Frezzato"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "f73ec06079d01cc58413152d6138edd98692535ba503ea87ec3c23da8bcbdfa8",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fzld5-njgn",
+      "author_retrieved_at": "2026-12-05T03:21:19.486397+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-04",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/pre/accepted/10.1103/zld5-njgn",
+        "accepted_date": "2026-12-04",
+        "published_date": null
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-04",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "At fixed stationary edge fluxes, the paper derives a joint polyhedral constraint and marginal bounds on transition occurrence times for Markov jump processes on irreducible networks.",
+        "material_sha256": "529e05ab76f27cae73d3b08b24509a7f830c7e6ed2ccedaf79b057374d4beaea",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/zld5-njgn"
+        ]
+      },
+      "categories": [
+        "network_spreading"
+      ],
+      "scope_class": "core",
+      "note_en": "Derives joint and marginal limits on the mean occurrence times of transitions in network Markov jump processes with fixed stationary fluxes.",
+      "note_zh": "在平稳边通量固定时，推导网络上马尔可夫跳过程的跃迁平均发生时间可以怎样联合变化。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "51bd3987df87e4d1a697e2dff288cddd9bf81e38e133bf9cb0532c6f35dfec2b",
+      "input_sha256": "f724f161213474acbdca99aeb850408ed0e5d60d1670d7dcbf1d71348c8e6237",
+      "material_sha256": "529e05ab76f27cae73d3b08b24509a7f830c7e6ed2ccedaf79b057374d4beaea",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "529e05ab76f27cae73d3b08b24509a7f830c7e6ed2ccedaf79b057374d4beaea",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": null,
+      "evidence": [
+        "At fixed stationary edge fluxes, the paper derives a joint polyhedral constraint and marginal bounds on transition occurrence times for Markov jump processes on irreducible networks."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fzld5-njgn",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/zld5-njgn",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/zff5-ldcy",
+      "url": "https://doi.org/10.1103/zff5-ldcy",
+      "title": "Unraveling the complex evolution of epistasis in the SARS-CoV-2 spike glycoprotein",
+      "authors": [
+        "Mengqi Jia",
+        "Kaicheng Zhu",
+        "Shihong Chen",
+        "Haibin Su"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "f4977b14b15ff8191bb901550eb3d38b24a8e4edd5bede74999b4e8c22c3201c",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fzff5-ldcy",
+      "author_retrieved_at": "2026-12-05T03:21:17.668102+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "published",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/zff5-ldcy",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-10",
+      "published_date": "2026-12-04",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "The article uses time-resolved association networks to describe when connected groups of variables reorganize across successive population shifts. The published material supports the earlier classification based on network structure and its change over time.",
+        "material_sha256": "d836fc7e492706918a293368dc352b0bc365cfa8870da8d00445ccb7577abe81",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/zff5-ldcy"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Uses time-resolved statistical association networks to compare how groups of correlated variables reorganize across successive population shifts.",
+      "note_zh": "用时间分辨的统计关联网络比较变量组在不同种群阶段的组织变化。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "55484434e9f4e247cadc5b142dcd2c1d50e7e714298257132ed8368792d1d062",
+      "input_sha256": "3466b5b95ded5534c2c4a1d4f529d903d50616fb045444b233e876b8eddf6c05",
+      "material_sha256": "d836fc7e492706918a293368dc352b0bc365cfa8870da8d00445ccb7577abe81",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "d836fc7e492706918a293368dc352b0bc365cfa8870da8d00445ccb7577abe81",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": null,
+      "evidence": [
+        "The article uses time-resolved association networks to describe when connected groups of variables reorganize across successive population shifts."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fzff5-ldcy",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/zff5-ldcy",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-10",
+        "published_date": "2026-12-04",
+        "previous_run": "reports/runs/2026-11-10-to-11-01",
+        "source_run": "reports/runs/2026-12-04-to-05-01",
+        "audit_sha256": "4d7d41268cbd3cef475d16271f39320ea242f3bddf870c0095b43cc847f3a3e9",
+        "previous_assessment_sha256": "c295188df9de111178bc34ee1626c2121722e4e146b4d0f608b74c430ff63361",
+        "assessment_sha256": "55484434e9f4e247cadc5b142dcd2c1d50e7e714298257132ed8368792d1d062"
+      }
+    },
+    {
+      "doi": "10.1103/xjtt-xqtw",
+      "url": "https://journals.aps.org/prl/accepted/10.1103/xjtt-xqtw",
+      "title": "Phase-inversion duality in the percolating metal-insulator transition of a correlated oxide",
+      "authors": [
+        "Rivu Parvez",
+        "Aniket Bajaj",
+        "Anudeep Tullibilli",
+        "Pavan Nukala",
+        "Bhavtosh Bansal"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "a343f8074f89681f84b4b357e7764e262d2e77f49338bcb7a1690c65dd6c4f03",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fxjtt-xqtw",
+      "author_retrieved_at": "2026-12-05T03:21:15.642077+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-04",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/prl/accepted/10.1103/xjtt-xqtw",
+        "accepted_date": "2026-12-04",
+        "published_date": null
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-04",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "Heating and cooling conductivity trajectories of the oxide collapse near a percolation transition and exhibit phase-inversion duality reproduced by a correlated resistor network. The network connectivity is central to the transport transition.",
+        "material_sha256": "20acada1d559a5fb65034db94f773ef8ae39b8a87776f4e4baaf8e26f91d4954",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prl/accepted/10.1103/xjtt-xqtw"
+        ]
+      },
+      "categories": [
+        "network_spreading",
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Uses heating and cooling measurements and correlated resistor-network simulations to test phase-inversion duality and percolation scaling in VO₂.",
+      "note_zh": "结合加热、冷却和相关电阻网络模拟，检验二氧化钒导电转变中的相反演对偶与渗流标度。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "1582366d687056b6581483ab63a38a81ea0da8e640b6b131cf78d45f281d59db",
+      "input_sha256": "b99c4da36d8d6293a4279468666ec49754eb21741ec4c5f463d62cf3248d7f9e",
+      "material_sha256": "20acada1d559a5fb65034db94f773ef8ae39b8a87776f4e4baaf8e26f91d4954",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "20acada1d559a5fb65034db94f773ef8ae39b8a87776f4e4baaf8e26f91d4954",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": "PRL",
+      "evidence": [
+        "Heating and cooling conductivity trajectories of the oxide collapse near a percolation transition and exhibit phase-inversion duality reproduced by a correlated resistor network."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fxjtt-xqtw",
+      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/xjtt-xqtw",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/pc11-sxwn",
+      "url": "https://doi.org/10.1103/pc11-sxwn",
+      "title": "Amplitude death in mean-field coupled oscillator systems with partial time-delay and scaled density",
+      "authors": [
+        "Wenkai Liu",
+        "Haochang Liu",
+        "Weiqing Liu",
+        "Wei Zou"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "08b8bed4e68b4cea758fa3e923cc089aa3606ee249d72de2b26b766b1afb54b2",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fpc11-sxwn",
+      "author_retrieved_at": "2026-12-05T03:21:13.789209+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "published",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/pc11-sxwn",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-16",
+      "published_date": "2026-12-04",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "Varying the proportion of delayed feedback and the mean-field gain changes the amplitude-death region in a coupled oscillator population. The work links coupling heterogeneity to collective stability.",
+        "material_sha256": "ec364d0e8e7af46155279cf42c3db002dcb79fd948235f3c359b07face6c00e1",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/pc11-sxwn"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Shows how the fraction of oscillators with delayed coupling and the mean-field gain jointly reshape amplitude-death regions.",
+      "note_zh": "分析带时滞的振子比例和平均场增益如何共同改变振幅死亡的稳定区域。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "6701fb4f03a737de078e3d507d1b353df49d32520275b2aafd9b8139b1bd0c5e",
+      "input_sha256": "0ac4e31ad846c95ee4ab3f50aeb3a23ff95f55e525730edf5a6cd0c2c8a51a5c",
+      "material_sha256": "ec364d0e8e7af46155279cf42c3db002dcb79fd948235f3c359b07face6c00e1",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "ec364d0e8e7af46155279cf42c3db002dcb79fd948235f3c359b07face6c00e1",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": null,
+      "evidence": [
+        "Varying the proportion of delayed feedback and the mean-field gain changes the amplitude-death region in a coupled oscillator population."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fpc11-sxwn",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/pc11-sxwn",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-16",
+        "published_date": "2026-12-04",
+        "previous_run": "reports/runs/2026-11-16-to-17-01",
+        "source_run": "reports/runs/2026-12-04-to-05-01",
+        "audit_sha256": "4d7d41268cbd3cef475d16271f39320ea242f3bddf870c0095b43cc847f3a3e9",
+        "previous_assessment_sha256": "2fccce4be33eb2126306aaf15704834c986ff0880c9f325ff8c033c393f2606d",
+        "assessment_sha256": "6701fb4f03a737de078e3d507d1b353df49d32520275b2aafd9b8139b1bd0c5e"
+      }
+    },
+    {
+      "doi": "10.1103/655g-h9xq",
+      "url": "https://doi.org/10.1103/655g-h9xq",
+      "title": "Sources of intermittency in shell models of turbulence: From single branch to multibranch",
+      "authors": [
+        "Flavio Tuteri",
+        "Sergio Chibbaro",
+        "Alexandros Alexakis"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "6774269fdb2dc555aee4bc0a81fbf2c20a30b4073c2e9de8c2670e5b2fa75c3c",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F655g-h9xq",
+      "author_retrieved_at": "2026-12-05T03:21:07.835749+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "published",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/655g-h9xq",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-04",
+      "published_date": "2026-12-04",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "The comparison with a single-branch cascade shows that branching and local triadic couplings change turbulent intermittency. Scale-invariant burst multipliers link cascade structure to fluctuations. The published title is different, while the central network question and prior classification agree.",
+        "material_sha256": "b727b1b78baa78fb95223877aa5c628da96acbedc389b831161ae3dbbb6ec368",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/655g-h9xq"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Comparing single-branch and branching shell cascades shows stronger turbulent intermittency in the branching model, with scale-independent statistics for neighboring bursts.",
+      "note_zh": "对照单支和分支壳模型，发现分支放大湍流间歇性，并从相邻壳层的能量脉冲检验级联统计。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "2096397495f2bef5619b24482c392179f53795d287cfcb48fbecaf7513b32184",
+      "input_sha256": "df93bea3539660e196eb5eb5532d1a8a9e0947c972992742d0fa30ee378d57f6",
+      "material_sha256": "b727b1b78baa78fb95223877aa5c628da96acbedc389b831161ae3dbbb6ec368",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "b727b1b78baa78fb95223877aa5c628da96acbedc389b831161ae3dbbb6ec368",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": null,
+      "evidence": [
+        "The comparison with a single-branch cascade shows that branching and local triadic couplings change turbulent intermittency."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F655g-h9xq",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/655g-h9xq",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-04",
+        "published_date": "2026-12-04",
+        "previous_run": "reports/runs/2026-11-04-to-05-01",
+        "source_run": "reports/runs/2026-12-04-to-05-01",
+        "audit_sha256": "4d7d41268cbd3cef475d16271f39320ea242f3bddf870c0095b43cc847f3a3e9",
+        "previous_assessment_sha256": "c76da308a05239b3c2b84a540b5f05e10d54b5f8311ea3edf67cab0057bdbf39",
+        "assessment_sha256": "2096397495f2bef5619b24482c392179f53795d287cfcb48fbecaf7513b32184"
+      }
+    },
+    {
+      "doi": "10.1103/5mf2-5hhn",
+      "url": "https://doi.org/10.1103/5mf2-5hhn",
+      "title": "Cooperative delayed feedback control",
+      "authors": [
+        "Hamed Rezaee",
+        "Eckehard Schöll"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "dec86e53db559c837550c90ee7b4d8ba8af16470a766a3a7df5e45d2097563c5",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F5mf2-5hhn",
+      "author_retrieved_at": "2026-12-05T03:21:05.989660+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "published",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/5mf2-5hhn",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-16",
+      "published_date": "2026-12-04",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "Cooperative delayed control synchronizes coupled chaotic oscillators and stabilizes a shared periodic orbit. The network-level stabilization target goes beyond matching chaotic trajectories.",
+        "material_sha256": "d148b4daa9603936cbac515e2ad3b41a11973b6122ccfc6a8023b00afb2a8f22",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/5mf2-5hhn"
+        ]
+      },
+      "categories": [
+        "network_collective",
+        "network_resilience"
+      ],
+      "scope_class": "core",
+      "note_en": "Cooperative delayed feedback synchronizes coupled chaotic oscillators and stabilizes a common periodic orbit.",
+      "note_zh": "协作时滞反馈让耦合的混沌振子同步，同时稳定一条共享的周期轨道。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "73819da36ff7a3a1c998b67b843db4c67fb46cf0183bc0f1884d877628315d0a",
+      "input_sha256": "2cb3c6a8d167d0cd9c8fe06170f39cd14448c71b226d69df9d9cee2b91e33c41",
+      "material_sha256": "d148b4daa9603936cbac515e2ad3b41a11973b6122ccfc6a8023b00afb2a8f22",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "d148b4daa9603936cbac515e2ad3b41a11973b6122ccfc6a8023b00afb2a8f22",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": null,
+      "evidence": [
+        "Cooperative delayed control synchronizes coupled chaotic oscillators and stabilizes a shared periodic orbit."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F5mf2-5hhn",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/5mf2-5hhn",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-16",
+        "published_date": "2026-12-04",
+        "previous_run": "reports/runs/2026-11-16-to-17-01",
+        "source_run": "reports/runs/2026-12-04-to-05-01",
+        "audit_sha256": "4d7d41268cbd3cef475d16271f39320ea242f3bddf870c0095b43cc847f3a3e9",
+        "previous_assessment_sha256": "2c73111d3cc4546ff0093775902abf5b9d69c5f342975c53d046677097b7293f",
+        "assessment_sha256": "73819da36ff7a3a1c998b67b843db4c67fb46cf0183bc0f1884d877628315d0a"
+      }
+    },
+    {
+      "doi": "10.1073/pnas.2600085123",
+      "url": "https://doi.org/10.1073/pnas.2600085123",
+      "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+      "authors": [
+        "Heather H. Kim",
+        "Wiley Wolfe",
+        "Eleanor Lawrence",
+        "Scott C. Doney",
+        "Mary Ann Moran",
+        "Mara A. Freilich",
+        "Arianna I. Krinos",
+        "Mica Yang",
+        "Markus W. Covert",
+        "Rogier Braakman",
+        "Helen Scott",
+        "Daniel Segrè",
+        "Elena Litchman",
+        "J. L. Weissman",
+        "Eran Agmon"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "d4d5ef390871bf9d73d8fce06d9d13074e56939ad9004b91021345065d0d4c51",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2600085123",
+      "author_retrieved_at": "2026-12-05T03:21:09.982563+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "publisher.directory_item_date",
+        "publication_status": "published",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2600085123",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-04",
+      "article_type": "Perspective",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Perspective",
+        "sources": [
+          "https://www.pnas.org/doi/10.1073/pnas.2600085123"
+        ],
+        "basis": "Specific type on the matching official directory record."
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "This Perspective proposes a two-way interface that translates ocean conditions into metabolic-network constraints and returns network fluxes to biogeochemical models.",
+      "note_zh": "提出让海洋环境约束代谢网络，再将网络预测的物质通量反馈到生物地球化学模型的双向接口。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "4f119ac8e925f4b4d992e3e12e8ae3575a0ef9f97e8cce0fd143a60d518e3b45",
+      "input_sha256": "a7f3fd008050e407f9bec838a07cf342106c363fe0f15af27304b27f3544b16c",
+      "material_sha256": "6c2cab604ad609ff2d58a01492edf6e9f2c589b8bea61b5f0e7939804ef4a153",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "6c2cab604ad609ff2d58a01492edf6e9f2c589b8bea61b5f0e7939804ef4a153",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": "PNAS",
+      "evidence": [
+        "This Perspective proposes a bidirectional interface linking environmental conditions to constraints on metabolic networks and converting their fluxes into ecosystem exchanges."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2600085123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2600085123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1063/5.0355382",
+      "url": "https://doi.org/10.1063/5.0355382",
+      "title": "Synchronization of delayed higher-order inertial neural networks via original-state feedback",
+      "authors": [
+        "Yi Wang",
+        "Yi Zhao",
+        "Guanrong Chen"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "b34ef3d69c86c15a61476ee42523c7b3610332a9b455ccb23ee94d123df453a5",
+      "author_source_url": "https://api.crossref.org/works/10.1063%2F5.0355382",
+      "author_retrieved_at": "2026-12-05T03:21:04.281446+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "journal_short": "Chaos",
+      "issns": [
+        "1054-1500",
+        "1089-7682"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "publisher.article_date",
+        "publication_status": "published",
+        "source_url": "https://pubs.aip.org/aip/cha/article/36/12/123107/3409717/Synchronization-of-delayed-higher-order-inertial?searchresult=1",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-04",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "basis": "The analysis derives synchronization conditions for delayed inertial neural networks with higher-order coupling, using state feedback without velocity measurements. Simulations examine how delays and higher-order interactions affect synchronization.",
+        "material_sha256": "b43105fd92af9dd2564b10ccca4b51e0d85e69d8e07d55a6b2a7f3fc24a4dbfd",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://api.crossref.org/works/10.1063%2F5.0355382"
+        ]
+      },
+      "categories": [
+        "network_collective",
+        "network_resilience"
+      ],
+      "scope_class": "core",
+      "note_en": "Derives synchronization criteria for delayed inertial networks with higher-order couplings and tests adaptive feedback that uses state errors without velocity measurements.",
+      "note_zh": "给出带时滞的高阶惯性网络同步判据，并验证只依赖状态误差的自适应反馈。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "932c8a4c64e054287f08247ad562e23926c494da521ee242a246bf4b74595829",
+      "input_sha256": "c6db6a886861a6c98930d9aecdddab483b65b7bdc20054754b67cfbbb7ad11f7",
+      "material_sha256": "b43105fd92af9dd2564b10ccca4b51e0d85e69d8e07d55a6b2a7f3fc24a4dbfd",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "b43105fd92af9dd2564b10ccca4b51e0d85e69d8e07d55a6b2a7f3fc24a4dbfd",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": null,
+      "evidence": [
+        "The analysis derives synchronization conditions for delayed inertial neural networks with higher-order coupling, using state feedback without velocity measurements."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1063%2F5.0355382",
+      "evidence_url": "https://api.crossref.org/works/10.1063%2F5.0355382",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-80217-0",
+      "url": "https://doi.org/10.1038/s41467-026-80217-0",
+      "title": "Solvent-regulated weaving of two-dimensional honeycomb hydrogen-bonded organic frameworks",
+      "authors": [
+        "Minxing Shu",
+        "Xingliang Xiao",
+        "Xiaofang Song",
+        "Leilei Si",
+        "Xianren Li",
+        "Yunfang Jia",
+        "Hongming Wang"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "a035f9d2b0ed3893b824ab02f5457b3cd355e577292f860e309dce7d49e99bb2",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80217-0",
+      "author_retrieved_at": "2026-12-05T03:21:21.263755+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-04",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-04",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.nature.com/articles/s41467-026-80217-0",
+        "published_date": "2026-12-04"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-04",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "sources": [
+          "https://www.nature.com/articles/s41467-026-80217-0"
+        ],
+        "basis": "Specific type on the matching official directory record."
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Shows how solvent polarity changes topology selection for hydrogen-bonded frameworks assembled from the same precursor, including an interwoven honeycomb network.",
+      "note_zh": "用同一前体得到不同氢键框架，展示溶剂极性如何改变蜂窝网的互穿与编织。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "265612d04a673a4fdd7efe867bf27275755e83fa19dc426d41a2c646603c177d",
+      "input_sha256": "10de41e7966f5f2b4863453d77567facb30cad7d106467ccc4407ab9db2dcfeb",
+      "material_sha256": "28bbb64ac940ed422f2bdd32d3d022081c6fb51dff8004b9e6e6feef7c1e8f76",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "28bbb64ac940ed422f2bdd32d3d022081c6fb51dff8004b9e6e6feef7c1e8f76",
+      "rule_sha256": "9eed056dfcc6f84fefa95545c83d26c91e3c252dd8aa6c3c169eb6421bfc0419",
+      "featured": "NC",
+      "evidence": [
+        "Solvent polarity changes how the same precursor assembles into distinct framework topologies, including noninterpenetrated and twofold interwoven honeycomb networks."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80217-0",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-80217-0",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1103/ycjf-ys22",
       "url": "https://journals.aps.org/prresearch/accepted/10.1103/ycjf-ys22",
@@ -20551,87 +21604,6 @@
       "screening_version": "newflow-1"
     },
     {
-      "doi": "10.1103/pc11-sxwn",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/pc11-sxwn",
-      "title": "Amplitude death in mean-field coupled oscillator systems with partial time-delay and scaled density",
-      "authors": [
-        "Wenkai Liu",
-        "Haochang Liu",
-        "Weiqing Liu",
-        "Wei Zou"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "6b0cf8ff1b0fdf3b24a04b219f33b0cc87fbbcb181d973bad1d3557b4d791d55",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fpc11-sxwn",
-      "author_retrieved_at": "2026-11-16T23:49:52.238516+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-11-16",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-16",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-16",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/pc11-sxwn"
-        ],
-        "basis_detail": "Actual current publisher directory date and Crossref checked; included former accepted papers additionally had their current published header/meta and explicit Abstract reread. Prior accepted dates retained from the effective earlier collection and its original bound sources, not inferred from publication date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-16",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "bf6a15c341d5903c48c5672179d4fd918b8d22f447ab319a661f35aff5db3e2d",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/pc11-sxwn"
-        ],
-        "basis": "Primary actual explicit Abstract reading verifies original research, not a precise official subtype.",
-        "supporting_reason": "A mean-field oscillator population with partial delay exhibits topology-of-stability changes controlled by coupling density and delayed fraction. Analytical amplitude-death boundaries and collective oscillation quenching are the main problem."
-      },
-      "categories": [
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "Partial delay and coupling density reshape amplitude-death stability boundaries in mean-field oscillator systems.",
-      "note_zh": "部分延迟与耦合密度改变平均场振子系统的振幅死亡稳定边界。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "2fccce4be33eb2126306aaf15704834c986ff0880c9f325ff8c033c393f2606d",
-      "input_sha256": "b7bca890417dd075a9008118eb3f792e9db50a91745d3bad4dda4b1e5ed67ca4",
-      "material_sha256": "bf6a15c341d5903c48c5672179d4fd918b8d22f447ab319a661f35aff5db3e2d",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "bf6a15c341d5903c48c5672179d4fd918b8d22f447ab319a661f35aff5db3e2d",
-      "rule_sha256": "44e680a71a23b89d69c22310e8b0bced4f60a580bf2efef120dfbd84362940f9",
-      "featured": null,
-      "evidence": [
-        "A mean-field oscillator population with partial delay exhibits topology-of-stability changes controlled by coupling density and delayed fraction. Analytical amplitude-death boundaries and collective oscillation quenching are the main problem."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fpc11-sxwn",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/pc11-sxwn",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
       "doi": "10.1103/kwr4-pzn2",
       "url": "https://doi.org/10.1103/kwr4-pzn2",
       "title": "Why equal-time abundance correlations alone do not identify ecological interactions",
@@ -20876,86 +21848,6 @@
       ],
       "metadata_url": "https://api.crossref.org/works/10.1103%2F89fs-hyw5",
       "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/89fs-hyw5",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
-      "doi": "10.1103/5mf2-5hhn",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/5mf2-5hhn",
-      "title": "Cooperative delayed feedback control",
-      "authors": [
-        "Hamed Rezaee",
-        "Eckehard Schöll"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "3852c37e385e626ea353adcc4b8ce7effe662ee5ab16d95baa473d4a6cbc9b21",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2F5mf2-5hhn",
-      "author_retrieved_at": "2026-11-16T23:49:40.799252+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-11-16",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-16",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-16",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/5mf2-5hhn"
-        ],
-        "basis_detail": "Actual current publisher directory date and Crossref checked; included former accepted papers additionally had their current published header/meta and explicit Abstract reread. Prior accepted dates retained from the effective earlier collection and its original bound sources, not inferred from publication date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-16",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "3947be3b2abf17a4de383cad99263ae5ab6a72808c00461eb736db6741a53ed9",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/5mf2-5hhn"
-        ],
-        "basis": "Primary actual explicit Abstract reading verifies original research, not a precise official subtype.",
-        "supporting_reason": "Cooperative delayed feedback synchronizes a network of nonlinear oscillators while stabilizing a common periodic orbit for all initial conditions under stated assumptions. Network synchronization and collective control are the central theoretical contribution."
-      },
-      "categories": [
-        "network_collective",
-        "network_resilience"
-      ],
-      "scope_class": "core",
-      "note_en": "Under stated assumptions, cooperative delayed feedback synchronizes an oscillator network while stabilizing a common periodic orbit.",
-      "note_zh": "在给定条件下，合作式延迟反馈使振子网络同步并稳定共同周期轨道。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "2c73111d3cc4546ff0093775902abf5b9d69c5f342975c53d046677097b7293f",
-      "input_sha256": "6f765be82d62b09ea2f78a5cdfac7abce92cbd10b91035f048191251cf0e1f35",
-      "material_sha256": "3947be3b2abf17a4de383cad99263ae5ab6a72808c00461eb736db6741a53ed9",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "3947be3b2abf17a4de383cad99263ae5ab6a72808c00461eb736db6741a53ed9",
-      "rule_sha256": "44e680a71a23b89d69c22310e8b0bced4f60a580bf2efef120dfbd84362940f9",
-      "featured": null,
-      "evidence": [
-        "Cooperative delayed feedback synchronizes a network of nonlinear oscillators while stabilizing a common periodic orbit for all initial conditions under stated assumptions. Network synchronization and collective control are the central theoretical contribution."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2F5mf2-5hhn",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/5mf2-5hhn",
       "source": "Crossref and verified publisher/user evidence",
       "retrieved_by": [
         "Explicitly selected journal inventories; DOI-bound reviewed evidence"
@@ -22891,88 +23783,6 @@
       ],
       "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41586-026-11191-2",
       "evidence_url": "https://www.nature.com/articles/s41586-026-11191-2",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
-      "doi": "10.1103/zff5-ldcy",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/zff5-ldcy",
-      "title": "Unraveling the complex evolution of epistasis in the SARS-CoV-2 spike glycoprotein",
-      "authors": [
-        "Mengqi Jia",
-        "Kaicheng Zhu",
-        "Shihong Chen",
-        "Haibin Su"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "615ee01b01996154bbbd36ef86938d402a438e076161833e484b469e410fd4ce",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fzff5-ldcy",
-      "author_retrieved_at": "2026-11-11T00:11:36.911857+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-11-10",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-10",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-10",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/zff5-ldcy"
-        ],
-        "basis_detail": "Actual current official directory date; included published transition additionally verified on current formal article header and Abstract. Accepted date not claimed as published date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-10",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "241daaa33186ade5dc082b9f71d51a682bd0ef7b49a3914e27139773b6aa0408",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/zff5-ldcy"
-        ],
-        "basis": "Primary actual explicit Abstract reading confirms original research; exact official subtype not invented.",
-        "supporting_reason": "A punctuated tensor-decomposed pair-clustering method extracts nonlocal co-mutation networks from time-resolved viral sequences, linking cross-domain epistatic connectivity and variant-sweep dynamics to adaptive fitness landscapes."
-      },
-      "categories": [
-        "network_structure",
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "Extracts nonlocal co-mutation networks from viral time series, connecting cross-domain epistatic connectivity, variant sweeps and adaptive fitness landscapes. Currently accepted.",
-      "note_zh": "从病毒时间序列提取非局域共突变网络，联系跨结构域上位性连接、变体更替与适应度景观，当前为接收稿。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "c295188df9de111178bc34ee1626c2121722e4e146b4d0f608b74c430ff63361",
-      "input_sha256": "9f1f0b71584d3688fc3c614a115986465d7d6e330dda7b64675d10ed5e15fbf8",
-      "material_sha256": "241daaa33186ade5dc082b9f71d51a682bd0ef7b49a3914e27139773b6aa0408",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "241daaa33186ade5dc082b9f71d51a682bd0ef7b49a3914e27139773b6aa0408",
-      "rule_sha256": "6deb60a44a559f1076b66b2765ec3f4bf9d36e42f93e018bafbf2a06c5863455",
-      "featured": null,
-      "evidence": [
-        "A punctuated tensor-decomposed pair-clustering method extracts nonlocal co-mutation networks from time-resolved viral sequences, linking cross-domain epistatic connectivity and variant-sweep dynamics to adaptive fitness landscapes."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fzff5-ldcy",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/zff5-ldcy",
       "source": "Crossref and verified publisher/user evidence",
       "retrieved_by": [
         "Explicitly selected journal inventories; DOI-bound reviewed evidence"
@@ -25214,87 +26024,6 @@
         "previous_assessment_sha256": "d73404f507e76c83b5d59a6620de4a9ce56bca0e37f56f360e7d11202e0de6b2",
         "assessment_sha256": "bd48576f8ead839604bf6568681d54b330488b737777eb92ba3f556b1f14186e"
       }
-    },
-    {
-      "doi": "10.1103/655g-h9xq",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/655g-h9xq",
-      "title": "Intermittency in shell models of turbulent cascades: From single-branch to multibranch",
-      "authors": [
-        "Flavio Tuteri",
-        "Sergio Chibbaro",
-        "Alexandros Alexakis"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "f7f779dfeb330e2588fa845b67236c3a32c3caf69fc981c5c55359636132cb3e",
-      "author_source_url": "https://journals.aps.org/pre/accepted/10.1103/655g-h9xq",
-      "author_retrieved_at": "2026-11-05T01:59:42.647Z",
-      "author_basis": "Actual IAB complete visible byline; exact DOI/title/journal and whitelist ISSN checked.",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0053",
-        "2470-0045"
-      ],
-      "date": "2026-11-04",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-04",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "published_date": null,
-        "accepted_date": "2026-11-04",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/655g-h9xq"
-        ],
-        "source_url": "https://journals.aps.org/pre/accepted/10.1103/655g-h9xq",
-        "basis_detail": "Explicit item/article/history Published or Accepted day from frozen collection; issue cover/month not substituted."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-04",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "basis": "The actually read official abstract studies a hierarchical branching interaction structure with quasi-local triadic couplings and compares its cascade dynamics with the single-branch Sabra model. Branching enhances intermittency, while father-son and brother-brother flux multipliers have scale-independent statistics. The connection organization and its effect on collective transfer dynamics are central, rather than nonlinear intermittency alone; no empirical contact network is assumed.",
-        "material_sha256": "6cda5908d186ebaa4b0c9b32fcfda35b418b5ac9cd14a0a74d5034ae74b2f876",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/655g-h9xq"
-        ]
-      },
-      "categories": [
-        "network_structure",
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "Hierarchical branching triadic interactions enhance intermittency in turbulent shell models, with scale-independent flux-multiplier statistics across parent-child and sibling branches.",
-      "note_zh": "多分支层级三元相互作用增强湍流壳模型的间歇性，父子与兄弟分支的通量乘子呈现尺度无关统计。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "c76da308a05239b3c2b84a540b5f05e10d54b5f8311ea3edf67cab0057bdbf39",
-      "input_sha256": "e6d2a2f391dd387e38cb34b2e61124501b2214dc094a80d38606725c2e3a3bc4",
-      "material_sha256": "6cda5908d186ebaa4b0c9b32fcfda35b418b5ac9cd14a0a74d5034ae74b2f876",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "6cda5908d186ebaa4b0c9b32fcfda35b418b5ac9cd14a0a74d5034ae74b2f876",
-      "rule_sha256": "22aa811fa39ae418b7388baf2c2ad8e5cdcfaa1abc70d2962248fe2a7e53391a",
-      "featured": null,
-      "evidence": [
-        "The actually read official abstract studies a hierarchical branching interaction structure with quasi-local triadic couplings and compares its cascade dynamics with the single-branch Sabra model. Branching enhances intermittency, while father-son and brother-brother flux multipliers have scale-independent statistics. The connection organization"
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2F655g-h9xq",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/655g-h9xq",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
     },
     {
       "doi": "10.1103/52n3-kwdj",
@@ -49226,9 +49955,179 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "6367e0441b7594f4db8d107f8a60ab26b8fb2427bc1efbd4333f36fd1b851864"
+    },
+    {
+      "current_run": "reports/runs/2026-12-04-to-05-01",
+      "candidate_sha256": "42117af8096fd3ca1a31f716cfaf40345654ec4152b25887f657909eb4ce05cf",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73"
+      },
+      "counts": {
+        "in_window": 152,
+        "newly_reviewed": 118,
+        "historically_reviewed": 73,
+        "state_updates": 34,
+        "categories": {
+          "excluded": 141,
+          "core": 8,
+          "transferable_application": 3
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "4d7d41268cbd3cef475d16271f39320ea242f3bddf870c0095b43cc847f3a3e9"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1126/sciadv.aej6790",
+      "recommended_on": "2026-12-05",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-04-to-05-01",
+      "publication_sha256": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+      "assessment_sha256": "b2e46a4c00d2bf6e3dd936993afc28daeaebc080debca4f65d7b71e6c55160ba",
+      "input_sha256": "35c08babababa4a78d8fd30c8a3cbfe5c5e4d1b5ac321bd47f204d30dd373d49",
+      "evidence_sha256": "611362957f5f9798842bb326cdbf77c51686d7df6c5fd15080a2fb4f09a776f4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-05T03:48:18.959Z",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aej6790",
+        "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+        "sha256": "bacabd64805d562e49c2a7d64340eaf14536dbd1d3f008846eb8d2b99d6423b9",
+        "version": "Science Advances 12(49), eaej6790, Version of Record, published 2026-12-04",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aej6790",
+        "source_kind": "publisher_fulltext",
+        "pages": 17,
+        "read_scope": "Read the 16 numbered pages of the publisher Version of Record and the final citation and license page, including the theory, methods, both algorithm case studies, biological examples, figures, tables, and references. The separate supplement and replication are outside this reading.",
+        "reviewed_at": "2026-12-05T03:48:18.959Z"
+      },
+      "question": {
+        "zh": "同一张计算图在不同输入下会产生不同的执行轨迹。怎样判断神经形态硬件在哪些负载下可能节能？",
+        "en": "When does the actual activity on a computation graph make a workload a good candidate for event-driven hardware?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "分开核算连接和事件",
+            "en": "Count connections and events separately"
+          },
+          "text": {
+            "zh": "表 1 把部署电路的空间成本、时间展开图的关键路径和执行期间的事件计数分开。这样可以先问一种实现节省了哪项成本。",
+            "en": "Table 1 gives three distinct objects to inspect: the deployed circuit for footprint, the time-unrolled dependency graph for depth, and the realized events for activity-dependent energy."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用两个算例检验直觉",
+            "en": "Test the intuition on two workloads"
+          },
+          "text": {
+            "zh": "图 4 对照网格求解和最短路。共轭梯度的迭代复用高，但在此例中各步活动密集。波前最短路的活动稀疏，部署整张图的开销则取决于能否重复使用。",
+            "en": "Figure 4 juxtaposes the mesh solver and shortest-path cases. The conjugate-gradient example reuses computation yet stays active across the mesh. Sparse wavefront executions still pay the cost of instantiating the graph, making repeated use relevant."
+          }
+        },
+        {
+          "heading": {
+            "zh": "给自己的网络算法记录轨迹",
+            "en": "Instrument your own workload"
+          },
+          "text": {
+            "zh": "在相同图和任务下，逐步记录节点更新、边上传输事件和活动衰减，再比较循环复用与通信分布。这样能提出可用硬件测量检验的假设。",
+            "en": "For a fixed graph and task, log node updates and edge events over time, then compare activity decay, reuse and the spread of communication. The resulting trace gives a testable hypothesis for hardware profiling."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究图算法、网络动力学、稀疏迭代方法和事件驱动计算的读者。",
+        "en": "Readers working on graph algorithms, network dynamics, sparse iterative solvers, or event-driven architectures."
+      },
+      "reading_caveat": {
+        "zh": "结论基于理想并行、固定部署图和事件计数。共享路由、硬件静态功耗和精度会影响实际表现。齿状回与皮层比较是定性示例。审读覆盖正式版正文和图表，补充材料与复现实验未核验。",
+        "en": "The analysis assumes ideal parallelism and a fixed deployed graph. Routing contention, idle power and precision can alter hardware results. The dentate gyrus and cortex comparison is qualitative. The reading covers the published article PDF. The separate supplement and independent replication were outside scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "读图 2 和表 1 时，先把可用的连接与单次执行实际触发的边事件画成两张图。同一电路可以在不同输入下承载不同的计算负载。",
+          "再看图 4 的网格求解与最短路。前者用重复迭代摊薄电路部署成本，后者展示稀疏波前如何减少活动。把部署规模、累计事件和关键路径分别量出来，就能看清这些收益在哪些条件下成立。"
+        ],
+        "en": [
+          "Start with Figure 2 and Table 1. Draw the possible edges and the edges that actually carry events as two graphs. Identical circuitry can see very different workloads across inputs.",
+          "Then read the mesh and shortest-path comparisons in Figure 4. Measure deployed footprint, cumulative activity and critical-path depth separately to see when reuse or a sparse wavefront helps."
+        ]
+      }
+    },
     {
       "doi": "10.1103/8dj9-xp98",
       "recommended_on": "2026-12-04",
@@ -58399,6 +59298,84 @@
       }
     },
     {
+      "doi": "10.1126/sciadv.aej6790",
+      "recommended_on": "2026-12-05",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-04-to-05-01",
+      "publication_sha256": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+      "assessment_sha256": "b2e46a4c00d2bf6e3dd936993afc28daeaebc080debca4f65d7b71e6c55160ba",
+      "input_sha256": "35c08babababa4a78d8fd30c8a3cbfe5c5e4d1b5ac321bd47f204d30dd373d49",
+      "evidence_sha256": "611362957f5f9798842bb326cdbf77c51686d7df6c5fd15080a2fb4f09a776f4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-05T03:48:18.959Z",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aej6790",
+        "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+        "sha256": "bacabd64805d562e49c2a7d64340eaf14536dbd1d3f008846eb8d2b99d6423b9",
+        "version": "Science Advances 12(49), eaej6790, Version of Record, published 2026-12-04",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aej6790",
+        "source_kind": "publisher_fulltext",
+        "pages": 17,
+        "read_scope": "Read the 16 numbered pages of the publisher Version of Record and the final citation and license page, including the theory, methods, both algorithm case studies, biological examples, figures, tables, and references. The separate supplement and replication are outside this reading.",
+        "reviewed_at": "2026-12-05T03:48:18.959Z"
+      },
+      "question": {
+        "zh": "同一张计算图在不同输入下会产生不同的执行轨迹。怎样判断神经形态硬件在哪些负载下可能节能？",
+        "en": "When does the actual activity on a computation graph make a workload a good candidate for event-driven hardware?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "分开核算连接和事件",
+            "en": "Count connections and events separately"
+          },
+          "text": {
+            "zh": "表 1 把部署电路的空间成本、时间展开图的关键路径和执行期间的事件计数分开。这样可以先问一种实现节省了哪项成本。",
+            "en": "Table 1 gives three distinct objects to inspect: the deployed circuit for footprint, the time-unrolled dependency graph for depth, and the realized events for activity-dependent energy."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用两个算例检验直觉",
+            "en": "Test the intuition on two workloads"
+          },
+          "text": {
+            "zh": "图 4 对照网格求解和最短路。共轭梯度的迭代复用高，但在此例中各步活动密集。波前最短路的活动稀疏，部署整张图的开销则取决于能否重复使用。",
+            "en": "Figure 4 juxtaposes the mesh solver and shortest-path cases. The conjugate-gradient example reuses computation yet stays active across the mesh. Sparse wavefront executions still pay the cost of instantiating the graph, making repeated use relevant."
+          }
+        },
+        {
+          "heading": {
+            "zh": "给自己的网络算法记录轨迹",
+            "en": "Instrument your own workload"
+          },
+          "text": {
+            "zh": "在相同图和任务下，逐步记录节点更新、边上传输事件和活动衰减，再比较循环复用与通信分布。这样能提出可用硬件测量检验的假设。",
+            "en": "For a fixed graph and task, log node updates and edge events over time, then compare activity decay, reuse and the spread of communication. The resulting trace gives a testable hypothesis for hardware profiling."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究图算法、网络动力学、稀疏迭代方法和事件驱动计算的读者。",
+        "en": "Readers working on graph algorithms, network dynamics, sparse iterative solvers, or event-driven architectures."
+      },
+      "reading_caveat": {
+        "zh": "结论基于理想并行、固定部署图和事件计数。共享路由、硬件静态功耗和精度会影响实际表现。齿状回与皮层比较是定性示例。审读覆盖正式版正文和图表，补充材料与复现实验未核验。",
+        "en": "The analysis assumes ideal parallelism and a fixed deployed graph. Routing contention, idle power and precision can alter hardware results. The dentate gyrus and cortex comparison is qualitative. The reading covers the published article PDF. The separate supplement and independent replication were outside scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "读图 2 和表 1 时，先把可用的连接与单次执行实际触发的边事件画成两张图。同一电路可以在不同输入下承载不同的计算负载。",
+          "再看图 4 的网格求解与最短路。前者用重复迭代摊薄电路部署成本，后者展示稀疏波前如何减少活动。把部署规模、累计事件和关键路径分别量出来，就能看清这些收益在哪些条件下成立。"
+        ],
+        "en": [
+          "Start with Figure 2 and Table 1. Draw the possible edges and the edges that actually carry events as two graphs. Identical circuitry can see very different workloads across inputs.",
+          "Then read the mesh and shortest-path comparisons in Figure 4. Measure deployed footprint, cumulative activity and critical-path depth separately to see when reuse or a sparse wavefront helps."
+        ]
+      }
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -58478,5 +59455,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "8b4730acb2b7909442385e5cc914a85dfb8b9633dbabb76c95fbc4fe68bc2d6d"
+  "daily_suggestions_sha256": "0c5ed00f90a83663114a04959746c8f984ed4cb6ead1bb4e347e0d083c4eba5e"
 }

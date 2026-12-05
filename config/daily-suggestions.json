@@ -4572,6 +4572,84 @@
           "Then inspect Figure 2. A classical explanation must account for the mixture on the same triangle while respecting the independence of the other sources and the third party."
         ]
       }
+    },
+    {
+      "doi": "10.1126/sciadv.aej6790",
+      "recommended_on": "2026-12-05",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-04-to-05-01",
+      "publication_sha256": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+      "assessment_sha256": "b2e46a4c00d2bf6e3dd936993afc28daeaebc080debca4f65d7b71e6c55160ba",
+      "input_sha256": "35c08babababa4a78d8fd30c8a3cbfe5c5e4d1b5ac321bd47f204d30dd373d49",
+      "evidence_sha256": "611362957f5f9798842bb326cdbf77c51686d7df6c5fd15080a2fb4f09a776f4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-05T03:48:18.959Z",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aej6790",
+        "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+        "sha256": "bacabd64805d562e49c2a7d64340eaf14536dbd1d3f008846eb8d2b99d6423b9",
+        "version": "Science Advances 12(49), eaej6790, Version of Record, published 2026-12-04",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aej6790",
+        "source_kind": "publisher_fulltext",
+        "pages": 17,
+        "read_scope": "Read the 16 numbered pages of the publisher Version of Record and the final citation and license page, including the theory, methods, both algorithm case studies, biological examples, figures, tables, and references. The separate supplement and replication are outside this reading.",
+        "reviewed_at": "2026-12-05T03:48:18.959Z"
+      },
+      "question": {
+        "zh": "同一张计算图在不同输入下会产生不同的执行轨迹。怎样判断神经形态硬件在哪些负载下可能节能？",
+        "en": "When does the actual activity on a computation graph make a workload a good candidate for event-driven hardware?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "分开核算连接和事件",
+            "en": "Count connections and events separately"
+          },
+          "text": {
+            "zh": "表 1 把部署电路的空间成本、时间展开图的关键路径和执行期间的事件计数分开。这样可以先问一种实现节省了哪项成本。",
+            "en": "Table 1 gives three distinct objects to inspect: the deployed circuit for footprint, the time-unrolled dependency graph for depth, and the realized events for activity-dependent energy."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用两个算例检验直觉",
+            "en": "Test the intuition on two workloads"
+          },
+          "text": {
+            "zh": "图 4 对照网格求解和最短路。共轭梯度的迭代复用高，但在此例中各步活动密集。波前最短路的活动稀疏，部署整张图的开销则取决于能否重复使用。",
+            "en": "Figure 4 juxtaposes the mesh solver and shortest-path cases. The conjugate-gradient example reuses computation yet stays active across the mesh. Sparse wavefront executions still pay the cost of instantiating the graph, making repeated use relevant."
+          }
+        },
+        {
+          "heading": {
+            "zh": "给自己的网络算法记录轨迹",
+            "en": "Instrument your own workload"
+          },
+          "text": {
+            "zh": "在相同图和任务下，逐步记录节点更新、边上传输事件和活动衰减，再比较循环复用与通信分布。这样能提出可用硬件测量检验的假设。",
+            "en": "For a fixed graph and task, log node updates and edge events over time, then compare activity decay, reuse and the spread of communication. The resulting trace gives a testable hypothesis for hardware profiling."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究图算法、网络动力学、稀疏迭代方法和事件驱动计算的读者。",
+        "en": "Readers working on graph algorithms, network dynamics, sparse iterative solvers, or event-driven architectures."
+      },
+      "reading_caveat": {
+        "zh": "结论基于理想并行、固定部署图和事件计数。共享路由、硬件静态功耗和精度会影响实际表现。齿状回与皮层比较是定性示例。审读覆盖正式版正文和图表，补充材料与复现实验未核验。",
+        "en": "The analysis assumes ideal parallelism and a fixed deployed graph. Routing contention, idle power and precision can alter hardware results. The dentate gyrus and cortex comparison is qualitative. The reading covers the published article PDF. The separate supplement and independent replication were outside scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "读图 2 和表 1 时，先把可用的连接与单次执行实际触发的边事件画成两张图。同一电路可以在不同输入下承载不同的计算负载。",
+          "再看图 4 的网格求解与最短路。前者用重复迭代摊薄电路部署成本，后者展示稀疏波前如何减少活动。把部署规模、累计事件和关键路径分别量出来，就能看清这些收益在哪些条件下成立。"
+        ],
+        "en": [
+          "Start with Figure 2 and Table 1. Draw the possible edges and the edges that actually carry events as two graphs. Identical circuitry can see very different workloads across inputs.",
+          "Then read the mesh and shortest-path comparisons in Figure 4. Measure deployed footprint, cumulative activity and critical-path depth separately to see when reuse or a sparse wavefront helps."
+        ]
+      }
     }
   ],
   "revisions": [
