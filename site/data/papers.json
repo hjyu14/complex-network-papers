@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T03:50:26.531648+00:00",
+  "generated_at": "2026-12-07T04:02:52.418483+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-06",
-  "window_days": 97,
+  "window_end": "2026-12-07",
+  "window_days": 98,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "3a573789b954a2f115dc9f22f51b0fe238e868a1c71aaaff81bc276ed38055fc",
-  "author_metadata_sha256": "3000c3281776f23102b679d3cec7a6b40cba40afc7e985256478db75fb77c12b",
+  "reading_notes_sha256": "3a1600ac5957942ad6857e0c8b5a57f49a506b8642204cc0223b28a08ea622f9",
+  "author_metadata_sha256": "c78e98412b0ee4b0f1617de5562395e314492648c25aa63b748116e6063b91b0",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4388,9 +4388,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false
+    },
+    {
+      "run": "reports/runs/2026-12-06-to-07-01",
+      "config_sha256": "01d8fa8464fcabb095e0c8e43e9d3b198157aaadcbcbf4c2211570084ce59857",
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-07",
+      "rule_sha256": "55b3c64cdd7f3385737695e2924423d02fe5b806a03d8ceb03bd57407331782a",
+      "screening_log_sha256": "e4c7f82be349a80ff131671061f2d28e0ade00ba88220f52bf73dc26604447bd",
+      "candidate_sha256": "bfff22f7829ceed047b200d58477c1f3b9e1905ed59edd8f497f8fd9266000cb",
+      "author_metadata_sha256": "8f2fcb49f49027fe7242f4701bd18ee22c8bb209d707d623115dc8b726074ebf",
+      "run_manifest_sha256": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-06-to-07-01",
+          "files": {
+            "candidates.json": "bfff22f7829ceed047b200d58477c1f3b9e1905ed59edd8f497f8fd9266000cb",
+            "coverage.json": "5c3c7af02a95d353b46fe72f5a9ccbff478ce143a4f84ca04c37faefbf96258c",
+            "collection-log.jsonl": "2c2d79bc535d1d75729c746b0e070a3138df1ba9bd38568fc1a6961a8cba5a65",
+            "screening-log.jsonl": "71f16e83db6166308011848220ad0e33a8e03e3dda08098a7b224033a52678ba",
+            "inputs/manifest.json": "30f9ba6c9561fc563faf6f56e89eef1663c591cd3e471358f27afe67dffd2ce9",
+            "inputs/sources.json": "efbcd9e5887a44ce99be276957aaa77898b6b21d586fe850d5c1e6bd0412c236",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "bfff22f7829ceed047b200d58477c1f3b9e1905ed59edd8f497f8fd9266000cb",
+          "rule_sha256": "55b3c64cdd7f3385737695e2924423d02fe5b806a03d8ceb03bd57407331782a",
+          "screening_log_sha256": "e4c7f82be349a80ff131671061f2d28e0ade00ba88220f52bf73dc26604447bd"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "8f2fcb49f49027fe7242f4701bd18ee22c8bb209d707d623115dc8b726074ebf",
+          "audit": {
+            "path": "reports/runs/2026-12-06-to-07-01/screening-log.jsonl",
+            "sha256": "71f16e83db6166308011848220ad0e33a8e03e3dda08098a7b224033a52678ba"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "0e7c91ed1a5ecd7cc667208b7b069045740354adde773a7e9d1dedc5ddf289f8"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 416,
+  "author_available_count": 418,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -5181,6 +5225,15 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "Nature",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -5784,13 +5837,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2665,
-      "publisher_verified_inventory_count": 2657,
+      "candidate_count": 2692,
+      "publisher_verified_inventory_count": 2684,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6376,6 +6438,15 @@
           "journal": "NC",
           "candidate_count": 27,
           "publisher_verified_inventory_count": 27,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "NC",
+          "candidate_count": 28,
+          "publisher_verified_inventory_count": 28,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -6967,6 +7038,15 @@
         {
           "window_start": "2026-12-05",
           "window_end": "2026-12-06",
+          "journal": "NMI",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
           "journal": "NMI",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -7566,6 +7646,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -8155,6 +8244,15 @@
         {
           "window_start": "2026-12-05",
           "window_end": "2026-12-06",
+          "journal": "PRX",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
           "journal": "PRX",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -8754,6 +8852,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "PRL",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -9343,6 +9450,15 @@
         {
           "window_start": "2026-12-05",
           "window_end": "2026-12-06",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
           "journal": "SA",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -9942,6 +10058,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "PNAS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -10536,13 +10661,22 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "CP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 541,
-      "publisher_verified_inventory_count": 541,
+      "candidate_count": 542,
+      "publisher_verified_inventory_count": 542,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11130,13 +11264,22 @@
           "publisher_verified_inventory_count": 4,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": false
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "PRResearch",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRE",
-      "candidate_count": 730,
-      "publisher_verified_inventory_count": 730,
+      "candidate_count": 731,
+      "publisher_verified_inventory_count": 731,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11719,6 +11862,15 @@
         {
           "window_start": "2026-12-05",
           "window_end": "2026-12-06",
+          "journal": "PRE",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
           "journal": "PRE",
           "candidate_count": 1,
           "publisher_verified_inventory_count": 1,
@@ -12318,6 +12470,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "Chaos",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12867,28 +13028,38 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-06",
+          "window_end": "2026-12-07",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 9945,
+  "candidate_count": 9974,
   "screening_counts": {
-    "excluded": 9527,
-    "core": 358,
+    "excluded": 9554,
+    "core": 360,
     "transferable_application": 58,
     "aps_accepted_awaiting_publication": 2,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 416
+    "included": 418
   },
-  "published_count": 361,
-  "accepted_count": 55,
+  "published_count": 362,
+  "accepted_count": 56,
   "latest_update": {
-    "run": "reports/runs/2026-12-05-to-06-01",
-    "reviewed_at": "2026-12-06T03:41:44.652975+00:00",
-    "newly_included_count": 1,
+    "run": "reports/runs/2026-12-06-to-07-01",
+    "reviewed_at": "2026-12-07T03:54:39.680068+00:00",
+    "newly_included_count": 2,
     "newly_included_dois": [
-      "10.1038/s42005-026-02956-2"
+      "10.1038/s41467-026-79714-z",
+      "10.1103/k6z3-x2zx"
     ],
     "accepted_to_published_count": 0,
     "accepted_to_published_dois": [],
@@ -12905,6 +13076,150 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1103/k6z3-x2zx",
+      "url": "https://journals.aps.org/prresearch/accepted/10.1103/k6z3-x2zx",
+      "title": "Effects of non-reciprocity on coupled kuramoto oscillators",
+      "authors": [
+        "Shaon Mandal Chakraborty",
+        "Bibhut Sahoo",
+        "Peter Sollich",
+        "Rituparno Mandal"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "9c35dbd3e1b347b9b1d66f24f5648cb0cd4ef154e6d37655fb2b972a9a5a974a",
+      "author_source_url": "https://journals.aps.org/prresearch/accepted/10.1103/k6z3-x2zx",
+      "author_retrieved_at": "2026-12-07T02:47:19.066Z",
+      "author_basis": "Publisher Accepted page displayed byline and matching DOI, title and journal.",
+      "journal": "Physical Review Research",
+      "journal_short": "PRResearch",
+      "issns": [
+        "2643-1564"
+      ],
+      "date": "2026-12-06",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-06",
+        "basis": "publisher.accepted",
+        "publication_status": "accepted",
+        "source_url": "https://journals.aps.org/prresearch/accepted/10.1103/k6z3-x2zx",
+        "published_date": null,
+        "accepted_date": "2026-12-06"
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-06",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "21e1242fa5fdf1ae367723d54f8a6a05fd0489e891db87cdd047ae4d72a53ff0",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prresearch/accepted/10.1103/k6z3-x2zx"
+        ],
+        "basis": "The official Accepted page and matching abstract describe original analysis of the Kuramoto oscillator system with non-reciprocal coupling, including changes to the chimera phase diagram and collective states. No special article type is indicated."
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Nonreciprocal coupling in a Kuramoto model reshapes the chimera phase diagram and gives rise to traveling, pursuit, and coexistence states.",
+      "note_zh": "研究考察 Kuramoto 振子的非互易耦合如何改变奇美拉态的相图，并发现行进、追逐及共存等集体状态。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "b686293ae9d7b220c14f7a42a7e5ccddf0cdd13fb6f66851f1eaa0418c89972b",
+      "input_sha256": "033e41927eb189b98a97167b6e40bfa11c03eceb57b9bed6719e684c9859b435",
+      "material_sha256": "21e1242fa5fdf1ae367723d54f8a6a05fd0489e891db87cdd047ae4d72a53ff0",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "21e1242fa5fdf1ae367723d54f8a6a05fd0489e891db87cdd047ae4d72a53ff0",
+      "rule_sha256": "55b3c64cdd7f3385737695e2924423d02fe5b806a03d8ceb03bd57407331782a",
+      "featured": null,
+      "evidence": [
+        "Directional nonreciprocity in Kuramoto coupling changes the chimera phase diagram and produces traveling, pursuit and coexistence states."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fk6z3-x2zx",
+      "evidence_url": "https://journals.aps.org/prresearch/accepted/10.1103/k6z3-x2zx",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-79714-z",
+      "url": "https://doi.org/10.1038/s41467-026-79714-z",
+      "title": "Emergent weight morphologies in deep neural networks",
+      "authors": [
+        "Pascal de Jong",
+        "Felix J. Meigel",
+        "Steffen Rulands"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "7d48a6354c11aff5b5a4f6ced2a713b919ecd0dcde88ae2fde471345b68c3992",
+      "author_source_url": "https://www.nature.com/articles/s41467-026-79714-z.pdf",
+      "author_retrieved_at": "2026-12-07T02:23:01.831119+00:00",
+      "author_basis": "Publisher Version of Record title page byline, with matching DOI and title.",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-06",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-06",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.nature.com/articles/s41467-026-79714-z",
+        "published_date": "2026-12-06"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-06",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Specific official publisher catalogue type.",
+        "sources": [
+          "https://www.nature.com/articles/s41467-026-79714-z"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "A theory predicts that training can destabilize uniform weights in deep feedforward networks. Experiments across datasets test the resulting strong-weight channels and their periodic variation across layers.",
+      "note_zh": "理论预测深层前馈网络训练中，均匀权重会失稳并形成跨层的强连接通道。多个数据集上的实验检验了通道及其沿层深的周期变化。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "4c87f5d461f222ac906ee7e7d1ed2787eca0c55ede0850a1c0a65d1e1123b2d3",
+      "input_sha256": "65d3bd46e4979d3464ba2d69b469e1dcde38f9243d9dccd43cd38bb7ea4293f7",
+      "material_sha256": "fb624746580ab7404464168096cf367f6f85fd9a9493fcefde77530f46e55f1c",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "fb624746580ab7404464168096cf367f6f85fd9a9493fcefde77530f46e55f1c",
+      "rule_sha256": "55b3c64cdd7f3385737695e2924423d02fe5b806a03d8ceb03bd57407331782a",
+      "featured": "NC",
+      "evidence": [
+        "A first-principles instability of homogeneous neural-network weights predicts periodic organization across channels."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79714-z",
+      "evidence_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79714-z",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1038/s42005-026-02956-2",
       "url": "https://doi.org/10.1038/s42005-026-02956-2",
@@ -50366,9 +50681,180 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "0b4913ee755e7c07394301ea3459fa3e80a017773b60811845cf0cabca8a2401"
+    },
+    {
+      "current_run": "reports/runs/2026-12-06-to-07-01",
+      "candidate_sha256": "bfff22f7829ceed047b200d58477c1f3b9e1905ed59edd8f497f8fd9266000cb",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14"
+      },
+      "counts": {
+        "in_window": 30,
+        "newly_reviewed": 29,
+        "historically_reviewed": 1,
+        "state_updates": 0,
+        "categories": {
+          "core": 2,
+          "excluded": 28
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "84ceb3f44645f02d0d994c4fa4dbb10f207406efb3db63d340901ce83ba2e80d"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1038/s41467-026-79714-z",
+      "recommended_on": "2026-12-07",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-06-to-07-01",
+      "publication_sha256": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+      "assessment_sha256": "4c87f5d461f222ac906ee7e7d1ed2787eca0c55ede0850a1c0a65d1e1123b2d3",
+      "input_sha256": "65d3bd46e4979d3464ba2d69b469e1dcde38f9243d9dccd43cd38bb7ea4293f7",
+      "evidence_sha256": "fb624746580ab7404464168096cf367f6f85fd9a9493fcefde77530f46e55f1c",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-07T02:31:11.894339+00:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-79714-z",
+        "title": "Emergent weight morphologies in deep neural networks",
+        "sha256": "9f722f64fa47ad568763ee078bd2d4fdd581d6a0c18a7f74bc69388dd695e88d",
+        "version": "Nature Communications 17, 12245 (2026), publisher Version of Record",
+        "source_url": "https://www.nature.com/articles/s41467-026-79714-z.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 10,
+        "read_scope": "Read all 10 pages of the Version of Record, including theory, numerical results, discussion, methods, references and publication information. Checked equations (1)–(4) and Figures 1–4 against the published page renders. Separate supplementary and peer review files were outside the reading scope. No independent reproduction.",
+        "reviewed_at": "2026-12-07T02:31:11.894339+00:00"
+      },
+      "question": {
+        "zh": "梯度训练怎样在固定的层间连边上形成集中的强权重通道？",
+        "en": "How does gradient training concentrate strong weights into channels on a fixed feedforward architecture?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "从单个节点读到整条通道",
+            "en": "From a node to a channel"
+          },
+          "text": {
+            "zh": "先读公式（1）和图 2。作者用归一化入、出权重份额的乘积衡量节点连接性，再用同层的竞争动力学解释强权重如何集中到贯穿多层的一小部分节点。",
+            "en": "Start with Eq. (1) and Fig. 2. The product of normalized incoming and outgoing weight shares defines node connectivity. Effective competition within each layer concentrates strong weights along connected subsets of nodes."
+          }
+        },
+        {
+          "heading": {
+            "zh": "确认两层周期测的是什么",
+            "en": "Check the periodicity statistic"
+          },
+          "text": {
+            "zh": "图 3 检查相邻两次层间振幅变化是否倾向于反向。振幅高对应较窄的通道，因此读图时要区分振幅、振幅差分和通道宽度。",
+            "en": "Figure 3 tests whether consecutive layer-to-layer amplitude increments tend to have opposite signs. Higher amplitude describes a narrower channel. Keep amplitude, its increments, and channel width distinct."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把初始化当成检验条件",
+            "en": "Test the initialization regime"
+          },
+          "text": {
+            "zh": "图 4 改变初始权重的方差。方差增大时，入、出权重的相关性减弱，剪枝后仍可达的节点比例升高。由此可检查通道形成条件是否适用于自己的网络。",
+            "en": "Figure 4 varies the initial weight dispersion. As it grows, incoming and outgoing weight shares become less correlated and the fraction of nodes reachable after pruning rises. This gives a concrete check on the regime where channel formation is expected."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究加权网络自组织、深层前馈模型的训练动力学，或需要解释结构化剪枝指标的读者。",
+        "en": "Readers studying self-organization of weighted networks, feedforward training dynamics, or diagnostics for structured pruning."
+      },
+      "reading_caveat": {
+        "zh": "理论主要针对小初始权重和等宽全连接 ReLU 前馈层，数值检验涵盖若干小规模模型。性能关联不能用来推断通道会提高准确率，Transformer 与批归一化需另行检验。已读 10 页正式版，独立补充材料与复现超出本次范围。",
+        "en": "The derivation centers on small initial weights and equal-width, fully connected ReLU layers. The experiments use several small architectures. Accuracy comparisons are associational. Transformers and batch normalization need separate validation. The reading covers the ten-page Version of Record."
+      },
+      "reading_comment": {
+        "zh": [
+          "适合先读图 2 和图 3，再回看公式（3）与（4）。图 2 说明强权重通道何时出现，图 3 展示通道沿深度方向的调制。把训练前后的权重图都画出来，可以复用它的诊断框架。",
+          "复用图中的指标时，需记录归一化方式、剪枝阈值及层宽。这里的嵌入维数由单个样本能激活的最大节点数定义，适合按论文口径比较各层。"
+        ],
+        "en": [
+          "Read Figs. 2 and 3 before returning to Eqs. (3) and (4). One figure identifies when strong-weight channels emerge. The other tracks how the channels vary across depth.",
+          "Record the normalization, pruning threshold, and layer width before reusing the diagnostic. The paper's embedding measure is the maximum number of active nodes across individual examples."
+        ]
+      }
+    },
     {
       "doi": "10.1038/s42005-026-02956-2",
       "recommended_on": "2026-12-06",
@@ -59851,6 +60337,84 @@
       }
     },
     {
+      "doi": "10.1038/s41467-026-79714-z",
+      "recommended_on": "2026-12-07",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-06-to-07-01",
+      "publication_sha256": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+      "assessment_sha256": "4c87f5d461f222ac906ee7e7d1ed2787eca0c55ede0850a1c0a65d1e1123b2d3",
+      "input_sha256": "65d3bd46e4979d3464ba2d69b469e1dcde38f9243d9dccd43cd38bb7ea4293f7",
+      "evidence_sha256": "fb624746580ab7404464168096cf367f6f85fd9a9493fcefde77530f46e55f1c",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-07T02:31:11.894339+00:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-79714-z",
+        "title": "Emergent weight morphologies in deep neural networks",
+        "sha256": "9f722f64fa47ad568763ee078bd2d4fdd581d6a0c18a7f74bc69388dd695e88d",
+        "version": "Nature Communications 17, 12245 (2026), publisher Version of Record",
+        "source_url": "https://www.nature.com/articles/s41467-026-79714-z.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 10,
+        "read_scope": "Read all 10 pages of the Version of Record, including theory, numerical results, discussion, methods, references and publication information. Checked equations (1)–(4) and Figures 1–4 against the published page renders. Separate supplementary and peer review files were outside the reading scope. No independent reproduction.",
+        "reviewed_at": "2026-12-07T02:31:11.894339+00:00"
+      },
+      "question": {
+        "zh": "梯度训练怎样在固定的层间连边上形成集中的强权重通道？",
+        "en": "How does gradient training concentrate strong weights into channels on a fixed feedforward architecture?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "从单个节点读到整条通道",
+            "en": "From a node to a channel"
+          },
+          "text": {
+            "zh": "先读公式（1）和图 2。作者用归一化入、出权重份额的乘积衡量节点连接性，再用同层的竞争动力学解释强权重如何集中到贯穿多层的一小部分节点。",
+            "en": "Start with Eq. (1) and Fig. 2. The product of normalized incoming and outgoing weight shares defines node connectivity. Effective competition within each layer concentrates strong weights along connected subsets of nodes."
+          }
+        },
+        {
+          "heading": {
+            "zh": "确认两层周期测的是什么",
+            "en": "Check the periodicity statistic"
+          },
+          "text": {
+            "zh": "图 3 检查相邻两次层间振幅变化是否倾向于反向。振幅高对应较窄的通道，因此读图时要区分振幅、振幅差分和通道宽度。",
+            "en": "Figure 3 tests whether consecutive layer-to-layer amplitude increments tend to have opposite signs. Higher amplitude describes a narrower channel. Keep amplitude, its increments, and channel width distinct."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把初始化当成检验条件",
+            "en": "Test the initialization regime"
+          },
+          "text": {
+            "zh": "图 4 改变初始权重的方差。方差增大时，入、出权重的相关性减弱，剪枝后仍可达的节点比例升高。由此可检查通道形成条件是否适用于自己的网络。",
+            "en": "Figure 4 varies the initial weight dispersion. As it grows, incoming and outgoing weight shares become less correlated and the fraction of nodes reachable after pruning rises. This gives a concrete check on the regime where channel formation is expected."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究加权网络自组织、深层前馈模型的训练动力学，或需要解释结构化剪枝指标的读者。",
+        "en": "Readers studying self-organization of weighted networks, feedforward training dynamics, or diagnostics for structured pruning."
+      },
+      "reading_caveat": {
+        "zh": "理论主要针对小初始权重和等宽全连接 ReLU 前馈层，数值检验涵盖若干小规模模型。性能关联不能用来推断通道会提高准确率，Transformer 与批归一化需另行检验。已读 10 页正式版，独立补充材料与复现超出本次范围。",
+        "en": "The derivation centers on small initial weights and equal-width, fully connected ReLU layers. The experiments use several small architectures. Accuracy comparisons are associational. Transformers and batch normalization need separate validation. The reading covers the ten-page Version of Record."
+      },
+      "reading_comment": {
+        "zh": [
+          "适合先读图 2 和图 3，再回看公式（3）与（4）。图 2 说明强权重通道何时出现，图 3 展示通道沿深度方向的调制。把训练前后的权重图都画出来，可以复用它的诊断框架。",
+          "复用图中的指标时，需记录归一化方式、剪枝阈值及层宽。这里的嵌入维数由单个样本能激活的最大节点数定义，适合按论文口径比较各层。"
+        ],
+        "en": [
+          "Read Figs. 2 and 3 before returning to Eqs. (3) and (4). One figure identifies when strong-weight channels emerge. The other tracks how the channels vary across depth.",
+          "Record the normalization, pruning threshold, and layer width before reusing the diagnostic. The paper's embedding measure is the maximum number of active nodes across individual examples."
+        ]
+      }
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -59930,5 +60494,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "93c0084f6d28f81a2346e0c7303893a636b430fe0fcf948b1a3bb68f574b54d4"
+  "daily_suggestions_sha256": "54a28a96b50370858ac864572a43cb6e00257f7edb5c6361c7b206afd270bf8f"
 }
