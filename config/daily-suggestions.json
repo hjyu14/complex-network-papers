@@ -4806,6 +4806,84 @@
           "Record the normalization, pruning threshold, and layer width before reusing the diagnostic. The paper's embedding measure is the maximum number of active nodes across individual examples."
         ]
       }
+    },
+    {
+      "doi": "10.1038/s41467-026-79852-4",
+      "recommended_on": "2026-12-08",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-07-to-08-01",
+      "assessment_sha256": "7068321a3ba76c75e53a139e720eb4486563d262db42566dd34abc0d04542bb2",
+      "input_sha256": "c78b1347adbfd241ee4d816ddc34e08374ee2ce58e052eee8f9bae6afc5d1cb0",
+      "evidence_sha256": "971241205eb30df9f3fa5631b6013581dc37376d21236c07ed0f9b433696d53a",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-08T08:09:44.975916+00:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-79852-4",
+        "title": "Early warning signals to anticipate critical transitions in high-dimensional systems",
+        "version": "Nature Communications publisher Article in Press, officially published online 2026-12-07, final editing pending",
+        "sha256": "495a4f77439feb13084839ecf30216a8481c507e0420422f768ed18390201174",
+        "source_url": "https://www.nature.com/articles/s41467-026-79852-4_reference.pdf",
+        "pages": 13,
+        "source_kind": "publisher_fulltext",
+        "reviewed_at": "2026-12-08T08:09:44.975916+00:00",
+        "read_scope": "All 13 publisher Article in Press pages: main text, Methods, equations, Figures 1–4, references and publication notices. Inspected all page renders and Fig. 1–4 in detail. Separate supplements, code and data were outside the reading scope. No independent reproduction."
+      },
+      "question": {
+        "zh": "只观察单个节点时，食物网的临界转变会漏掉吗？",
+        "en": "What can a single-node signal miss before a food-web transition?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "对照单变量和多变量",
+            "en": "Compare single-node and multivariate signals"
+          },
+          "text": {
+            "zh": "图 1 给出降维、重构和滚动估计的步骤。图 2 用六物种食物网与 21 物种 Ricker 模型比较局部失稳，适合作为检验单节点预警的对照。",
+            "en": "Figure 1 explains dimensionality reduction, reconstruction and rolling estimation. Figure 2 tests local instabilities in a six-species food web and a 21-species Ricker model, giving controls for a single-node warning."
+          }
+        },
+        {
+          "heading": {
+            "zh": "同时检查幅值和方向",
+            "en": "Inspect magnitude and direction"
+          },
+          "text": {
+            "zh": "图 2 把主特征值绘在复平面，区分接近 +1 和 −1 的失稳。图 4 的湖泊案例还展示虚部信号如何与食物网连通性变化对照。",
+            "en": "Figure 2 maps the leading eigenvalue in the complex plane, separating instability near +1 and −1. Figure 4 compares the lake signal with changes in food-web connectance."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把早峰当成待检线索",
+            "en": "Treat early peaks as hypotheses"
+          },
+          "text": {
+            "zh": "图 3 显示微生物时间序列早于整体崩溃出现一处峰值。用另一个系统功能指标交叉核对，可以区分潜在的局部改变与整体转变。",
+            "en": "The microbial series in Figure 3 peaks before the documented system collapse. Compare with an independent performance measure to test whether an early peak reflects local reorganization or system-wide change."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究生态网络、临界转变、非线性时间序列和网络韧性的读者。",
+        "en": "Readers studying ecological networks, tipping points, nonlinear time series or network resilience."
+      },
+      "reading_caveat": {
+        "zh": "已读 13 页出版社 Article in Press，最终编辑版待发布。噪声、时间窗口、稀疏观测和降维都会影响预警，实证峰值未必达到 1。湖泊分析回看既有转变，不能视为独立前瞻预测。独立补充文件和复现超出本次范围。",
+        "en": "This reading covers the 13-page publisher Article in Press. Noise, window choice, sparse observations and embedding can shift the empirical peak away from 1. The lake examples revisit documented transitions. Separate supplements and independent reproduction were outside scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "单个节点不一定承载整个网络正在失稳的信号。文章把多列观测压缩后估计局部雅可比矩阵，既观察主特征值幅值，也观察复平面上的移动方向。",
+          "读图 3、4 时，可把预警曲线与独立功能指标放在一起看。较早的峰值可能对应局部变化，宜结合系统背景再解释。"
+        ],
+        "en": [
+          "A single node need not carry the signal of an impending network transition. The paper compresses multiple observations before estimating a local Jacobian and examines both the magnitude and direction of its leading eigenvalue.",
+          "Read the warning curves in Figures 3 and 4 alongside independent system measures. Early peaks can reflect local change and need contextual interpretation."
+        ]
+      },
+      "publication_sha256": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663"
     }
   ],
   "revisions": [
