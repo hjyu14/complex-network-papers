@@ -4962,6 +4962,84 @@
         ]
       },
       "publication_sha256": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh6518",
+      "recommended_on": "2026-12-10",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-09-to-10-01",
+      "assessment_sha256": "c36d758df5bbeecbc9ae67712ad7c1ffaf1920b6dc1d529702c1a5de589935d4",
+      "input_sha256": "796966af73371e389e12b8b896dcca72e3212b136470b9fe2183c771453cbe38",
+      "evidence_sha256": "eccf43fae64c3a11fc35555bd1f71afbaafe5132521f7450e42ed171677f6af2",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-10T02:45:22.903068+00:00",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aeh6518",
+        "title": "Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space",
+        "version": "Science Advances Version of Record, volume 12, issue 50, eaeh6518",
+        "sha256": "fb95307aab0a3ab3726394f8780cdba11e009d5364f567d49d2426f31352c0f8",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeh6518?download=true",
+        "pages": 11,
+        "source_kind": "publisher_fulltext",
+        "reviewed_at": "2026-12-10T02:45:22.903068+00:00",
+        "read_scope": "Read all 10 article pages and the publisher bibliographic page, including the results, methods, discussion, references and data availability. Visually checked Figures 1–4. Separate supplementary materials, restricted trajectory data, code and independent replication were outside scope."
+      },
+      "question": {
+        "zh": "地图上相邻的街区，为什么在日常出行中可能相距很远？",
+        "en": "Why can geographically close neighborhoods be far apart in everyday travel?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "用行为距离补全稀疏出行关系",
+            "en": "Estimate distances where direct trips are sparse"
+          },
+          "text": {
+            "zh": "作者对相邻停留点学习嵌入，再以向量余弦距离衡量街区间的功能距离。图 1 对照两种距离解释标准化流量的能力，嵌入的优势在较长距离更明显。",
+            "en": "The authors learn embeddings from consecutive stops and use cosine distance among neighborhoods. Figure 1 compares both distances against normalized flows, with larger embedding gains at longer distances."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把屏障定义成基线残差",
+            "en": "Define barriers as residuals from a baseline"
+          },
+          "text": {
+            "zh": "图 2 的屏障是地理距离相近但嵌入距离异常大的街区对。作者在 20 公里内按公里分组，各取正残差最大的 5%。划定屏障时，先明确基线和距离分组。",
+            "en": "Figure 2 uses excess embedding distance relative to a geographic baseline. Within 20 km, the authors flag the largest 5% of positive residuals in each 1-km band. The procedure makes the baseline and scale explicit."
+          }
+        },
+        {
+          "heading": {
+            "zh": "分开解释地点与出行行为",
+            "en": "Separate barrier predictors from crossing behavior"
+          },
+          "text": {
+            "zh": "图 3 对照设施、辖区、社会人口差异和物理障碍与屏障的关联。图 4 另看人们在何时、为何类活动跨越屏障，避免把街区对的属性直接当成个人出行决策。",
+            "en": "Figure 3 compares how amenities, administrative borders, demographics and physical features relate to barriers. Figure 4 examines when crossings occur and which activities they serve, keeping area-level and trip-level questions distinct."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究城市流动、空间网络、出行公平或地点嵌入的读者。",
+        "en": "Readers studying urban mobility, spatial networks, access inequality or place embeddings."
+      },
+      "reading_caveat": {
+        "zh": "依据 11 页出版方 PDF，其中正文 10 页、书目信息 1 页。研究覆盖美国 11 个都市区，使用抽样出行记录、对称距离和欧氏距离基线。屏障因素是统计关联，不能据此判断政策因果效果。",
+        "en": "The publisher PDF contains 10 article pages and one bibliographic page. The analysis covers samples from 11 US metro areas, uses symmetric distances and compares them with a Euclidean baseline. Barrier predictors are associations and do not identify policy effects."
+      },
+      "reading_comment": {
+        "zh": [
+          "图 2 值得和方法部分一起读。街区间的嵌入距离可以反映共同的出行联系，即使这对街区之间的直接交通记录很少。",
+          "借用这套方法时，先核对距离基线，再把候选屏障与同距离范围内的街区对比较。若问题涉及单向通勤或具体交通方式，需要换用适合的测度。"
+        ],
+        "en": [
+          "Read Figure 2 alongside the methods. Shared travel contexts inform embedding distance even when the direct flow between a given pair is sparse.",
+          "To reuse the design, document the distance baseline and compare flagged pairs with others in the same distance band. A study of directional commuting or a specific travel mode needs a measure suited to that question."
+        ]
+      },
+      "publication_sha256": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16"
     }
   ],
   "revisions": [

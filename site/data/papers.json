@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T01:45:02.266428+00:00",
+  "generated_at": "2026-12-10T03:10:11.094377+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-09",
-  "window_days": 100,
+  "window_end": "2026-12-10",
+  "window_days": 101,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "96c704bbf81fc3936a63c768baef2ad5872f0271675360c3282deb1b3e898ebc",
-  "author_metadata_sha256": "3724f21861eb1be412f79e3efbd52eaa7c48b7608b76e691f648eda1020b4bfd",
+  "reading_notes_sha256": "6e3af9c2d8ad60fdd480ec7421ed25813617a642e1b59ac4556493eaa91f3d90",
+  "author_metadata_sha256": "fb9ef8cd4d015e6ee4084281d783f922094ca5d1d80db6ab56d48d2e203f24b0",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4520,9 +4520,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-09-to-10-01",
+      "config_sha256": "f364191eb9b2c89655889effa880f6edf08437d053d86331ddbafcb381c71edf",
+      "window_start": "2026-12-09",
+      "window_end": "2026-12-10",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "screening_log_sha256": "f11ee884fe29c9e285c99a8519daf8038e058439fe54f3c05d83f08457a0eb49",
+      "candidate_sha256": "8ff8582f72a9cbca149cf6873464671b857450366a0e06f20090a6d4f8d33dd3",
+      "author_metadata_sha256": "026defbb6e3252d16b1840da7630efa5d1f394bc04fecb89079e438306ee103f",
+      "run_manifest_sha256": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-09-to-10-01",
+          "files": {
+            "candidates.json": "8ff8582f72a9cbca149cf6873464671b857450366a0e06f20090a6d4f8d33dd3",
+            "coverage.json": "0dc872bf9710f3dc0b9a496cf75816e8c84cc0818331f6fc2bf2f595968fc523",
+            "collection-log.jsonl": "9d06db91673c817b83c130ae2bc30e0e88f19822327b9d1aeb5c794a92b25d2d",
+            "screening-log.jsonl": "7bfb34b2a044c7790033d7aa0c3384f33c92d7ab0f668364c8a296b0f6f562cb",
+            "inputs/manifest.json": "6a489786e8bd3117a1e2b901166770eb8525771be041ac78c3f2b6ae8567477b",
+            "inputs/sources.json": "bd9752f7fbb2fa9b72166eb9c73f521a1d62cd8fb06bc6815229d0ca869a6740",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "8ff8582f72a9cbca149cf6873464671b857450366a0e06f20090a6d4f8d33dd3",
+          "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+          "screening_log_sha256": "f11ee884fe29c9e285c99a8519daf8038e058439fe54f3c05d83f08457a0eb49"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "026defbb6e3252d16b1840da7630efa5d1f394bc04fecb89079e438306ee103f",
+          "audit": {
+            "path": "reports/runs/2026-12-09-to-10-01/screening-log.jsonl",
+            "sha256": "7bfb34b2a044c7790033d7aa0c3384f33c92d7ab0f668364c8a296b0f6f562cb"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "bbad46dffa4c141a42ed7d616542aec60b00569ca3370bc7ad3d8c257544fcf2"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": false
     }
   ],
-  "author_available_count": 427,
+  "author_available_count": 435,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -4672,8 +4716,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1292,
-      "publisher_verified_inventory_count": 1292,
+      "candidate_count": 1338,
+      "publisher_verified_inventory_count": 1338,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5340,6 +5384,15 @@
           "publisher_verified_inventory_count": 16,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "Nature",
+          "candidate_count": 46,
+          "publisher_verified_inventory_count": 46,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -5970,13 +6023,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2788,
-      "publisher_verified_inventory_count": 2778,
+      "candidate_count": 2828,
+      "publisher_verified_inventory_count": 2818,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6591,13 +6653,22 @@
           "publisher_verified_inventory_count": 36,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "NC",
+          "candidate_count": 40,
+          "publisher_verified_inventory_count": 40,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NMI",
-      "candidate_count": 49,
-      "publisher_verified_inventory_count": 49,
+      "candidate_count": 51,
+      "publisher_verified_inventory_count": 51,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -7210,6 +7281,15 @@
           "journal": "NMI",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "NMI",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -7833,13 +7913,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 129,
-      "publisher_verified_inventory_count": 129,
+      "candidate_count": 131,
+      "publisher_verified_inventory_count": 131,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -8454,13 +8543,22 @@
           "publisher_verified_inventory_count": 3,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "PRX",
+          "candidate_count": 4,
+          "publisher_verified_inventory_count": 4,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1065,
-      "publisher_verified_inventory_count": 1065,
+      "candidate_count": 1074,
+      "publisher_verified_inventory_count": 1074,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9075,13 +9173,22 @@
           "publisher_verified_inventory_count": 28,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "PRL",
+          "candidate_count": 18,
+          "publisher_verified_inventory_count": 18,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "SA",
-      "candidate_count": 1203,
-      "publisher_verified_inventory_count": 1203,
+      "candidate_count": 1241,
+      "publisher_verified_inventory_count": 1241,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9696,13 +9803,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "SA",
+          "candidate_count": 38,
+          "publisher_verified_inventory_count": 38,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1372,
-      "publisher_verified_inventory_count": 1372,
+      "candidate_count": 1390,
+      "publisher_verified_inventory_count": 1390,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10317,13 +10433,22 @@
           "publisher_verified_inventory_count": 20,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "PNAS",
+          "candidate_count": 18,
+          "publisher_verified_inventory_count": 18,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "CP",
-      "candidate_count": 139,
-      "publisher_verified_inventory_count": 139,
+      "candidate_count": 141,
+      "publisher_verified_inventory_count": 141,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10938,13 +11063,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "CP",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 548,
-      "publisher_verified_inventory_count": 548,
+      "candidate_count": 551,
+      "publisher_verified_inventory_count": 551,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11559,6 +11693,15 @@
           "publisher_verified_inventory_count": 7,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "PRResearch",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": false
         }
       ]
     },
@@ -12180,13 +12323,22 @@
           "publisher_verified_inventory_count": 13,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "PRE",
+          "candidate_count": 10,
+          "publisher_verified_inventory_count": 10,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "Chaos",
-      "candidate_count": 165,
-      "publisher_verified_inventory_count": 165,
+      "candidate_count": 169,
+      "publisher_verified_inventory_count": 169,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12801,13 +12953,22 @@
           "publisher_verified_inventory_count": 3,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "Chaos",
+          "candidate_count": 4,
+          "publisher_verified_inventory_count": 4,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NP",
-      "candidate_count": 118,
-      "publisher_verified_inventory_count": 118,
+      "candidate_count": 120,
+      "publisher_verified_inventory_count": 120,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -13377,34 +13538,49 @@
           "publisher_verified_inventory_count": 4,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-09",
+          "window_end": "2026-12-10",
+          "journal": "NP",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 10234,
+  "candidate_count": 10400,
   "screening_counts": {
-    "excluded": 9806,
-    "core": 365,
-    "transferable_application": 62,
+    "excluded": 9964,
+    "core": 372,
+    "transferable_application": 63,
     "aps_accepted_awaiting_publication": 1,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 427
+    "included": 435
   },
-  "published_count": 373,
-  "accepted_count": 54,
+  "published_count": 382,
+  "accepted_count": 53,
   "latest_update": {
-    "run": "reports/runs/2026-12-08-to-09-01",
-    "reviewed_at": "2026-12-09T01:43:29.728598+00:00",
-    "newly_included_count": 4,
+    "run": "reports/runs/2026-12-09-to-10-01",
+    "reviewed_at": "2026-12-10T03:00:56.322263+00:00",
+    "newly_included_count": 8,
     "newly_included_dois": [
-      "10.1038/s41467-026-79423-7",
-      "10.1038/s41467-026-79783-0",
-      "10.1063/5.0339514",
-      "10.1073/pnas.2610278123"
+      "10.1038/s41467-026-79444-2",
+      "10.1063/5.0343902",
+      "10.1063/5.0351986",
+      "10.1073/pnas.2623361123",
+      "10.1126/sciadv.aef4346",
+      "10.1126/sciadv.aeh2302",
+      "10.1126/sciadv.aeh6518",
+      "10.1126/sciadv.aei4655"
     ],
-    "accepted_to_published_count": 0,
-    "accepted_to_published_dois": [],
+    "accepted_to_published_count": 1,
+    "accepted_to_published_dois": [
+      "10.1103/wf4x-hfmj"
+    ],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/xcv2-qlby"
     ]
@@ -13417,6 +13593,682 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1126/sciadv.aei4655",
+      "url": "https://doi.org/10.1126/sciadv.aei4655",
+      "title": "Mechanical remodeling of the cellulose network controls growth direction in plant cells",
+      "authors": [
+        "Lukas Hoermayer",
+        "Andrea Meraviglia",
+        "Mateusz Majda"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "9fe64c4f6f6aa0ac2c25ef1c4824d792af1b53861420e70de40d7cebac5207f6",
+      "author_source_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aei4655",
+      "author_retrieved_at": "2026-12-10T02:52:12.854618+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Science Advances",
+      "journal_short": "SA",
+      "issns": [
+        "2375-2548"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "publisher.directory_item_date",
+        "publication_status": "published",
+        "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aei4655",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "98600c7f0af6e24b359367c5ae3293ecb0a66e5937f44307f51e1c28f3012ebf",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "basis": "An observed reticulated cellulose network ruptures locally and reorganizes fibers under circumferential load; the mechanical feedback stabilizes the growth direction. Network reorganization is the main mechanism rather than a passive observation.",
+        "sources": [
+          "https://api.crossref.org/works/10.1126%2Fsciadv.aei4655"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Links local rupture and mechanical reorganization in a reticulated cellulose network to the direction of plant cell growth.",
+      "note_zh": "观察网状纤维素结构在应力下局部断裂和重组，解释这种力学反馈如何维持植物细胞的生长方向。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "7523f5fe1d03c0dbf853b6c4d061502be504416425664cc2b2353a0788d79e01",
+      "input_sha256": "a6177b2474ecb72d6f734c91f07e2c2ccc1ef3fd74dcf36955ece28434bdb496",
+      "material_sha256": "98600c7f0af6e24b359367c5ae3293ecb0a66e5937f44307f51e1c28f3012ebf",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "98600c7f0af6e24b359367c5ae3293ecb0a66e5937f44307f51e1c28f3012ebf",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": "SA",
+      "evidence": [
+        "An observed reticulated cellulose network ruptures locally and reorganizes fibers under circumferential load; the mechanical feedback stabilizes the growth direction. Network reorganization is the main mechanism rather than a passive observation."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aei4655",
+      "evidence_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aei4655",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh6518",
+      "url": "https://doi.org/10.1126/sciadv.aeh6518",
+      "title": "Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space",
+      "authors": [
+        "Guangyuan Weng",
+        "Minsuk Kim",
+        "Yong-Yeol Ahn",
+        "Esteban Moro"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "4bd9d3da9b291ab05abfcacfbab16266e1255feb2e8ceacad187fca7bbeb6f75",
+      "author_source_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh6518",
+      "author_retrieved_at": "2026-12-10T02:52:09.281039+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Science Advances",
+      "journal_short": "SA",
+      "issns": [
+        "2375-2548"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "publisher.directory_item_date",
+        "publication_status": "published",
+        "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6518",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "eccf43fae64c3a11fc35555bd1f71afbaafe5132521f7450e42ed171677f6af2",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "basis": "An embedding of neighborhood mobility relations estimates functional separation where direct trips are sparse. Comparison across 11 cities isolates barriers between physically nearby areas and provides a transferable spatial-network measurement.",
+        "sources": [
+          "https://api.crossref.org/works/10.1126%2Fsciadv.aeh6518"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "transferable_application",
+      "note_en": "Learns distances from travel trajectories and uses a geographic baseline to detect latent mobility barriers across 11 US metropolitan areas.",
+      "note_zh": "用出行轨迹嵌入估计稀疏街区关系，以地理距离基线识别美国 11 个都市区的潜在流动屏障。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "c36d758df5bbeecbc9ae67712ad7c1ffaf1920b6dc1d529702c1a5de589935d4",
+      "input_sha256": "796966af73371e389e12b8b896dcca72e3212b136470b9fe2183c771453cbe38",
+      "material_sha256": "eccf43fae64c3a11fc35555bd1f71afbaafe5132521f7450e42ed171677f6af2",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "eccf43fae64c3a11fc35555bd1f71afbaafe5132521f7450e42ed171677f6af2",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": "SA",
+      "evidence": [
+        "An embedding of neighborhood mobility relations estimates functional separation where direct trips are sparse. Comparison across 11 cities isolates barriers between physically nearby areas and provides a transferable spatial-network measurement."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh6518",
+      "evidence_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh6518",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh2302",
+      "url": "https://doi.org/10.1126/sciadv.aeh2302",
+      "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture",
+      "authors": [
+        "Xue Qing Wang",
+        "Wentao Yang",
+        "Fan Feng",
+        "Miranda Shum",
+        "Oliver Bell",
+        "Jie Liu",
+        "Xiaotian Zhang",
+        "Yali Dou"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "be9fea74492a79cfc810a828a55a4271403e9a0f29b08009c5c22923ed8cce49",
+      "author_source_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh2302",
+      "author_retrieved_at": "2026-12-10T02:52:05.951110+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Science Advances",
+      "journal_short": "SA",
+      "issns": [
+        "2375-2548"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "publisher.directory_item_date",
+        "publication_status": "published",
+        "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh2302",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "7640f04aff10cb584787b0a6280008aff27699ef8233c7d4a4d131b14e31731f",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "basis": "Uses Hi-C and perturbations to test which component maintains leukemia-associated domains, insulation and enhancer–promoter loops. The primary result identifies a regulator of the spatial organization of a chromatin contact network.",
+        "sources": [
+          "https://api.crossref.org/works/10.1126%2Fsciadv.aeh2302"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Hi-C and HOXA9 perturbations identify changes in leukemia-associated chromatin domains, boundary insulation, and long-range regulatory loops.",
+      "note_zh": "通过 Hi-C 和 HOXA9 扰动，观察白血病相关拓扑结构域、边界绝缘与远程调控环的变化。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "7948f178cb0b0c94c5cd9e11f5e0ecbbd4e231d415c36757b5b227a1410a0650",
+      "input_sha256": "62378480eddace14bde19e1f5ae2b093b77f83bf80785a9477f365ac4940b146",
+      "material_sha256": "7640f04aff10cb584787b0a6280008aff27699ef8233c7d4a4d131b14e31731f",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "7640f04aff10cb584787b0a6280008aff27699ef8233c7d4a4d131b14e31731f",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": "SA",
+      "evidence": [
+        "Uses Hi-C and perturbations to test which component maintains leukemia-associated domains, insulation and enhancer–promoter loops. The primary result identifies a regulator of the spatial organization of a chromatin contact network."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh2302",
+      "evidence_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aeh2302",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1126/sciadv.aef4346",
+      "url": "https://doi.org/10.1126/sciadv.aef4346",
+      "title": "A microcircuit model for initiation and reward-dependent termination of hippocampal replay",
+      "authors": [
+        "Hugo Musset",
+        "Tomoki Fukai"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "a2dded4f1d083c4aa4356d15f9b57e3db726977c03dbdf28395711ad500766b8",
+      "author_source_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aef4346",
+      "author_retrieved_at": "2026-12-10T02:51:58.831405+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Science Advances",
+      "journal_short": "SA",
+      "issns": [
+        "2375-2548"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "publisher.directory_item_date",
+        "publication_status": "published",
+        "source_url": "https://www.science.org/doi/abs/10.1126/sciadv.aef4346",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "fea78e5ec50cab188b4a7f4c5173d646e3846dee345cf95d7312f96f63ab4046",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "basis": "A biologically constrained CA3 circuit model explains ripple–replay initiation via disinhibition and links synaptic depression to replay duration. Experimental replay timing tests a model prediction about reward locations.",
+        "sources": [
+          "https://api.crossref.org/works/10.1126%2Fsciadv.aef4346"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "A CA3 microcircuit model links disinhibition to replay initiation and short-term synaptic depression to replay termination.",
+      "note_zh": "CA3 微回路模型利用去抑制解释海马回放的启动，并将可塑突触的短时抑制与回放终止联系起来。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "7957b07af73ff30d30c7a6a803b05d47fade83c871a803264cd9da33b7559dbc",
+      "input_sha256": "b29259c0344f38c83766da49b858a0c65675022f8ba44588f58ab89cc555ffb2",
+      "material_sha256": "fea78e5ec50cab188b4a7f4c5173d646e3846dee345cf95d7312f96f63ab4046",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "fea78e5ec50cab188b4a7f4c5173d646e3846dee345cf95d7312f96f63ab4046",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": "SA",
+      "evidence": [
+        "A biologically constrained CA3 circuit model explains ripple–replay initiation via disinhibition and links synaptic depression to replay duration. Experimental replay timing tests a model prediction about reward locations."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aef4346",
+      "evidence_url": "https://api.crossref.org/works/10.1126%2Fsciadv.aef4346",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/wf4x-hfmj",
+      "url": "https://doi.org/10.1103/wf4x-hfmj",
+      "title": "Strongly connected percolation on directed lattices",
+      "authors": [
+        "M. E. J. Newman",
+        "P. Grassberger",
+        "R. M. Ziff"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "993d6c1a6ed39d195b047db7b03a89079cbec4821edcf4478c2e6d7a5cea293e",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fwf4x-hfmj",
+      "author_retrieved_at": "2026-12-10T02:52:03.637600+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/wf4x-hfmj",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-10-28",
+      "published_date": "2026-12-09",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "419ed00c4d739ae2ea4097b205a28fe4370a82dac39810c27c44888b6f205c96",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "basis": "Directed square-lattice bond arrangements are compared through mutual reachability, percolation thresholds, exponents and crossing probabilities. The tested arrangements share a universality class distinct from undirected percolation.",
+        "sources": [
+          "https://journals.aps.org/pre/abstract/10.1103/wf4x-hfmj"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Compares directed square-lattice bond arrangements through strong-connectivity thresholds, critical exponents, and crossing probabilities.",
+      "note_zh": "对照不同方向布置的方格键，比较强连通渗流的阈值、临界指数和跨越概率。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "a861df990ac0c006676bcef3428793c57c8de9d9c106c907409d98536021c11c",
+      "input_sha256": "ec5a9ab1f92f0eab53ae663ae77b1f96852c4d13d4b23dfecbced453816f12e4",
+      "material_sha256": "419ed00c4d739ae2ea4097b205a28fe4370a82dac39810c27c44888b6f205c96",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "419ed00c4d739ae2ea4097b205a28fe4370a82dac39810c27c44888b6f205c96",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": null,
+      "evidence": [
+        "Directed square-lattice bond arrangements are compared through mutual reachability, percolation thresholds, exponents and crossing probabilities. The tested arrangements share a universality class distinct from undirected percolation."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fwf4x-hfmj",
+      "evidence_url": "https://journals.aps.org/pre/abstract/10.1103/wf4x-hfmj",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-10-28",
+        "published_date": "2026-12-09",
+        "previous_run": "reports/runs/2026-10-28-to-29-01",
+        "source_run": "reports/runs/2026-12-09-to-10-01",
+        "audit_sha256": "a5bf9dc2d9ddd0c067a166cb6f449d6ccf4447df5166730fe354ab60035ad873",
+        "previous_assessment_sha256": "b15addd46256072871efdc458863bdae0495ebeee579f6f74ad45e25ba40bb17",
+        "assessment_sha256": "a861df990ac0c006676bcef3428793c57c8de9d9c106c907409d98536021c11c"
+      }
+    },
+    {
+      "doi": "10.1073/pnas.2623361123",
+      "url": "https://doi.org/10.1073/pnas.2623361123",
+      "title": "Optimal interactions for addressable self-assembly",
+      "authors": [
+        "Tighe McAsey",
+        "Sushrut Tadwalkar",
+        "Ali Fele-Paranj",
+        "Miranda Holmes-Cerfon"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "67094cda43dbbc10b31825dd06b3171076126fad22ca584920bb60e211f780b2",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2623361123",
+      "author_retrieved_at": "2026-12-10T02:52:07.520665+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2623361123",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Observed official article type and checked the matched explicit abstract."
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Formulates addressable self-assembly on an interaction graph and proves how the topology of strong interactions governs kinetic trapping in the model.",
+      "note_zh": "把可寻址自组装写成相互作用图上的问题，证明强相互作用的拓扑会改变模型中的动力学陷阱。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "e4662aef061d41a762d0731a2833aded1a106e292ddf323a6c3525d5abe3c750",
+      "input_sha256": "3ffb2554aa7addb180aaa867afeb7c62fa03a8a933b4ec2db24ec282cd2e8ccd",
+      "material_sha256": "874fa99b5cce309efcb53866f6a89b519f6f630ded8ee532bd163db9b86a6832",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "874fa99b5cce309efcb53866f6a89b519f6f630ded8ee532bd163db9b86a6832",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": "PNAS",
+      "evidence": [
+        "Shows how the topology of an interaction graph determines kinetic trapping in a self-assembly model and proves a spanning-tree criterion within the model. The network-theoretic result is central to the paper."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2623361123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2623361123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1063/5.0351986",
+      "url": "https://doi.org/10.1063/5.0351986",
+      "title": "Histology-inspired fibrosis patterns alter wave propagation and sustained reentry in computational cardiac tissue",
+      "authors": [
+        "G. M. Couto",
+        "B. A. J. Lawson",
+        "K. Burrage",
+        "B. M. Rocha",
+        "J. O. Campos",
+        "R. W. dos Santos"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "ce052f4f8b6b5418723662a4c1b07e64bdde9384a2da119544281f8515cf33df",
+      "author_source_url": "https://api.crossref.org/works/10.1063%2F5.0351986",
+      "author_retrieved_at": "2026-12-10T02:52:02.142440+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "journal_short": "Chaos",
+      "issns": [
+        "1054-1500",
+        "1089-7682"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://pubs.aip.org/aip/cha/article/36/12/123118/3409967/Histology-inspired-fibrosis-patterns-alter-wave",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "b02d816b7321a0274cf1919eea529d066570f9489b43297dd9bf482726f0677a",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "basis": "Compares fibrosis configurations at similar density and relates differences in connectivity, clustering and percolation to propagation and sustained reentry. Spatial organization is the controlled comparison.",
+        "sources": [
+          "https://api.crossref.org/works/10.1063%2F5.0351986"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Compares fibrosis patterns at similar density to connect spatial clustering and connectivity with propagation and sustained reentry in simulated cardiac tissue.",
+      "note_zh": "在相近纤维化密度下对照组织连接、团簇和渗流，说明纤维化空间形态如何影响传播路径与持续折返。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "1739c96af7a54c635576222b427952e359812244fecbb9bc45f2b4f4add61a15",
+      "input_sha256": "cd0177bd0b7b5e9a76e19f68914f1bdaed84a718a2c0c2d78651320e3ddbbe34",
+      "material_sha256": "b02d816b7321a0274cf1919eea529d066570f9489b43297dd9bf482726f0677a",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "b02d816b7321a0274cf1919eea529d066570f9489b43297dd9bf482726f0677a",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": null,
+      "evidence": [
+        "Compares fibrosis configurations at similar density and relates differences in connectivity, clustering and percolation to propagation and sustained reentry. Spatial organization is the controlled comparison."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1063%2F5.0351986",
+      "evidence_url": "https://api.crossref.org/works/10.1063%2F5.0351986",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1063/5.0343902",
+      "url": "https://doi.org/10.1063/5.0343902",
+      "title": "Global analytical solution of the identical Kuramoto model for N = 3 via Koopman eigenfunctions",
+      "authors": [
+        "Keisuke Taga"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "fe5601c83e5b3a76952f150a0e0577cad2a6e25fe7cbd3819dda0c70bf37e8be",
+      "author_source_url": "https://api.crossref.org/works/10.1063%2F5.0343902",
+      "author_retrieved_at": "2026-12-10T02:51:52.295103+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "journal_short": "Chaos",
+      "issns": [
+        "1054-1500",
+        "1089-7682"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://pubs.aip.org/aip/cha/article/36/12/123117/3409962/Global-analytical-solution-of-the-identical",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "2e32eb631308ecc47d96ae9c78459f174a66ac236c8fe32e7158b2f6a9507a89",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "basis": "Derives exact global trajectories for a fully coupled three-oscillator Kuramoto network and constructs Koopman eigenfunctions for four-oscillator complete and ring coupling. The mathematical problem is the collective phase dynamics of explicit interaction graphs.",
+        "sources": [
+          "https://api.crossref.org/works/10.1063%2F5.0343902"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Derives global phase trajectories for three identical all-to-all Kuramoto oscillators using Koopman eigenfunctions and extends the construction to four-node complete and ring coupling.",
+      "note_zh": "用 Koopman 特征函数推导三个全互连同质振子的全局相位解，并讨论四节点完全图与环的构造。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "7be6672d183948ddb94b7bac3cf548e6199e25c4e3a2675c5074d8d6259e57c0",
+      "input_sha256": "fc5d2fda45f33319d7071fd31e443c08eef9ab2450419f95ef890e9b7b85ceb6",
+      "material_sha256": "2e32eb631308ecc47d96ae9c78459f174a66ac236c8fe32e7158b2f6a9507a89",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "2e32eb631308ecc47d96ae9c78459f174a66ac236c8fe32e7158b2f6a9507a89",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": null,
+      "evidence": [
+        "Derives exact global trajectories for a fully coupled three-oscillator Kuramoto network and constructs Koopman eigenfunctions for four-oscillator complete and ring coupling. The mathematical problem is the collective phase dynamics of explicit interaction graphs."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1063%2F5.0343902",
+      "evidence_url": "https://api.crossref.org/works/10.1063%2F5.0343902",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-79444-2",
+      "url": "https://doi.org/10.1038/s41467-026-79444-2",
+      "title": "Navigating correlation, causation, and interpretation in resting-state fMRI",
+      "authors": [
+        "Gang Chen",
+        "Zhengchen Cai",
+        "Konrad P. Kording",
+        "Thomas T. Liu",
+        "Joshua Faskowitz",
+        "Peter A. Bandettini",
+        "Bharat B. Biswal",
+        "Paul A. Taylor"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "152b91c245afd6394c34cfd7ad309be485caa8297cff3e43ef36c0c0e5f7a1a0",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79444-2",
+      "author_retrieved_at": "2026-12-10T02:51:45.191743+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-09",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-09",
+        "basis": "published-online",
+        "publication_status": "published",
+        "source_url": "https://www.nature.com/articles/s41467-026-79444-2",
+        "published_date": "2026-12-09"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-09",
+      "article_type": "Perspective",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Perspective",
+        "basis": "Observed official article type and checked the matched explicit abstract."
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Separates measured fMRI correlations, neural correlations, and underlying causal interactions to delimit which brain connections can be inferred from resting-state data.",
+      "note_zh": "区分测得的 fMRI 相关、神经层相关和底层因果连接，明确从静息态相关反推脑网络时的可辨识性限制。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "2b1a76e0f112065b782989c2807782014d8638bd55a35fad7616431f2b472966",
+      "input_sha256": "430ac54217861b990cb3124bf4b300073abaf25c6d66244fe4e1427b65a11467",
+      "material_sha256": "6de4c331720188e55453a985deb67fa507433b175b62473baa4f25a5fd32c7ca",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "6de4c331720188e55453a985deb67fa507433b175b62473baa4f25a5fd32c7ca",
+      "rule_sha256": "a656824910e777a4b07e4fe13d38bca36c6cca47a6977492153666369d45db7d",
+      "featured": "NC",
+      "evidence": [
+        "Distinguishes measured fMRI correlations, neural-level correlations and the causal interactions that may generate them. It specifies an identifiability limit in inferring brain network edges and the need for independent assumptions or measurements."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79444-2",
+      "evidence_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79444-2",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1073/pnas.2610278123",
       "url": "https://doi.org/10.1073/pnas.2610278123",
@@ -29366,81 +30218,6 @@
       ],
       "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79034-2",
       "evidence_url": "https://www.nature.com/articles/s41467-026-79034-2",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
-      "doi": "10.1103/wf4x-hfmj",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/wf4x-hfmj",
-      "title": "Strongly connected percolation on directed lattices",
-      "authors": [
-        "M. E. J. Newman",
-        "P. Grassberger",
-        "R. M. Ziff"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "68da9ac90403c46b2ae49d860b5f0c2723593c7c54ea5d2d567c4f6390733712",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fwf4x-hfmj",
-      "author_retrieved_at": "2026-10-29T03:51:01.399595+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-10-28",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-10-28",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "source_url": "https://journals.aps.org/pre/accepted/10.1103/wf4x-hfmj",
-        "published_date": null
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-10-28",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "05939c716a67a18b0a4f2fb75e692264bf5965fdbe91423bb151992903d68f6a",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "basis": "The official abstract describes simulations and original critical-property results.",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/wf4x-hfmj"
-        ]
-      },
-      "categories": [
-        "network_spreading"
-      ],
-      "scope_class": "core",
-      "note_en": "Simulations compare strongly connected percolation across directed square-lattice bond arrangements and distinguish its critical behavior from undirected percolation.",
-      "note_zh": "模拟二维有向晶格的强连通渗流，比较不同键方向配置的临界行为及其与无向渗流的差别。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "b15addd46256072871efdc458863bdae0495ebeee579f6f74ad45e25ba40bb17",
-      "input_sha256": "30571c4adef04599c5103b0362384f728aee1f5fcc49deea5ac0afc3fb2f6289",
-      "material_sha256": "05939c716a67a18b0a4f2fb75e692264bf5965fdbe91423bb151992903d68f6a",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "05939c716a67a18b0a4f2fb75e692264bf5965fdbe91423bb151992903d68f6a",
-      "rule_sha256": "590e2a871e91c1c91fc362612c689002c8703965ba0f88c7895a1d7357488273",
-      "featured": null,
-      "evidence": [
-        "Strongly connected percolation on directed lattices and its universality class."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fwf4x-hfmj",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/wf4x-hfmj",
       "source": "Crossref and verified publisher/user evidence",
       "retrieved_by": [
         "Explicitly selected journal inventories; DOI-bound reviewed evidence"
@@ -51984,9 +52761,184 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "3d83637d57f694cba1f16935caf9c35c40c9d4a529b12cbee48db9c499007802"
+    },
+    {
+      "current_run": "reports/runs/2026-12-09-to-10-01",
+      "candidate_sha256": "8ff8582f72a9cbca149cf6873464671b857450366a0e06f20090a6d4f8d33dd3",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14",
+        "reports/runs/2026-12-06-to-07-01": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+        "reports/runs/2026-12-07-to-08-01": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663",
+        "reports/runs/2026-12-08-to-09-01": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a"
+      },
+      "counts": {
+        "in_window": 187,
+        "newly_reviewed": 166,
+        "historically_reviewed": 79,
+        "state_updates": 21,
+        "categories": {
+          "excluded": 178,
+          "core": 8,
+          "transferable_application": 1
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "a5bf9dc2d9ddd0c067a166cb6f449d6ccf4447df5166730fe354ab60035ad873"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1126/sciadv.aeh6518",
+      "recommended_on": "2026-12-10",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-09-to-10-01",
+      "assessment_sha256": "c36d758df5bbeecbc9ae67712ad7c1ffaf1920b6dc1d529702c1a5de589935d4",
+      "input_sha256": "796966af73371e389e12b8b896dcca72e3212b136470b9fe2183c771453cbe38",
+      "evidence_sha256": "eccf43fae64c3a11fc35555bd1f71afbaafe5132521f7450e42ed171677f6af2",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-10T02:45:22.903068+00:00",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aeh6518",
+        "title": "Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space",
+        "version": "Science Advances Version of Record, volume 12, issue 50, eaeh6518",
+        "sha256": "fb95307aab0a3ab3726394f8780cdba11e009d5364f567d49d2426f31352c0f8",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeh6518?download=true",
+        "pages": 11,
+        "source_kind": "publisher_fulltext",
+        "reviewed_at": "2026-12-10T02:45:22.903068+00:00",
+        "read_scope": "Read all 10 article pages and the publisher bibliographic page, including the results, methods, discussion, references and data availability. Visually checked Figures 1–4. Separate supplementary materials, restricted trajectory data, code and independent replication were outside scope."
+      },
+      "question": {
+        "zh": "地图上相邻的街区，为什么在日常出行中可能相距很远？",
+        "en": "Why can geographically close neighborhoods be far apart in everyday travel?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "用行为距离补全稀疏出行关系",
+            "en": "Estimate distances where direct trips are sparse"
+          },
+          "text": {
+            "zh": "作者对相邻停留点学习嵌入，再以向量余弦距离衡量街区间的功能距离。图 1 对照两种距离解释标准化流量的能力，嵌入的优势在较长距离更明显。",
+            "en": "The authors learn embeddings from consecutive stops and use cosine distance among neighborhoods. Figure 1 compares both distances against normalized flows, with larger embedding gains at longer distances."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把屏障定义成基线残差",
+            "en": "Define barriers as residuals from a baseline"
+          },
+          "text": {
+            "zh": "图 2 的屏障是地理距离相近但嵌入距离异常大的街区对。作者在 20 公里内按公里分组，各取正残差最大的 5%。划定屏障时，先明确基线和距离分组。",
+            "en": "Figure 2 uses excess embedding distance relative to a geographic baseline. Within 20 km, the authors flag the largest 5% of positive residuals in each 1-km band. The procedure makes the baseline and scale explicit."
+          }
+        },
+        {
+          "heading": {
+            "zh": "分开解释地点与出行行为",
+            "en": "Separate barrier predictors from crossing behavior"
+          },
+          "text": {
+            "zh": "图 3 对照设施、辖区、社会人口差异和物理障碍与屏障的关联。图 4 另看人们在何时、为何类活动跨越屏障，避免把街区对的属性直接当成个人出行决策。",
+            "en": "Figure 3 compares how amenities, administrative borders, demographics and physical features relate to barriers. Figure 4 examines when crossings occur and which activities they serve, keeping area-level and trip-level questions distinct."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究城市流动、空间网络、出行公平或地点嵌入的读者。",
+        "en": "Readers studying urban mobility, spatial networks, access inequality or place embeddings."
+      },
+      "reading_caveat": {
+        "zh": "依据 11 页出版方 PDF，其中正文 10 页、书目信息 1 页。研究覆盖美国 11 个都市区，使用抽样出行记录、对称距离和欧氏距离基线。屏障因素是统计关联，不能据此判断政策因果效果。",
+        "en": "The publisher PDF contains 10 article pages and one bibliographic page. The analysis covers samples from 11 US metro areas, uses symmetric distances and compares them with a Euclidean baseline. Barrier predictors are associations and do not identify policy effects."
+      },
+      "reading_comment": {
+        "zh": [
+          "图 2 值得和方法部分一起读。街区间的嵌入距离可以反映共同的出行联系，即使这对街区之间的直接交通记录很少。",
+          "借用这套方法时，先核对距离基线，再把候选屏障与同距离范围内的街区对比较。若问题涉及单向通勤或具体交通方式，需要换用适合的测度。"
+        ],
+        "en": [
+          "Read Figure 2 alongside the methods. Shared travel contexts inform embedding distance even when the direct flow between a given pair is sparse.",
+          "To reuse the design, document the distance baseline and compare flagged pairs with others in the same distance band. A study of directional commuting or a specific travel mode needs a measure suited to that question."
+        ]
+      },
+      "publication_sha256": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16"
+    },
     {
       "doi": "10.1073/pnas.2610278123",
       "recommended_on": "2026-12-09",
@@ -61937,6 +62889,84 @@
       "publication_sha256": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a"
     },
     {
+      "doi": "10.1126/sciadv.aeh6518",
+      "recommended_on": "2026-12-10",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-09-to-10-01",
+      "assessment_sha256": "c36d758df5bbeecbc9ae67712ad7c1ffaf1920b6dc1d529702c1a5de589935d4",
+      "input_sha256": "796966af73371e389e12b8b896dcca72e3212b136470b9fe2183c771453cbe38",
+      "evidence_sha256": "eccf43fae64c3a11fc35555bd1f71afbaafe5132521f7450e42ed171677f6af2",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-10T02:45:22.903068+00:00",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aeh6518",
+        "title": "Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space",
+        "version": "Science Advances Version of Record, volume 12, issue 50, eaeh6518",
+        "sha256": "fb95307aab0a3ab3726394f8780cdba11e009d5364f567d49d2426f31352c0f8",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeh6518?download=true",
+        "pages": 11,
+        "source_kind": "publisher_fulltext",
+        "reviewed_at": "2026-12-10T02:45:22.903068+00:00",
+        "read_scope": "Read all 10 article pages and the publisher bibliographic page, including the results, methods, discussion, references and data availability. Visually checked Figures 1–4. Separate supplementary materials, restricted trajectory data, code and independent replication were outside scope."
+      },
+      "question": {
+        "zh": "地图上相邻的街区，为什么在日常出行中可能相距很远？",
+        "en": "Why can geographically close neighborhoods be far apart in everyday travel?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "用行为距离补全稀疏出行关系",
+            "en": "Estimate distances where direct trips are sparse"
+          },
+          "text": {
+            "zh": "作者对相邻停留点学习嵌入，再以向量余弦距离衡量街区间的功能距离。图 1 对照两种距离解释标准化流量的能力，嵌入的优势在较长距离更明显。",
+            "en": "The authors learn embeddings from consecutive stops and use cosine distance among neighborhoods. Figure 1 compares both distances against normalized flows, with larger embedding gains at longer distances."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把屏障定义成基线残差",
+            "en": "Define barriers as residuals from a baseline"
+          },
+          "text": {
+            "zh": "图 2 的屏障是地理距离相近但嵌入距离异常大的街区对。作者在 20 公里内按公里分组，各取正残差最大的 5%。划定屏障时，先明确基线和距离分组。",
+            "en": "Figure 2 uses excess embedding distance relative to a geographic baseline. Within 20 km, the authors flag the largest 5% of positive residuals in each 1-km band. The procedure makes the baseline and scale explicit."
+          }
+        },
+        {
+          "heading": {
+            "zh": "分开解释地点与出行行为",
+            "en": "Separate barrier predictors from crossing behavior"
+          },
+          "text": {
+            "zh": "图 3 对照设施、辖区、社会人口差异和物理障碍与屏障的关联。图 4 另看人们在何时、为何类活动跨越屏障，避免把街区对的属性直接当成个人出行决策。",
+            "en": "Figure 3 compares how amenities, administrative borders, demographics and physical features relate to barriers. Figure 4 examines when crossings occur and which activities they serve, keeping area-level and trip-level questions distinct."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究城市流动、空间网络、出行公平或地点嵌入的读者。",
+        "en": "Readers studying urban mobility, spatial networks, access inequality or place embeddings."
+      },
+      "reading_caveat": {
+        "zh": "依据 11 页出版方 PDF，其中正文 10 页、书目信息 1 页。研究覆盖美国 11 个都市区，使用抽样出行记录、对称距离和欧氏距离基线。屏障因素是统计关联，不能据此判断政策因果效果。",
+        "en": "The publisher PDF contains 10 article pages and one bibliographic page. The analysis covers samples from 11 US metro areas, uses symmetric distances and compares them with a Euclidean baseline. Barrier predictors are associations and do not identify policy effects."
+      },
+      "reading_comment": {
+        "zh": [
+          "图 2 值得和方法部分一起读。街区间的嵌入距离可以反映共同的出行联系，即使这对街区之间的直接交通记录很少。",
+          "借用这套方法时，先核对距离基线，再把候选屏障与同距离范围内的街区对比较。若问题涉及单向通勤或具体交通方式，需要换用适合的测度。"
+        ],
+        "en": [
+          "Read Figure 2 alongside the methods. Shared travel contexts inform embedding distance even when the direct flow between a given pair is sparse.",
+          "To reuse the design, document the distance baseline and compare flagged pairs with others in the same distance band. A study of directional commuting or a specific travel mode needs a measure suited to that question."
+        ]
+      },
+      "publication_sha256": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16"
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -62016,5 +63046,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "02c3d7dd17debf39fc6a6544d20411fddd46bd4978e3111ea175b1e139bfdb2f"
+  "daily_suggestions_sha256": "a787757835fedd499249e9d3279163e321b36387acdbad637ae1b062315cb344"
 }
