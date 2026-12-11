@@ -495,7 +495,10 @@ test('published artifact has consistent rules, date bounds, counts and unique DO
   assert.equal((Date.parse(data.window_end) - Date.parse(data.window_start)) / 86400000 + 1,data.window_days);
   assert.equal(data.coverage.length,14);
   assert.equal(data.coverage.find(q => q.journal === 'NC').candidate_inventory_complete,false);
-  assert.equal(data.screening_counts.excluded + data.papers.length + data.screening_counts.review + data.screening_counts.deferred_unassessed + data.screening_counts.aps_accepted_awaiting_publication, data.candidate_count);
+  const waitingForPublication = data.screening_counts.aps_accepted_awaiting_publication ?? 0;
+  assert.equal(waitingForPublication, (data.latest_update.aps_accepted_awaiting_publication_dois ?? []).length);
+  assert.equal(data.screening_counts.excluded + data.papers.length + data.screening_counts.review
+    + data.screening_counts.deferred_unassessed + waitingForPublication, data.candidate_count);
   assert.equal(data.published_count,data.papers.filter(paper=>paper.publication_status==='published').length);
   assert.equal(data.accepted_count,data.papers.filter(paper=>paper.publication_status==='accepted').length);
 });

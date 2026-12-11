@@ -5040,6 +5040,84 @@
         ]
       },
       "publication_sha256": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16"
+    },
+    {
+      "doi": "10.1073/pnas.2623763123",
+      "recommended_on": "2026-12-11",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-10-to-11-01",
+      "assessment_sha256": "32623376c37ffa1205cf969b8b1507b5fa48dc774f2b805b7dc0ee0255d69277",
+      "input_sha256": "af0f68053c782596178dd44af12495ae83a67ad08968b8777a787e2175b9579f",
+      "evidence_sha256": "bdf16a6ce3c974436cba2917ab5ff917b3e6d28efa4b72fea224004584dbf100",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-11T02:15:47.346229+00:00",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2623763123",
+        "title": "Federated attention for collective intelligence in large language models",
+        "version": "PNAS Version of Record, volume 123, issue 50, e2623763123",
+        "sha256": "c7ad56844ea109f58656c5eab2755e5abb448a1d4d38fd0bb17a6ffab5b514af",
+        "source_url": "https://www.pnas.org/doi/epdf/10.1073/pnas.2623763123",
+        "pages": 12,
+        "reviewed_at": "2026-12-11T02:15:47.346229+00:00",
+        "source_kind": "user_provided_pdf",
+        "read_scope": "Read the 12-page publisher article, including the model, results, discussion, methods, data availability and references, and inspected figures 1–6. Separate supplementary materials, code and independent replication were outside the reading scope."
+      },
+      "question": {
+        "zh": "当多台设备各自持有部分信息时，大模型应该在哪些层交换哪些信息？",
+        "en": "When devices hold different pieces of context, which representations should their language models exchange, and at which layers?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "明确模型之间交换什么",
+            "en": "Identify what crosses the network"
+          },
+          "text": {
+            "zh": "图 1 把协作放在预填充阶段。各参与者保留原始输入，按指定层与其他参与者交换注意力的键和值。改变同步层、频率和对象，可以分别考察几种耦合方式。",
+            "en": "Figure 1 places collaboration in prefill. Participants keep raw inputs local and share attention keys and values at selected layers. The schedule, frequency and choice of participants provide distinct coupling controls."
+          }
+        },
+        {
+          "heading": {
+            "zh": "分别度量表示偏差与答题表现",
+            "en": "Measure representation deviation and task quality separately"
+          },
+          "text": {
+            "zh": "在可比预算下，浅层同步更接近集中式模型的表示。图 5D 的 16 种数学题配置中，等预算的深层同步答题准确率均高于浅层同步，其中 6 种的表示偏差也更大。",
+            "en": "Shallow synchronization improves representational fidelity under the conditions analyzed. In Figure 5D, deep synchronization yields higher answer accuracy in all 16 matched GSM8K comparisons, including six with larger representation deviations."
+          }
+        },
+        {
+          "heading": {
+            "zh": "在第二类任务上检查边界",
+            "en": "Check the pattern on a second task family"
+          },
+          "text": {
+            "zh": "图 6D 在双车激光雷达问答中对照四种同步策略。等预算比较中，深层同步在 12 个任务与预算组合中的 10 个优于浅层同步，可与数学题结果对照。",
+            "en": "Figure 6D compares four schedules on two-vehicle LiDAR tasks. Deep synchronization outperforms shallow synchronization in 10 of 12 task-and-budget combinations, giving a second setting in which to examine the pattern."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究多智能体协作、分布式推理或网络中的信息耦合的读者。",
+        "en": "Readers studying multi-agent collaboration, distributed inference or information coupling in networks."
+      },
+      "reading_caveat": {
+        "zh": "依据出版方 12 页正式版，核对图 1 至 6。实验覆盖 Qwen2.5 数学题与双车激光雷达问答。未独立复现，也未单独审读补充材料。保留原始输入不出端仍可能通过表征泄露信息，论文未给出形式化隐私保证。",
+        "en": "Based on the 12-page version of record and Figures 1–6. Experiments cover Qwen2.5 grade-school math and two-vehicle LiDAR question answering. The separate supplement and independent replication were outside scope. Shared representations can still leak information, and the study gives no formal privacy guarantee."
+      },
+      "reading_comment": {
+        "zh": [
+          "建议把图 5D 和图 6D 与方法并读。作者逐项匹配同步预算，便于判断性能变化出自共享发生的位置，还是共享量的差异。",
+          "把设计迁移到别的任务时，可同时测任务表现、集中式参照的表示偏差与通信成本。论文把部署时延、长上下文和异构模型留给进一步验证。"
+        ],
+        "en": [
+          "Read Figures 5D and 6D alongside the methods. Matching the number of synchronization blocks isolates the schedule comparison within each experimental setup.",
+          "For a new task, track task performance, representation deviation from a centralized baseline and communication costs. Deployment latency, longer contexts and heterogeneous models remain open tests."
+        ]
+      },
+      "publication_sha256": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72"
     }
   ],
   "revisions": [
