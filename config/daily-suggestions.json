@@ -5118,6 +5118,84 @@
         ]
       },
       "publication_sha256": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh5542",
+      "recommended_on": "2026-12-12",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-11-to-12-01",
+      "assessment_sha256": "cbcf620e382f72ff72fbc9f4fb7a7bea2b09dadef5e30eb79f62bffceb782de8",
+      "input_sha256": "75937c1298ffe86a0baa2e51f0d3d48aa472dacf5cc4df12eda5f07c080e4b54",
+      "evidence_sha256": "8bdce2c0c44bc8291d4feb3b5d2913c94c6ad117e5554b3125028eee656467ac",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-11T23:45:05.497082+00:00",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aeh5542",
+        "title": "Tracking and distinguishing slime mold solutions to traveling salesperson problem instances through synchronized amplification in the nonequilibrium steady state",
+        "version": "Science Advances version of record, volume 12, issue 50, eaeh5542",
+        "sha256": "419c39904aae9f5991416c38165a8c8b5a5f586a94da2c8779df0856a6c59818",
+        "pages": 21,
+        "reviewed_at": "2026-12-11T23:45:05.497082+00:00",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeh5542",
+        "source_kind": "publisher_fulltext",
+        "read_scope": "Read the complete 20-page version of record and the publisher identification sheet. Inspected figures 1–10 and read the methods, data availability statement and references. Separate supplements, source data, code and independent replication were outside scope."
+      },
+      "question": {
+        "zh": "黏菌的分支振荡，能在光反馈稳定前辨认它最后选中的路线吗？",
+        "en": "Can collective oscillations reveal the route a slime mold will select before optical feedback settles?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "看清网络怎样编码问题",
+            "en": "See how the network encodes the problem"
+          },
+          "text": {
+            "zh": "图 1 把每条芯片通道对应到一个“城市—访问顺序”组合。改造的 Hopfield 网络通过光反馈施加路线约束，中心体连接各分支。这个设置把任务约束、分支耦合和实验读出对应起来。",
+            "en": "Figure 1 maps each chip lane to a city and visit order. A modified Hopfield network imposes constraints through optical feedback, and a central body couples the branches. This makes the task constraints, physical coupling and readout easy to distinguish."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用同长度路线做对照",
+            "en": "Compare tours of equal length"
+          },
+          "text": {
+            "zh": "图 6 和 7 对照一条选中路线与等长备选路线。读者可以看到，相位同步指标能够区分长度相同、分支组合不同的路线。",
+            "en": "Figures 6 and 7 compare a selected tour with alternatives of the same length. Phase coherence distinguishes tours with equal lengths and different sets of lanes."
+          }
+        },
+        {
+          "heading": {
+            "zh": "核对提前辨识的统计口径",
+            "en": "Check how early discrimination was measured"
+          },
+          "text": {
+            "zh": "图 9 将备选路线按与最终路线共享通道的比例分组。在 4 至 8 城、41 次得到有效路线的试验中，光反馈过半时几乎所有分组对照达到统计显著。这项结果使用事后归一化的时间轴。",
+            "en": "Figure 9 groups alternatives by the fraction of lanes shared with the selected tour. In 41 successful trials with four to eight cities, almost all group comparisons reached significance around the midpoint of feedback, using retrospectively normalized time."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "研究耦合振子、物理计算或组合优化读出的读者。",
+        "en": "Readers studying coupled oscillators, physical computing or readout for combinatorial optimization."
+      },
+      "reading_caveat": {
+        "zh": "依据 20 页正文及出版方标识页，核对图 1 至 10。研究重新分析小规模实验成像数据。图 9 的组间显著性依赖已知最终路线与稳态时刻，在线解码、失败试验与更大问题规模仍待验证。未单独审读补充材料、重跑代码或独立复现。",
+        "en": "Based on the 20-page article and publisher identification page, including Figures 1–10. The study reanalyzes small-chip imaging data. Figure 9 uses the eventual tour and steady-state onset to group and align trials. Prospective decoding, failed trials and larger instances remain open tests. Supplements, reruns and independent replication were outside scope."
+      },
+      "reading_comment": {
+        "zh": [
+          "把图 6 的单次实验与图 9 的分组统计并读，区分“提前辨认最后选中哪条路线”和“估计路线有多短”。",
+          "若将相位同步用作在线停止条件，可用严格截断的时序计算相位，并在未用于定阈值的试验中检验误报。"
+        ],
+        "en": [
+          "Read the single-trial analysis in Figure 6 alongside the grouped comparisons in Figure 9. They show why identifying the eventual tour and estimating its length are different readout tasks.",
+          "A prospective stopping rule would need phase estimates from strictly truncated time series and a false-alarm check on trials held out from threshold selection."
+        ]
+      },
+      "publication_sha256": "2908a95921ed7ee1f86db1b5d4ce49b8481e7745a3bf73cfe69d6f07487655ab"
     }
   ],
   "revisions": [

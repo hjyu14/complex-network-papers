@@ -2697,9 +2697,9 @@
         "network_structure",
         "network_spreading"
       ],
-      "note_zh": "隐身超均匀点集生成的 Delaunay 网络中，长度相关键渗流阈值随隐身程度降低，有限尺寸分析支持二维渗流普适指数。",
-      "note_en": "Length-dependent bond percolation on stealthy hyperuniform Delaunay networks lowers connectivity thresholds; finite-size scaling supports standard two-dimensional percolation exponents.",
-      "assessment_sha256": "6f805d0e7b4bc11f2d4da9338e9a5d7ffc94cb75ea6a8c3bc4322a55c99968d1"
+      "note_zh": "在 Delaunay 网络上按边长设置占据概率，比较超均匀与泊松点阵生成网络的渗流阈值和有限尺寸标度。",
+      "note_en": "Uses length-dependent bond occupation on Delaunay graphs to compare percolation thresholds and finite-size scaling for hyperuniform and Poisson point patterns.",
+      "assessment_sha256": "5ce0b9d38e6d3214e9f5545af8f3e5c3391982fe51edadda1405dc2995d3b30c"
     },
     "10.1103/g5ch-1hdg": {
       "categories": [
@@ -3014,9 +3014,9 @@
       "categories": [
         "network_inference"
       ],
-      "note_zh": "用物理耦合信息辅助储备池计算，从观测到的动力学重构加权网络。",
-      "note_en": "A reservoir-computing method uses physical coupling information to reconstruct weighted networks from observed dynamics.",
-      "assessment_sha256": "6fa3798e3c99800963d6981d67ea9dd3f358f50542a198964649bf3bd007a056"
+      "note_zh": "将节点本征运动与物理耦合分开建模，用观测序列估计加权连接并预测动力学。",
+      "note_en": "Separates intrinsic node dynamics from physical coupling to infer weighted links and forecast dynamics from observed time series.",
+      "assessment_sha256": "f23dce87020b3efe281eeb8dfc80d9f04ea51b0fd40ea9aaf258111ebfa1c101"
     },
     "10.1103/48w1-q855": {
       "categories": [
@@ -3150,9 +3150,9 @@
       "categories": [
         "network_collective"
       ],
-      "note_zh": "不对随机突触权重取平均，用图解展开解析固定递归连接下的自发相关与扰动响应。",
-      "note_en": "A diagrammatic expansion relates fixed recurrent connectivity to spontaneous correlations and perturbation response without averaging over synaptic weights.",
-      "assessment_sha256": "f8e6e136fcc195925ae5cf497201e502037553ea35dd8405314c1cff62ed3524"
+      "note_zh": "固定递归神经网络的突触连接，推导关联与响应函数以刻画自发和受驱动的混沌动力学。",
+      "note_en": "Derives correlations and responses for a chaotic recurrent neural network with fixed synaptic connectivity.",
+      "assessment_sha256": "db4d41702b842d33d85822a24743f68aa0491d8888314381998df1cf3d97cb8b"
     },
     "10.1103/wrzg-9vr6": {
       "categories": [
@@ -3743,6 +3743,54 @@
       "note_zh": "让多个大模型实例在推理时选择性同步注意力的键和值，并比较不同同步层和共享预算对表示与任务表现的影响。",
       "note_en": "Lets language model instances share selected attention keys and values during inference and compares how synchronization schedules shape representations and task performance.",
       "assessment_sha256": "32623376c37ffa1205cf969b8b1507b5fa48dc774f2b805b7dc0ee0255d69277"
+    },
+    "10.1063/5.0350977": {
+      "categories": [
+        "network_collective"
+      ],
+      "note_zh": "在扩散耦合的环形映射网络中，比较节点的本征动力学如何改变周期团簇、混沌团簇和失相干状态。",
+      "note_en": "Uses a ring of diffusively coupled maps to trace how local dynamics shift periodic clusters, chaotic clusters and incoherence.",
+      "assessment_sha256": "8447a1031b25f384a0637bde77a50c58d18039794bf0c9a5f5bed6c083c7eaa1"
+    },
+    "10.1103/wgxm-nz8t": {
+      "categories": [
+        "network_collective"
+      ],
+      "note_zh": "在非互易耦合的随机二聚体和链上，分析相互作用方向如何决定例外点阶数与关联函数的弛豫形式。",
+      "note_en": "Links the direction of nonreciprocal couplings to exceptional-point order and correlation relaxation in stochastic dimers and chains.",
+      "assessment_sha256": "abd26988d788f57fcbe6532174518295b0f09488b1569b0fa068d3b1e8c3362d"
+    },
+    "10.1073/pnas.2637488123": {
+      "categories": [
+        "network_collective"
+      ],
+      "note_zh": "把量子路径求和转成图上的计算，在链、树枝状结构和绿小体组装结构中模拟激子输运。",
+      "note_en": "Recasts quantum path sums as graph computations and applies them to exciton transport in chains, a tree-like dendrimer and chlorosome assemblies.",
+      "assessment_sha256": "355ea1561a00fbb0eda34b943e4ae7ae342e62ca9cee5324f8b06703df3036d9"
+    },
+    "10.1126/sciadv.aee7254": {
+      "categories": [
+        "network_inference"
+      ],
+      "note_zh": "结合空间和分子数据推断黑色素瘤的细胞通信网络，对比免疫治疗响应与抵抗样本的免疫—血管组织。",
+      "note_en": "Infers multicellular communication from spatial and molecular melanoma data and compares immune–vascular organization in tumors with different treatment responses.",
+      "assessment_sha256": "b14659afa8deaf78481c641cbc2174a9feac4ebd80e67b6e40f60499ae7811c4"
+    },
+    "10.1126/sciadv.aeh5542": {
+      "categories": [
+        "network_collective"
+      ],
+      "note_zh": "用耦合振子的相位同步指标追踪黏菌分支，在小规模旅行商试验的光反馈稳定前辨认最后选中的路线。",
+      "note_en": "Tracks phase coherence among slime-mold branches to distinguish the eventual tour before optical feedback settles in small traveling salesperson experiments.",
+      "assessment_sha256": "cbcf620e382f72ff72fbc9f4fb7a7bea2b09dadef5e30eb79f62bffceb782de8"
+    },
+    "10.1126/sciadv.aej4830": {
+      "categories": [
+        "network_structure"
+      ],
+      "note_zh": "让物理 Kolmogorov–Arnold 网络学习不同连接的非线性响应，并与传统权重网络比较每个参数的任务表现。",
+      "note_en": "Learns heterogeneous nonlinear connections in physical Kolmogorov–Arnold networks and compares task performance per parameter against conventional weighted networks.",
+      "assessment_sha256": "8282b7551c853f4d216bb337aa73350427d04169b890e1f332338f198990d93a"
     }
   }
 }
