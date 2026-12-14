@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-12T23:39:11.763061+00:00",
+  "generated_at": "2026-12-14T03:10:27.848660+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-13",
-  "window_days": 104,
+  "window_end": "2026-12-14",
+  "window_days": 105,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "6e6de9ee59e70b990dbac882251e5f10e80dfd89bcbce7c84fe055c254c039fc",
-  "author_metadata_sha256": "8d5249c4ed69aeca50ec5b0795743d6a756d178ae948de482b02a10e536ddd5b",
+  "reading_notes_sha256": "7f99df4f45c894916b58f71b255cbfd25370875ec2f778266374aaa8f081150e",
+  "author_metadata_sha256": "a5609e2fffb5f6e0de1558c36d13841b70ea43e7b78bd14ec45755bc603f8cdb",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4696,9 +4696,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-13-to-14-01",
+      "config_sha256": "60ac427bfc36e4797514ab0bbf16377769ef39d2f1ff43c84002c40d3182c75a",
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-14",
+      "rule_sha256": "6951b0e2d04c5b8bc7500568fcdbba7cadb47fc7f3fe3892bff5cb89a063df97",
+      "screening_log_sha256": "2f4117d42e28a88e7dcb997f592791a8010aa0cffc788f1f723d92f801972950",
+      "candidate_sha256": "2e1293f46b9cc91a135756ccbba39ec5061e143976b983a4cabe0a1700bd829b",
+      "author_metadata_sha256": "4ca3e639e6e416f8a5db0aa4ff2bf25880817a566879ac49d92919e1ca5ae10c",
+      "run_manifest_sha256": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-13-to-14-01",
+          "files": {
+            "candidates.json": "2e1293f46b9cc91a135756ccbba39ec5061e143976b983a4cabe0a1700bd829b",
+            "coverage.json": "61c064451a6c639c19a2a6451ddd382a2ba86dba5892de0d18cbbcf47ecccadf",
+            "collection-log.jsonl": "9b4e9e488636c023bb418808aed5d3d62f147240e9ba0dcc9c52ad8678a6e239",
+            "screening-log.jsonl": "936f657d2a828df26349b346cc48420de71a3c5a2f5fcd67973f1e9b746ea3a6",
+            "inputs/manifest.json": "700bba459efd3ea03508bb6b535934e8cc736bc0f2a86f812a0de6405a6b0574",
+            "inputs/sources.json": "f09c492fb4e48eeb6bd314234d3bef32b38c36b3a281a0d08157f7126418f9f0",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "2e1293f46b9cc91a135756ccbba39ec5061e143976b983a4cabe0a1700bd829b",
+          "rule_sha256": "6951b0e2d04c5b8bc7500568fcdbba7cadb47fc7f3fe3892bff5cb89a063df97",
+          "screening_log_sha256": "2f4117d42e28a88e7dcb997f592791a8010aa0cffc788f1f723d92f801972950"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "4ca3e639e6e416f8a5db0aa4ff2bf25880817a566879ac49d92919e1ca5ae10c",
+          "audit": {
+            "path": "reports/runs/2026-12-13-to-14-01/screening-log.jsonl",
+            "sha256": "936f657d2a828df26349b346cc48420de71a3c5a2f5fcd67973f1e9b746ea3a6"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "95f45a46e86b180a0c80083b427f43e267118e34c03dd3841bbf2f44e06f8760"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 446,
+  "author_available_count": 447,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -5552,6 +5596,15 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "Nature",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -6218,13 +6271,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2936,
-      "publisher_verified_inventory_count": 2926,
+      "candidate_count": 2978,
+      "publisher_verified_inventory_count": 2968,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6873,6 +6935,15 @@
           "journal": "NC",
           "candidate_count": 27,
           "publisher_verified_inventory_count": 27,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "NC",
+          "candidate_count": 42,
+          "publisher_verified_inventory_count": 42,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -7527,6 +7598,15 @@
         {
           "window_start": "2026-12-12",
           "window_end": "2026-12-13",
+          "journal": "NMI",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
           "journal": "NMI",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -8189,6 +8269,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -8841,6 +8930,15 @@
         {
           "window_start": "2026-12-12",
           "window_end": "2026-12-13",
+          "journal": "PRX",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
           "journal": "PRX",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -9503,6 +9601,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "PRL",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -10155,6 +10262,15 @@
         {
           "window_start": "2026-12-12",
           "window_end": "2026-12-13",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
           "journal": "SA",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -10817,6 +10933,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "PNAS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -11474,13 +11599,22 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "CP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 567,
-      "publisher_verified_inventory_count": 567,
+      "candidate_count": 577,
+      "publisher_verified_inventory_count": 577,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12129,6 +12263,15 @@
           "journal": "PRResearch",
           "candidate_count": 5,
           "publisher_verified_inventory_count": 5,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "PRResearch",
+          "candidate_count": 10,
+          "publisher_verified_inventory_count": 10,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -12783,6 +12926,15 @@
         {
           "window_start": "2026-12-12",
           "window_end": "2026-12-13",
+          "journal": "PRE",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
           "journal": "PRE",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -13445,6 +13597,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "Chaos",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -14057,26 +14218,37 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-13",
+          "window_end": "2026-12-14",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 10693,
+  "candidate_count": 10745,
   "screening_counts": {
-    "excluded": 10247,
-    "core": 379,
+    "excluded": 10298,
+    "core": 380,
     "transferable_application": 67,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 446
+    "included": 447
   },
-  "published_count": 392,
+  "published_count": 393,
   "accepted_count": 54,
   "latest_update": {
-    "run": "reports/runs/2026-12-12-to-13-01",
-    "reviewed_at": "2026-12-12T23:29:09.138622+00:00",
-    "newly_included_count": 0,
-    "newly_included_dois": [],
+    "run": "reports/runs/2026-12-13-to-14-01",
+    "reviewed_at": "2026-12-14T02:59:33.882776+00:00",
+    "newly_included_count": 1,
+    "newly_included_dois": [
+      "10.1038/s41467-026-80553-1"
+    ],
     "accepted_to_published_count": 0,
     "accepted_to_published_dois": []
   },
@@ -14088,6 +14260,70 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1038/s41467-026-80553-1",
+      "url": "https://doi.org/10.1038/s41467-026-80553-1",
+      "title": "A fine-grained cortical blueprint for three scene systems in newborns",
+      "authors": [
+        "Yaelan Jung",
+        "Daniel D. Dilks"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "033c353e765afe07a0573ddb412996533c67a03acdbaa766a7f7e8fcf55b95b8",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80553-1",
+      "author_retrieved_at": "2026-12-14T02:49:14.039074+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-13",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-13",
+        "basis": "published-online",
+        "source_url": "https://www.nature.com/articles/s41467-026-80553-1",
+        "publication_status": "published",
+        "published_date": "2026-12-13"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-13",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Resting connectivity in 234 neonates fits the grouping predicted by three adult scene systems. Connectivity within the network and with the hippocampus strengthens with age.",
+      "note_zh": "比较 234 名新生儿的静息态功能连接与不同脑区分组，发现视觉场景网络已呈现与成人三系统模型相符的结构，部分连接随年龄增强。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "c9e7443f1cd6f22874148307f4e9044409ceeca833333055d263ab020b0b2241",
+      "input_sha256": "66c8b09a95e93678e20b8b0c72a2d7ae7d179e4085bd3ae2ac6efa56729648eb",
+      "material_sha256": "f13ac64fd7cc741e630f95337eb4b36fff4d4dd91ce0ef8266044cdc9a3a681c",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "f13ac64fd7cc741e630f95337eb4b36fff4d4dd91ce0ef8266044cdc9a3a681c",
+      "rule_sha256": "6951b0e2d04c5b8bc7500568fcdbba7cadb47fc7f3fe3892bff5cb89a063df97",
+      "featured": "NC",
+      "evidence": [
+        "Functional connections among neonatal scene-selective regions reveal the three groupings predicted from adult systems. The empirical question is when this modular architecture emerges and how internal connectivity and integration with the hippocampus differ across development."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80553-1",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-80553-1",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1126/sciadv.aej4830",
       "url": "https://doi.org/10.1126/sciadv.aej4830",
@@ -54490,9 +54726,187 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "a0af6389acf744499b79b5a79e7ed702ed6667d8c94ae3a3fd56947ae083d3dd"
+    },
+    {
+      "current_run": "reports/runs/2026-12-13-to-14-01",
+      "candidate_sha256": "2e1293f46b9cc91a135756ccbba39ec5061e143976b983a4cabe0a1700bd829b",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14",
+        "reports/runs/2026-12-06-to-07-01": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+        "reports/runs/2026-12-07-to-08-01": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663",
+        "reports/runs/2026-12-08-to-09-01": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a",
+        "reports/runs/2026-12-09-to-10-01": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16",
+        "reports/runs/2026-12-10-to-11-01": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72",
+        "reports/runs/2026-12-11-to-12-01": "2908a95921ed7ee1f86db1b5d4ce49b8481e7745a3bf73cfe69d6f07487655ab",
+        "reports/runs/2026-12-12-to-13-01": "e71ac451d55b958c17cfdc122431f82105a29a16049bf481695e1154c9ffbfd8"
+      },
+      "counts": {
+        "in_window": 52,
+        "newly_reviewed": 52,
+        "historically_reviewed": 0,
+        "state_updates": 0,
+        "categories": {
+          "excluded": 51,
+          "core": 1
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "60e7d0de0d63cf9d55c82ffd2a3366b38bab20e9d3bc405f56bca5362e62d940"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1038/s41467-026-80553-1",
+      "recommended_on": "2026-12-14",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-13-to-14-01",
+      "publication_sha256": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+      "assessment_sha256": "c9e7443f1cd6f22874148307f4e9044409ceeca833333055d263ab020b0b2241",
+      "input_sha256": "66c8b09a95e93678e20b8b0c72a2d7ae7d179e4085bd3ae2ac6efa56729648eb",
+      "evidence_sha256": "f13ac64fd7cc741e630f95337eb4b36fff4d4dd91ce0ef8266044cdc9a3a681c",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-14T10:59:38.133437+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-80553-1",
+        "title": "A fine-grained cortical blueprint for three scene systems in newborns",
+        "sha256": "1652536566a04a0a1994860a6e9f6d6a1f1939cb268245e2a420ddca18354dca",
+        "version": "Nature Communications, publisher Article in Press, published online 2026-12-13",
+        "source_url": "https://www.nature.com/articles/s41467-026-80553-1.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "Publisher PDF. Read the introduction, model comparisons and Figure 2, selected developmental results, discussion and methods on pp. 1–10. Checked the Figure 2 page render. Supplement, code and raw data outside scope.",
+        "reviewed_at": "2026-12-14T10:59:38.133437+08:00"
+      },
+      "question": {
+        "zh": "出生不到一个月，处理视觉场景的脑区之间，能看出怎样的连接分组？",
+        "en": "How are scene-selective brain regions grouped by their functional connections in the first month of life?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让分组预测连接",
+            "en": "Testing a proposed grouping"
+          },
+          "text": {
+            "zh": "研究者用成人研究提出的三组分工预测四个脑区的连接模式。在 234 名新生儿中，这一分组比随机置换标签和三种预设的两组模型更贴合数据。",
+            "en": "In 234 neonates, the grouping predicted by three adult scene systems fit resting connectivity better than permuted labels and three prespecified two-system models."
+          }
+        },
+        {
+          "heading": {
+            "zh": "追问还有哪些解释",
+            "en": "A competing partition"
+          },
+          "text": {
+            "zh": "把海马旁场所区单独列为一组、其余三区合在一起，也能近似解释新生儿数据。比较候选分组时，备选模型的范围会影响结论。",
+            "en": "Separating the parahippocampal place area from the other three regions yielded a statistically indistinguishable fit in neonates. The range of competing partitions matters."
+          }
+        },
+        {
+          "heading": {
+            "zh": "区分分组与连接强度",
+            "en": "Grouping and connection strength"
+          },
+          "text": {
+            "zh": "在 652 名婴儿的 774 次扫描中，场景网络内部及其与海马的功能连接随年龄增强，各条连接变化的幅度不同。",
+            "en": "Across 774 scans from 652 infants, connectivity within the scene network and with the hippocampus increased with age at different rates across connections."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究脑网络、功能连接及候选社区划分比较的读者。",
+        "en": "For readers studying brain networks, functional connectivity or competing community partitions."
+      },
+      "reading_caveat": {
+        "zh": "脑区由成人研究界定。静息态相关不能证明新生儿已经具备导航能力。年龄差异主要来自横断面数据，难以分离经验与成熟的作用。未独立复现。",
+        "en": "Regions were defined from adult studies. Resting correlations cannot establish navigation skills. Predominantly cross-sectional age differences cannot separate experience from maturation. No independent replication."
+      },
+      "reading_comment": {
+        "zh": [
+          "先看图 2，尝试把四个脑区的六对连接写成分组预测。三系统模型最有辨识度的预测，是枕叶场所区和上方场所区应当归在一起。",
+          "再看第 3 页对其他划分的检验。打乱标签能回答分组是否包含信息，换一种有结构的分组才更接近回答哪种解释更好。"
+        ],
+        "en": [
+          "Start with Figure 2. Write down the six pairwise predictions for four regions. The three-system account puts the occipital and superior place areas together.",
+          "Then read the alternative partitions on page 3. Permuting labels tests whether a grouping carries information. A structured alternative asks how specific that information is."
+        ]
+      }
+    },
     {
       "doi": "10.1038/s42005-026-02976-y",
       "recommended_on": "2026-12-13",
@@ -65067,6 +65481,84 @@
       }
     },
     {
+      "doi": "10.1038/s41467-026-80553-1",
+      "recommended_on": "2026-12-14",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-13-to-14-01",
+      "publication_sha256": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+      "assessment_sha256": "c9e7443f1cd6f22874148307f4e9044409ceeca833333055d263ab020b0b2241",
+      "input_sha256": "66c8b09a95e93678e20b8b0c72a2d7ae7d179e4085bd3ae2ac6efa56729648eb",
+      "evidence_sha256": "f13ac64fd7cc741e630f95337eb4b36fff4d4dd91ce0ef8266044cdc9a3a681c",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-14T10:59:38.133437+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-80553-1",
+        "title": "A fine-grained cortical blueprint for three scene systems in newborns",
+        "sha256": "1652536566a04a0a1994860a6e9f6d6a1f1939cb268245e2a420ddca18354dca",
+        "version": "Nature Communications, publisher Article in Press, published online 2026-12-13",
+        "source_url": "https://www.nature.com/articles/s41467-026-80553-1.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "Publisher PDF. Read the introduction, model comparisons and Figure 2, selected developmental results, discussion and methods on pp. 1–10. Checked the Figure 2 page render. Supplement, code and raw data outside scope.",
+        "reviewed_at": "2026-12-14T10:59:38.133437+08:00"
+      },
+      "question": {
+        "zh": "出生不到一个月，处理视觉场景的脑区之间，能看出怎样的连接分组？",
+        "en": "How are scene-selective brain regions grouped by their functional connections in the first month of life?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让分组预测连接",
+            "en": "Testing a proposed grouping"
+          },
+          "text": {
+            "zh": "研究者用成人研究提出的三组分工预测四个脑区的连接模式。在 234 名新生儿中，这一分组比随机置换标签和三种预设的两组模型更贴合数据。",
+            "en": "In 234 neonates, the grouping predicted by three adult scene systems fit resting connectivity better than permuted labels and three prespecified two-system models."
+          }
+        },
+        {
+          "heading": {
+            "zh": "追问还有哪些解释",
+            "en": "A competing partition"
+          },
+          "text": {
+            "zh": "把海马旁场所区单独列为一组、其余三区合在一起，也能近似解释新生儿数据。比较候选分组时，备选模型的范围会影响结论。",
+            "en": "Separating the parahippocampal place area from the other three regions yielded a statistically indistinguishable fit in neonates. The range of competing partitions matters."
+          }
+        },
+        {
+          "heading": {
+            "zh": "区分分组与连接强度",
+            "en": "Grouping and connection strength"
+          },
+          "text": {
+            "zh": "在 652 名婴儿的 774 次扫描中，场景网络内部及其与海马的功能连接随年龄增强，各条连接变化的幅度不同。",
+            "en": "Across 774 scans from 652 infants, connectivity within the scene network and with the hippocampus increased with age at different rates across connections."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究脑网络、功能连接及候选社区划分比较的读者。",
+        "en": "For readers studying brain networks, functional connectivity or competing community partitions."
+      },
+      "reading_caveat": {
+        "zh": "脑区由成人研究界定。静息态相关不能证明新生儿已经具备导航能力。年龄差异主要来自横断面数据，难以分离经验与成熟的作用。未独立复现。",
+        "en": "Regions were defined from adult studies. Resting correlations cannot establish navigation skills. Predominantly cross-sectional age differences cannot separate experience from maturation. No independent replication."
+      },
+      "reading_comment": {
+        "zh": [
+          "先看图 2，尝试把四个脑区的六对连接写成分组预测。三系统模型最有辨识度的预测，是枕叶场所区和上方场所区应当归在一起。",
+          "再看第 3 页对其他划分的检验。打乱标签能回答分组是否包含信息，换一种有结构的分组才更接近回答哪种解释更好。"
+        ],
+        "en": [
+          "Start with Figure 2. Write down the six pairwise predictions for four regions. The three-system account puts the occipital and superior place areas together.",
+          "Then read the alternative partitions on page 3. Permuting labels tests whether a grouping carries information. A structured alternative asks how specific that information is."
+        ]
+      }
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -65146,5 +65638,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "619f7ea63c5119f7b3afb11452bc64e5a4aa63d9ef7002d32940b0deeb6d1082"
+  "daily_suggestions_sha256": "7ace9494838df4b76e0497a3061366c549961ec16852b80129a6d3c303e6ef11"
 }

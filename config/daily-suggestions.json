@@ -5274,6 +5274,84 @@
           "Figure 5 suggests a further check. When two models share a steady-state equation, compare how they update, which states are stable, and where trajectories go after a perturbation."
         ]
       }
+    },
+    {
+      "doi": "10.1038/s41467-026-80553-1",
+      "recommended_on": "2026-12-14",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-13-to-14-01",
+      "publication_sha256": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+      "assessment_sha256": "c9e7443f1cd6f22874148307f4e9044409ceeca833333055d263ab020b0b2241",
+      "input_sha256": "66c8b09a95e93678e20b8b0c72a2d7ae7d179e4085bd3ae2ac6efa56729648eb",
+      "evidence_sha256": "f13ac64fd7cc741e630f95337eb4b36fff4d4dd91ce0ef8266044cdc9a3a681c",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-14T10:59:38.133437+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-80553-1",
+        "title": "A fine-grained cortical blueprint for three scene systems in newborns",
+        "sha256": "1652536566a04a0a1994860a6e9f6d6a1f1939cb268245e2a420ddca18354dca",
+        "version": "Nature Communications, publisher Article in Press, published online 2026-12-13",
+        "source_url": "https://www.nature.com/articles/s41467-026-80553-1.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "Publisher PDF. Read the introduction, model comparisons and Figure 2, selected developmental results, discussion and methods on pp. 1–10. Checked the Figure 2 page render. Supplement, code and raw data outside scope.",
+        "reviewed_at": "2026-12-14T10:59:38.133437+08:00"
+      },
+      "question": {
+        "zh": "出生不到一个月，处理视觉场景的脑区之间，能看出怎样的连接分组？",
+        "en": "How are scene-selective brain regions grouped by their functional connections in the first month of life?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让分组预测连接",
+            "en": "Testing a proposed grouping"
+          },
+          "text": {
+            "zh": "研究者用成人研究提出的三组分工预测四个脑区的连接模式。在 234 名新生儿中，这一分组比随机置换标签和三种预设的两组模型更贴合数据。",
+            "en": "In 234 neonates, the grouping predicted by three adult scene systems fit resting connectivity better than permuted labels and three prespecified two-system models."
+          }
+        },
+        {
+          "heading": {
+            "zh": "追问还有哪些解释",
+            "en": "A competing partition"
+          },
+          "text": {
+            "zh": "把海马旁场所区单独列为一组、其余三区合在一起，也能近似解释新生儿数据。比较候选分组时，备选模型的范围会影响结论。",
+            "en": "Separating the parahippocampal place area from the other three regions yielded a statistically indistinguishable fit in neonates. The range of competing partitions matters."
+          }
+        },
+        {
+          "heading": {
+            "zh": "区分分组与连接强度",
+            "en": "Grouping and connection strength"
+          },
+          "text": {
+            "zh": "在 652 名婴儿的 774 次扫描中，场景网络内部及其与海马的功能连接随年龄增强，各条连接变化的幅度不同。",
+            "en": "Across 774 scans from 652 infants, connectivity within the scene network and with the hippocampus increased with age at different rates across connections."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究脑网络、功能连接及候选社区划分比较的读者。",
+        "en": "For readers studying brain networks, functional connectivity or competing community partitions."
+      },
+      "reading_caveat": {
+        "zh": "脑区由成人研究界定。静息态相关不能证明新生儿已经具备导航能力。年龄差异主要来自横断面数据，难以分离经验与成熟的作用。未独立复现。",
+        "en": "Regions were defined from adult studies. Resting correlations cannot establish navigation skills. Predominantly cross-sectional age differences cannot separate experience from maturation. No independent replication."
+      },
+      "reading_comment": {
+        "zh": [
+          "先看图 2，尝试把四个脑区的六对连接写成分组预测。三系统模型最有辨识度的预测，是枕叶场所区和上方场所区应当归在一起。",
+          "再看第 3 页对其他划分的检验。打乱标签能回答分组是否包含信息，换一种有结构的分组才更接近回答哪种解释更好。"
+        ],
+        "en": [
+          "Start with Figure 2. Write down the six pairwise predictions for four regions. The three-system account puts the occipital and superior place areas together.",
+          "Then read the alternative partitions on page 3. Permuting labels tests whether a grouping carries information. A structured alternative asks how specific that information is."
+        ]
+      }
     }
   ],
   "revisions": [
