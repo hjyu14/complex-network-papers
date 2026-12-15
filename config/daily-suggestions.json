@@ -5352,6 +5352,84 @@
           "Then read the alternative partitions on page 3. Permuting labels tests whether a grouping carries information. A structured alternative asks how specific that information is."
         ]
       }
+    },
+    {
+      "doi": "10.1038/s41467-026-79967-8",
+      "recommended_on": "2026-12-15",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-14-to-15-01",
+      "publication_sha256": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+      "assessment_sha256": "60976cc813ad5d2125dc742e8cb6f7ef09ff53575a9753c583a6a3c06eef4079",
+      "input_sha256": "eb0ef4039335af1c052fea3cf4b5b46ed7f778794add4c4f442594910db1cca6",
+      "evidence_sha256": "6896dd04c54c3119bd39082c5939baff95af8aa3697b319982a9597a53f36507",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-15T07:42:08.774239+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-79967-8",
+        "title": "Emergent directedness in social contagion",
+        "sha256": "d5516568509eff6db210d8b22cd4cc37a371518b1b410813c293cca4bca00fd0",
+        "version": "Nature Communications, publisher Article in Press, published online 2026-12-14",
+        "source_url": "https://www.nature.com/articles/s41467-026-79967-8.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 15,
+        "read_scope": "Publisher PDF, selected introduction and results on pp. 1–4, Figure 1 checked visually, Figure 2 sampling conditions and core–periphery measurement on p. 12. Supplement and code not reviewed.",
+        "reviewed_at": "2026-12-15T07:42:08.774239+08:00"
+      },
+      "question": {
+        "zh": "朋友关系是双向的，为什么一种行为能从甲群体传到乙群体，反过来却会停住？",
+        "en": "Why can a behavior cross from one group to another but stall in reverse when every friendship is mutual?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "交换起点",
+            "en": "Swap the seeds"
+          },
+          "text": {
+            "zh": "图 1 把采纳门槛设为两位邻居。改变一条跨群联系后，从一侧出发能激活全网，从另一侧出发却凑不齐下一次采纳所需的两位邻居。",
+            "en": "In Figure 1, adoption requires two active neighbors. After one bridge changes, seeding one side activates the whole graph. Starting on the other side leaves no new node with two active neighbors."
+          }
+        },
+        {
+          "heading": {
+            "zh": "比较同一条边的两个方向",
+            "en": "Compare both directions"
+          },
+          "text": {
+            "zh": "作者在多组起点下记录每次采纳中各条边的贡献。比较同一条边正反两个方向的贡献，就能看出互惠关系上的传播偏向。",
+            "en": "Across seed sets, the authors track how each tie contributes to adoption. Comparing contributions in opposite directions reveals a directional bias on reciprocal ties."
+          }
+        },
+        {
+          "heading": {
+            "zh": "从边看向核心",
+            "en": "From ties to the core"
+          },
+          "text": {
+            "zh": "在学校友谊和村庄关系网络上模拟扩散时，较高门槛下传播对称性降低。比较边两端的度差和贡献差，还能检测从外围向核心的偏向。",
+            "en": "In simulations on school and village networks, flow symmetry fell at higher thresholds. Comparing differences in degree and directional contributions also reveals a bias toward the core."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究复杂传播、跨社区扩散和节点影响力的读者。",
+        "en": "For readers studying complex contagion, diffusion between communities and node influence."
+      },
+      "reading_caveat": {
+        "zh": "真实关系网络上的采纳过程来自模拟。图 2 只保留传播密度超过 10% 的情形，门槛与起点选择会影响结果。未独立复现。",
+        "en": "Adoption was simulated on empirical ties. Figure 2 retains spreading densities above 10%. Thresholds and seeding choices matter. No independent replication."
+      },
+      "reading_comment": {
+        "zh": [
+          "先遮住图 1 的时间序列，从两侧分别出发，把每一步有两位活跃邻居的节点圈出来。第一次找不到下一位采纳者时，检查跨群边落在哪些节点上。",
+          "再读第 12 页的度差与边贡献差。前者描述两端的连接数，后者来自模拟过程。两者的相关性帮助判断传播偏向哪一侧。"
+        ],
+        "en": [
+          "Cover the time steps in Figure 1 and start from each side. Circle nodes with two active neighbors. When one sequence stalls, inspect where the bridges land.",
+          "On page 12, compare the degree difference with the directional difference in tie importance. One measures connectivity, the other comes from simulated adoption. Their correlation indicates which end tends to receive more influence."
+        ]
+      }
     }
   ],
   "revisions": [

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T03:10:27.848660+00:00",
+  "generated_at": "2026-12-14T23:53:02.842304+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-14",
-  "window_days": 105,
+  "window_end": "2026-12-15",
+  "window_days": 106,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "7b1905a2f8293293caacfdd6e4f9f25a97714ced33bf14e4c7a7bbc21fba9931",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "7f99df4f45c894916b58f71b255cbfd25370875ec2f778266374aaa8f081150e",
-  "author_metadata_sha256": "a5609e2fffb5f6e0de1558c36d13841b70ea43e7b78bd14ec45755bc603f8cdb",
+  "reading_notes_sha256": "6bdb17f557aac3f9f264fbd71615b1abe88eb049322f0243e623fa0a5ac41930",
+  "author_metadata_sha256": "8072d6344f2b94ec02624a5d53ccbbe433471fa82402a2dd34a13d7f98472c21",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4740,9 +4740,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-14-to-15-01",
+      "config_sha256": "be0a2b2722db4d0e3455dc73707e155379e1964703dcdc5d34fa7b1bb4c9e324",
+      "window_start": "2026-12-14",
+      "window_end": "2026-12-15",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "screening_log_sha256": "3fca9f6072b46f96c155fb67dc44f7240c21c0257e6f639d2c59f06a38d11889",
+      "candidate_sha256": "dbead350c65173bfd3d789c8ff69e6428d9ec1b89b8f1191bc554f39bdd3ac34",
+      "author_metadata_sha256": "e0353221c477e9dd31c3c48f54f0f17f23d5d2fa4a05d5f39965c3ec2dd7474e",
+      "run_manifest_sha256": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-14-to-15-01",
+          "files": {
+            "candidates.json": "dbead350c65173bfd3d789c8ff69e6428d9ec1b89b8f1191bc554f39bdd3ac34",
+            "coverage.json": "febcca70b8d4dadabbec7dd22d116b928fb643cb89ec2d727690b7c33fe16e47",
+            "collection-log.jsonl": "a9a0f8891a752ec452627c23fe03351bccb9b81b2abe70b4277fa820467c8a94",
+            "screening-log.jsonl": "6aecdfca9c43c97548efd4ab437df9105ba574dfb1a23acfb5f9b43c7aac5786",
+            "inputs/manifest.json": "b81ec373967b163e5bfd4068ae91da09fcba761f543a7cf0c215fa4d66ba8746",
+            "inputs/sources.json": "8c8a5b5c7709354e26b2b308870d5dc7887b6aa89cebac80be25a73ab6da5d8e",
+            "inputs/screening-protocol.md": "a384e552beb7bdca660bb4dab11a41ffa7724e4484c98cbf4d923501c940ce18"
+          },
+          "candidate_sha256": "dbead350c65173bfd3d789c8ff69e6428d9ec1b89b8f1191bc554f39bdd3ac34",
+          "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+          "screening_log_sha256": "3fca9f6072b46f96c155fb67dc44f7240c21c0257e6f639d2c59f06a38d11889"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "e0353221c477e9dd31c3c48f54f0f17f23d5d2fa4a05d5f39965c3ec2dd7474e",
+          "audit": {
+            "path": "reports/runs/2026-12-14-to-15-01/screening-log.jsonl",
+            "sha256": "6aecdfca9c43c97548efd4ab437df9105ba574dfb1a23acfb5f9b43c7aac5786"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "b3f6e341f6f51c7c3a0f6a672ffdc0cb6ad9b500906abc0089f0d9dce760cd6b"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 447,
+  "author_available_count": 453,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -4892,8 +4936,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1359,
-      "publisher_verified_inventory_count": 1359,
+      "candidate_count": 1369,
+      "publisher_verified_inventory_count": 1369,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5605,6 +5649,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "Nature",
+          "candidate_count": 10,
+          "publisher_verified_inventory_count": 10,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -6280,13 +6333,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 2978,
-      "publisher_verified_inventory_count": 2968,
+      "candidate_count": 3023,
+      "publisher_verified_inventory_count": 3013,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6946,13 +7008,22 @@
           "publisher_verified_inventory_count": 42,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "NC",
+          "candidate_count": 47,
+          "publisher_verified_inventory_count": 47,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NMI",
-      "candidate_count": 51,
-      "publisher_verified_inventory_count": 51,
+      "candidate_count": 53,
+      "publisher_verified_inventory_count": 53,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -7610,6 +7681,15 @@
           "journal": "NMI",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "NMI",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -8278,13 +8358,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 133,
-      "publisher_verified_inventory_count": 133,
+      "candidate_count": 134,
+      "publisher_verified_inventory_count": 134,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -8944,13 +9033,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "PRX",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1092,
-      "publisher_verified_inventory_count": 1092,
+      "candidate_count": 1105,
+      "publisher_verified_inventory_count": 1105,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9608,6 +9706,15 @@
           "journal": "PRL",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "PRL",
+          "candidate_count": 37,
+          "publisher_verified_inventory_count": 37,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -10276,13 +10383,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1411,
-      "publisher_verified_inventory_count": 1411,
+      "candidate_count": 1438,
+      "publisher_verified_inventory_count": 1438,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10942,13 +11058,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "PNAS",
+          "candidate_count": 27,
+          "publisher_verified_inventory_count": 27,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "CP",
-      "candidate_count": 145,
-      "publisher_verified_inventory_count": 145,
+      "candidate_count": 147,
+      "publisher_verified_inventory_count": 147,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11608,13 +11733,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "CP",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRResearch",
-      "candidate_count": 577,
-      "publisher_verified_inventory_count": 577,
+      "candidate_count": 579,
+      "publisher_verified_inventory_count": 579,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12274,13 +12408,22 @@
           "publisher_verified_inventory_count": 10,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "PRResearch",
+          "candidate_count": 4,
+          "publisher_verified_inventory_count": 4,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRE",
-      "candidate_count": 764,
-      "publisher_verified_inventory_count": 764,
+      "candidate_count": 770,
+      "publisher_verified_inventory_count": 770,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12940,13 +13083,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "PRE",
+          "candidate_count": 11,
+          "publisher_verified_inventory_count": 11,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "Chaos",
-      "candidate_count": 170,
-      "publisher_verified_inventory_count": 170,
+      "candidate_count": 174,
+      "publisher_verified_inventory_count": 174,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -13606,6 +13758,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "Chaos",
+          "candidate_count": 4,
+          "publisher_verified_inventory_count": 4,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -14227,30 +14388,52 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-14",
+          "window_end": "2026-12-15",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 10745,
+  "candidate_count": 10857,
   "screening_counts": {
-    "excluded": 10298,
-    "core": 380,
+    "excluded": 10402,
+    "core": 386,
     "transferable_application": 67,
+    "aps_accepted_awaiting_publication": 2,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 447
+    "included": 453
   },
-  "published_count": 393,
-  "accepted_count": 54,
+  "published_count": 400,
+  "accepted_count": 53,
   "latest_update": {
-    "run": "reports/runs/2026-12-13-to-14-01",
-    "reviewed_at": "2026-12-14T02:59:33.882776+00:00",
-    "newly_included_count": 1,
+    "run": "reports/runs/2026-12-14-to-15-01",
+    "reviewed_at": "2026-12-14T23:42:07.991712+00:00",
+    "newly_included_count": 6,
     "newly_included_dois": [
-      "10.1038/s41467-026-80553-1"
+      "10.1038/s41467-026-79967-8",
+      "10.1038/s41467-026-80058-x",
+      "10.1038/s41467-026-80101-x",
+      "10.1063/5.0361652",
+      "10.1073/pnas.2635232123",
+      "10.1103/9zwc-38j2"
     ],
-    "accepted_to_published_count": 0,
-    "accepted_to_published_dois": []
+    "accepted_to_published_count": 2,
+    "accepted_to_published_dois": [
+      "10.1103/2hcb-wyvc",
+      "10.1103/bmyv-fbrj"
+    ],
+    "aps_accepted_awaiting_publication_dois": [
+      "10.1103/57fp-dg3l",
+      "10.1103/7xh9-y1ql"
+    ]
   },
   "candidate_inventory_complete": false,
   "metadata_reconciliation_complete": false,
@@ -14260,6 +14443,596 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1103/bmyv-fbrj",
+      "url": "https://doi.org/10.1103/bmyv-fbrj",
+      "title": "Dynamical mean-field theory analysis of a Hopfield network with plasticity",
+      "authors": [
+        "Yoshinori Hara",
+        "Yoshiyuki Kabashima"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "eb6dc3245f24489e7ad07e5c7d42592d17c776c816753c647f074649e735afde",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fbmyv-fbrj",
+      "author_retrieved_at": "2026-12-14T23:20:42.282034+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-14",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "published-online",
+        "source_url": "https://journals.aps.org/pre/abstract/10.1103/bmyv-fbrj",
+        "publication_status": "published",
+        "published_date": "2026-12-14"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-24",
+      "published_date": "2026-12-14",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis": "Dynamical mean field analysis of coevolving Hopfield states and synapses links moderate plasticity to stable recall and excessive feedback to spurious attractors.",
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "22eef436f593f383e46ffdb7b2fd0d54e1d127d09ddfd677bbddb8267233bc14",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/bmyv-fbrj"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "Dynamical mean-field analysis links moderate synaptic plasticity in a Hopfield network to stable recall and excessive feedback to spurious attractors.",
+      "note_zh": "动态平均场分析显示，Hopfield 网络中适度的突触可塑性有助于稳定回忆，过强的反馈则容易产生伪吸引子。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "392a65cc1508b934a5fb5bf117dbd626c779a2b493f3a23ef63990dc85137c25",
+      "input_sha256": "d8beadf10060f2a0b3fa120ff9ac3840af1850a86cbba2ea1a4a4e2011953440",
+      "material_sha256": "22eef436f593f383e46ffdb7b2fd0d54e1d127d09ddfd677bbddb8267233bc14",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "22eef436f593f383e46ffdb7b2fd0d54e1d127d09ddfd677bbddb8267233bc14",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": null,
+      "evidence": [
+        "Dynamical mean field analysis of coevolving Hopfield states and synapses links moderate plasticity to stable recall and excessive feedback to spurious attractors."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fbmyv-fbrj",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/bmyv-fbrj",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-24",
+        "published_date": "2026-12-14",
+        "previous_run": "reports/runs/2026-11-24-to-25-01",
+        "source_run": "reports/runs/2026-12-14-to-15-01",
+        "audit_sha256": "83791e965d1b9e6f7bfb2dbc22304ac61702f6e0feffb23d6af49f7806d38e99",
+        "previous_assessment_sha256": "539d8954845a8e7c9c8f312d0854fdf5760f14a56c615b17bf5861b69f1ac1b5",
+        "assessment_sha256": "392a65cc1508b934a5fb5bf117dbd626c779a2b493f3a23ef63990dc85137c25"
+      }
+    },
+    {
+      "doi": "10.1103/9zwc-38j2",
+      "url": "https://journals.aps.org/pre/accepted/10.1103/9zwc-38j2",
+      "title": "Exploring path multiplicity in directed complex networks",
+      "authors": [
+        "Yuhan Zhong",
+        "Dingrong Tan",
+        "Ye Deng",
+        "Jun Wu"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "f2662d4dd3d729b3cdb95808b0cd15eefdcae27bba9f9a93a77b768e12e42e4e",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F9zwc-38j2",
+      "author_retrieved_at": "2026-12-14T23:20:40.596432+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review E",
+      "journal_short": "PRE",
+      "issns": [
+        "2470-0045",
+        "2470-0053"
+      ],
+      "date": "2026-12-14",
+      "date_source": "publisher.accepted",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "publisher.accepted",
+        "source_url": "https://journals.aps.org/pre/accepted/10.1103/9zwc-38j2",
+        "publication_status": "accepted",
+        "published_date": null,
+        "accepted_date": "2026-12-14"
+      },
+      "publication_status": "accepted",
+      "accepted_date": "2026-12-14",
+      "published_date": null,
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis": "Comparing directed graphs with undirected projections reveals persistent heavy tails for pairwise shortest-path counts but redistribution at node level and limited overlap with high centrality.",
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "068cd13e0a924a7f0e8f0fbd5cf1273072b5b6b35f5581b98876fc9233f13361",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "sources": [
+          "https://journals.aps.org/pre/accepted/10.1103/9zwc-38j2"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Comparing directed networks with undirected projections reveals heavy tails in pairwise shortest path counts but a redistribution of multiplicity across nodes.",
+      "note_zh": "将有向网络与其无向投影比较，节点对之间的最短路径条数仍呈重尾分布，但多条最短路径在节点间的分布发生改变。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "bfd4967ab24455cc58abb4e93de7eef6ec75eb0c9a5360cdc6c044242db8e2b9",
+      "input_sha256": "f44d0542815bfea17bb68ca996667bb6bbfde7ba257bab81146f4c7936287fba",
+      "material_sha256": "068cd13e0a924a7f0e8f0fbd5cf1273072b5b6b35f5581b98876fc9233f13361",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "068cd13e0a924a7f0e8f0fbd5cf1273072b5b6b35f5581b98876fc9233f13361",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": null,
+      "evidence": [
+        "Comparing directed graphs with undirected projections reveals persistent heavy tails for pairwise shortest-path counts but redistribution at node level and limited overlap with high centrality."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F9zwc-38j2",
+      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/9zwc-38j2",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1103/2hcb-wyvc",
+      "url": "https://doi.org/10.1103/2hcb-wyvc",
+      "title": "Topology-Controlled Breakdown of Mechanical Isotropy in Nanoporous Metals",
+      "authors": [
+        "Carlos J. Ruestes",
+        "Javier Segurado"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "2beb8ad43b6ce2edce92d6074f34cb6ab0fda66c3d96d655d0518c683f51f633",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F2hcb-wyvc",
+      "author_retrieved_at": "2026-12-14T23:20:38.937966+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-14",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "published-online",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/2hcb-wyvc",
+        "publication_status": "published",
+        "published_date": "2026-12-14"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-09",
+      "published_date": "2026-12-14",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis": "The ligament network of nanoporous gold controls anisotropy transmission. Simulations link increasing coordination and high-valence junction density to a switch toward axial loading and emergent orientation dependence.",
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "4b29f30e1e6222d43514e446402ed20706f761dc652afa17338fbc4d3f5c4a89",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "sources": [
+          "https://journals.aps.org/prl/accepted/10.1103/2hcb-wyvc"
+        ]
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "In nanoporous gold, junction coordination and the density of highly connected junctions alter load transfer and make the mechanical response direction dependent.",
+      "note_zh": "纳米多孔金韧带网络中，节点配位与高连接度节点密度改变载荷传递方式，使材料的力学响应呈现方向差异。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "a8481a625f19af41c4da83aeed7d21b3409800e505319ac2fce1c77909023074",
+      "input_sha256": "eff76b9a13bf670b2a21e601e5c68caa031d01ca20078425172189b9c5bb93bc",
+      "material_sha256": "4b29f30e1e6222d43514e446402ed20706f761dc652afa17338fbc4d3f5c4a89",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "4b29f30e1e6222d43514e446402ed20706f761dc652afa17338fbc4d3f5c4a89",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": "PRL",
+      "evidence": [
+        "The ligament network of nanoporous gold controls anisotropy transmission. Simulations link increasing coordination and high-valence junction density to a switch toward axial loading and emergent orientation dependence."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F2hcb-wyvc",
+      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/2hcb-wyvc",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-09",
+        "published_date": "2026-12-14",
+        "previous_run": "reports/runs/2026-11-09-to-10-02",
+        "source_run": "reports/runs/2026-12-14-to-15-01",
+        "audit_sha256": "83791e965d1b9e6f7bfb2dbc22304ac61702f6e0feffb23d6af49f7806d38e99",
+        "previous_assessment_sha256": "8b335dffe7ee950c3435a8a62a26fe2471bf4f59671bb1df4f671da7f5056b92",
+        "assessment_sha256": "a8481a625f19af41c4da83aeed7d21b3409800e505319ac2fce1c77909023074"
+      }
+    },
+    {
+      "doi": "10.1073/pnas.2635232123",
+      "url": "https://doi.org/10.1073/pnas.2635232123",
+      "title": "Evolutionary emergence and turnover of the sex-determining locus",
+      "authors": [
+        "Takahiro Sakamoto",
+        "Hideki Innan"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "3bfc9444429d7f6cc2bad1645501a6db43fe7f263835266f78667d18bbde7f29",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2635232123",
+      "author_retrieved_at": "2026-12-14T23:20:51.228820+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-14",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "published-online",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2635232123",
+        "publication_status": "published",
+        "published_date": "2026-12-14"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-14",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "In an evolutionary model, bistable gene regulatory networks preserve two phenotypes as the master sex-determining locus changes.",
+      "note_zh": "演化模型中，双稳态基因调控网络使两种表型得以维持，即使决定性别的主调控位点发生更替。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "934bec807782900294891f8bd4fc7217966fd22a181edbf9b1f92cb70c983c07",
+      "input_sha256": "e274e62d59364ee9ec680ed154f0afd2b51653e43ee9c95e040de12e06f69187",
+      "material_sha256": "c0ec292bda77abbb44800b57fe019686cd99903d526f39730a4a40a6d9cdc26a",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "c0ec292bda77abbb44800b57fe019686cd99903d526f39730a4a40a6d9cdc26a",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": "PNAS",
+      "evidence": [
+        "Evolution of interacting regulatory loci yields bistable gene regulatory networks that sustain distinct phenotypes despite turnover of the master regulator."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2635232123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2635232123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1063/5.0361652",
+      "url": "https://doi.org/10.1063/5.0361652",
+      "title": "Percolation analysis of epidemic immunization on heterogeneous hypergraphs",
+      "authors": [
+        "Shu-Yan Chang",
+        "Xiao-Long Peng",
+        "Gui-Quan Sun"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "55e973d95a1c8410db53b0f1b80d20010dcec7f29d989f745a57bd20d4784e69",
+      "author_source_url": "https://api.crossref.org/works/10.1063%2F5.0361652",
+      "author_retrieved_at": "2026-12-14T23:20:44.105112+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Chaos: An Interdisciplinary Journal of Nonlinear Science",
+      "journal_short": "Chaos",
+      "issns": [
+        "1054-1500",
+        "1089-7682"
+      ],
+      "date": "2026-12-14",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "published-online",
+        "source_url": "https://pubs.aip.org/aip/cha/article/36/12/123123/3410331/Percolation-analysis-of-epidemic-immunization-on?searchresult=1",
+        "publication_status": "published",
+        "published_date": "2026-12-14"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-14",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis": "Incidence-based percolation theory for hypergraph SIR separates hyperdegree and group-size heterogeneity effects on immunization efficiency and spreading thresholds.",
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "0d4434d70789c709a2e4fdc9c7274b1927b3259dd7995d167350db3d19a50082",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "special_type_check": "clear",
+        "sources": [
+          "https://api.crossref.org/works/10.1063%2F5.0361652"
+        ]
+      },
+      "categories": [
+        "network_spreading"
+      ],
+      "scope_class": "core",
+      "note_en": "Hypergraph percolation separates how variation in group memberships per person and in group sizes affects epidemic thresholds and immunization efficiency.",
+      "note_zh": "利用超图渗流分析，区分个体参与群组数与群组规模的异质性对传播阈值和免疫效率的影响。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "dd6c639bf7836f91926cc3b670acb5ada027a37671d3018929765e216c46748a",
+      "input_sha256": "e985720d06698cc12710df56b6188fec8c2d2ec587348f427b159ae0649d3f74",
+      "material_sha256": "0d4434d70789c709a2e4fdc9c7274b1927b3259dd7995d167350db3d19a50082",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "0d4434d70789c709a2e4fdc9c7274b1927b3259dd7995d167350db3d19a50082",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": null,
+      "evidence": [
+        "Incidence-based percolation theory for hypergraph SIR separates hyperdegree and group-size heterogeneity effects on immunization efficiency and spreading thresholds."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1063%2F5.0361652",
+      "evidence_url": "https://api.crossref.org/works/10.1063%2F5.0361652",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-80101-x",
+      "url": "https://doi.org/10.1038/s41467-026-80101-x",
+      "title": "Single-cell multiomics reveals key nodes and cis-regulatory elements specifying zebrafish eye domains",
+      "authors": [
+        "Javier Macho Rendón",
+        "Rocío Polvillo",
+        "Álvaro González-Cid",
+        "Elena Sánchez-Escabias",
+        "Jorge Corbacho",
+        "Silvia Naranjo",
+        "Sofia Manzo",
+        "Ana Sousa-Ortega",
+        "Ana Fernández-Miñán",
+        "Juan J. Tena",
+        "Juan R. Martínez-Morales"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "c24c555ff94588676bde8aa1d96c4f13ddd04badea94f3c640f7ae983d47f814",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80101-x",
+      "author_retrieved_at": "2026-12-14T23:20:49.491946+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-14",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "published-online",
+        "source_url": "https://www.nature.com/articles/s41467-026-80101-x",
+        "publication_status": "published",
+        "published_date": "2026-12-14"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-14",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_inference"
+      ],
+      "scope_class": "core",
+      "note_en": "Gene regulatory networks reconstructed across the developing zebrafish eye reveal tissue-specific modules and identify foxp1b as a retinal hub.",
+      "note_zh": "重建斑马鱼眼发育中的基因调控网络，识别组织特异的调控模块以及视网膜中的枢纽基因 foxp1b。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "c163ea7db64345883809edf6a07cfbfb3900915e24c0ce7262d44f801c168994",
+      "input_sha256": "78644390cdbee4548fc590f1c6f139c76c1ee270d7066e8a86f01460d6df3d64",
+      "material_sha256": "f8eee2d588a215904b023c6a5e4da0d8d45251280b1741cacd255828aa49196b",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "f8eee2d588a215904b023c6a5e4da0d8d45251280b1741cacd255828aa49196b",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": "NC",
+      "evidence": [
+        "Reconstructing gene regulatory networks across developing eye domains identifies tissue-specific regulatory modules and highly connected nodes including a conserved retinal hub."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80101-x",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-80101-x",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-80058-x",
+      "url": "https://doi.org/10.1038/s41467-026-80058-x",
+      "title": "Cooperative stabilization of persistent currents in superfluid ring networks",
+      "authors": [
+        "M. Ciszak",
+        "N. Grani",
+        "D. Hernández-Rajkov",
+        "G. Del Pace",
+        "G. Roati",
+        "F. Marino"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "b4d68d7cda33b83dc678101e85039888b8be2723e76166f9165a0855e8f229dd",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80058-x",
+      "author_retrieved_at": "2026-12-14T23:20:47.526572+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-14",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "published-online",
+        "source_url": "https://www.nature.com/articles/s41467-026-80058-x",
+        "publication_status": "published",
+        "published_date": "2026-12-14"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-14",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "A ring of locally coupled phase oscillators explains how additional barriers can stabilize persistent superfluid currents and gives stability bounds under noise.",
+      "note_zh": "局域耦合的相位振子环解释了为何增加势垒能稳定超流持续电流，并给出噪声下的稳定性边界。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "143054e31d3c63a40b56ee5b084490dff7faf11133c207998e98ed7d3c54157a",
+      "input_sha256": "2a96e9e9dff8a0f91af1f7c8aa8fe6ebbb08fb949ab4bc7753f85c51f0e770c8",
+      "material_sha256": "2c402400a330d289c72cc81df03e6aa985081a8d121884ae7ac81140bf1e8219",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "2c402400a330d289c72cc81df03e6aa985081a8d121884ae7ac81140bf1e8219",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": "NC",
+      "evidence": [
+        "A ring of locally coupled phase oscillators explains stabilization of persistent currents by additional barriers and yields stability bounds under noise."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80058-x",
+      "evidence_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80058-x",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-79967-8",
+      "url": "https://doi.org/10.1038/s41467-026-79967-8",
+      "title": "Emergent directedness in social contagion",
+      "authors": [
+        "Fabian Tschofenig",
+        "Douglas Guilbeault"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "b30714f2702a9a17d7f28a4757fce62063768e5a7f84f5fe3d2985ce176111e7",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79967-8",
+      "author_retrieved_at": "2026-12-14T23:20:45.785158+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-14",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-14",
+        "basis": "published-online",
+        "source_url": "https://www.nature.com/articles/s41467-026-79967-8",
+        "publication_status": "published",
+        "published_date": "2026-12-14"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-14",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_spreading"
+      ],
+      "scope_class": "core",
+      "note_en": "When adoption requires several peers, a path on mutual ties can work in just one direction. Simulations also reveal a bias from the periphery toward the core.",
+      "note_zh": "需要多位邻居共同影响时，无向关系上的传播路径可能只在一个方向畅通，模拟还显示从外围向核心的传播偏向。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "60976cc813ad5d2125dc742e8cb6f7ef09ff53575a9753c583a6a3c06eef4079",
+      "input_sha256": "eb0ef4039335af1c052fea3cf4b5b46ed7f778794add4c4f442594910db1cca6",
+      "material_sha256": "6896dd04c54c3119bd39082c5939baff95af8aa3697b319982a9597a53f36507",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "6896dd04c54c3119bd39082c5939baff95af8aa3697b319982a9597a53f36507",
+      "rule_sha256": "84eb63285d340a13ad3ec2cb5e356fa9465c5690a6d63f93867b4d74e82b8c3e",
+      "featured": "NC",
+      "evidence": [
+        "Causal modeling of social contagion finds that multiple-exposure adoption can make diffusion paths asymmetric, favoring flows from peripheral nodes toward the core and altering edge influence."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79967-8",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-79967-8",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1038/s41467-026-80553-1",
       "url": "https://doi.org/10.1038/s41467-026-80553-1",
@@ -21827,86 +22600,6 @@
       }
     },
     {
-      "doi": "10.1103/bmyv-fbrj",
-      "url": "https://journals.aps.org/pre/accepted/10.1103/bmyv-fbrj",
-      "title": "Dynamical mean-field theory analysis of a Hopfield network with plasticity",
-      "authors": [
-        "Yoshinori Hara",
-        "Yoshiyuki Kabashima"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "f5aec19817ac90183116d220db0e259217d431dc7e8dd76dfd8f022a19611e8f",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fbmyv-fbrj",
-      "author_retrieved_at": "2026-11-25T02:20:37.895915+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review E",
-      "journal_short": "PRE",
-      "issns": [
-        "2470-0045",
-        "2470-0053"
-      ],
-      "date": "2026-11-24",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-24",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/bmyv-fbrj",
-          "https://journals.aps.org/pre/accepted?page=1"
-        ],
-        "accepted_date": "2026-11-24"
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-24",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis": "The official abstract derives and numerically checks a dynamical mean-field reduction for an original plastic associative-memory network model.",
-        "sources": [
-          "https://journals.aps.org/pre/accepted/10.1103/bmyv-fbrj",
-          "https://journals.aps.org/pre/accepted?page=1"
-        ],
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "22eef436f593f383e46ffdb7b2fd0d54e1d127d09ddfd677bbddb8267233bc14",
-        "source_url": "https://journals.aps.org/pre/accepted/10.1103/bmyv-fbrj",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion"
-      },
-      "categories": [
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "A dynamical mean-field analysis of a plastic Hopfield network links moderate plasticity to better retrieval and excessive plasticity to imprinting a degraded cue.",
-      "note_zh": "用动力学平均场理论分析神经状态与突触权重共演的 Hopfield 网络，揭示适度可塑性改善记忆检索、过强时可能固化受损线索。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "539d8954845a8e7c9c8f312d0854fdf5760f14a56c615b17bf5861b69f1ac1b5",
-      "input_sha256": "d75451835ffc66aff6c3c14913bcf5de6f1362d6a4414ec5667d1f863455146c",
-      "material_sha256": "22eef436f593f383e46ffdb7b2fd0d54e1d127d09ddfd677bbddb8267233bc14",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "22eef436f593f383e46ffdb7b2fd0d54e1d127d09ddfd677bbddb8267233bc14",
-      "rule_sha256": "d51a42f8e962be5de857597c3d58d0e561fa55733ec51c4f0dc0c01f17bed273",
-      "featured": null,
-      "evidence": [
-        "For a plastic Hopfield network, delayed feedback improves retrieval at intermediate plasticity; stronger feedback can imprint a degraded cue."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fbmyv-fbrj",
-      "evidence_url": "https://journals.aps.org/pre/accepted/10.1103/bmyv-fbrj",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
       "doi": "10.1073/pnas.2608506123",
       "url": "https://doi.org/10.1073/pnas.2608506123",
       "title": "Evidence for patterns of colonization risk in the nationwide hospitalized patient network in France",
@@ -28464,86 +29157,6 @@
         "previous_assessment_sha256": "fb9049832b5a49f5f43291f616885655f7764467982eaf47b30d58811ce666bc",
         "assessment_sha256": "9c96c8b4a2bf4ae0e5d52bde6cfb3c868bb46466e3ecfff703993baa9c0904c0"
       }
-    },
-    {
-      "doi": "10.1103/2hcb-wyvc",
-      "url": "https://journals.aps.org/prl/accepted/10.1103/2hcb-wyvc",
-      "title": "Topology-controlled breakdown of mechanical isotropy in nanoporous metals",
-      "authors": [
-        "Carlos J. Ruestes",
-        "Javier Segurado"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "9e3084c5c7702c5abf175b6b5194d651bf60dbe6c89835e57dc5bdb099d73650",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2F2hcb-wyvc",
-      "author_retrieved_at": "2026-11-10T00:35:58.844503+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review Letters",
-      "journal_short": "PRL",
-      "issns": [
-        "0031-9007",
-        "1079-7114"
-      ],
-      "date": "2026-11-09",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-09",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "accepted_date": "2026-11-09",
-        "published_date": null,
-        "sources": [
-          "https://journals.aps.org/prl/accepted/10.1103/2hcb-wyvc"
-        ],
-        "basis_detail": "Actual official dated page and frozen current publisher directory checked; accepted date is not a publication date."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-09",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "material_sha256": "4b29f30e1e6222d43514e446402ed20706f761dc652afa17338fbc4d3f5c4a89",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/prl/accepted/10.1103/2hcb-wyvc"
-        ],
-        "basis": "Actual explicit official Abstract verifies original research; exact official subtype is not invented.",
-        "supporting_reason": "Coordination and high-valence junctions in nanoporous-metal networks control transmission of crystallographic anisotropy and the crossover from bending to axial load transfer. Connectivity-dependent mechanical organization is the principal contribution, beyond a material-specific property measurement."
-      },
-      "categories": [
-        "network_structure",
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "Coordination and high-valence junctions in nanoporous-metal networks control anisotropy transmission and the crossover from bending to axial load transfer; currently accepted.",
-      "note_zh": "纳米多孔金属网络中的配位与高连接度结点控制晶体各向异性的传递及弯曲到轴向载荷传递的转换；当前为接收稿。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "8b335dffe7ee950c3435a8a62a26fe2471bf4f59671bb1df4f671da7f5056b92",
-      "input_sha256": "682dc25bda0e5638d5954a458c818eae2e10e6e168cd2a3898565ae22f3279cd",
-      "material_sha256": "4b29f30e1e6222d43514e446402ed20706f761dc652afa17338fbc4d3f5c4a89",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "4b29f30e1e6222d43514e446402ed20706f761dc652afa17338fbc4d3f5c4a89",
-      "rule_sha256": "dc8107697dbfc9b2e05d5abfb4bced06ca5aa97396be15f149d6b6f21bfd0cac",
-      "featured": "PRL",
-      "evidence": [
-        "Coordination and high-valence junctions in nanoporous-metal networks control transmission of crystallographic anisotropy and the crossover from bending to axial load transfer. Connectivity-dependent mechanical organization is the principal contribution, beyond a material-specific property measurement."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2F2hcb-wyvc",
-      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/2hcb-wyvc",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
     },
     {
       "doi": "10.1103/23wf-kb12",
@@ -54826,9 +55439,189 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "60e7d0de0d63cf9d55c82ffd2a3366b38bab20e9d3bc405f56bca5362e62d940"
+    },
+    {
+      "current_run": "reports/runs/2026-12-14-to-15-01",
+      "candidate_sha256": "dbead350c65173bfd3d789c8ff69e6428d9ec1b89b8f1191bc554f39bdd3ac34",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14",
+        "reports/runs/2026-12-06-to-07-01": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+        "reports/runs/2026-12-07-to-08-01": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663",
+        "reports/runs/2026-12-08-to-09-01": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a",
+        "reports/runs/2026-12-09-to-10-01": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16",
+        "reports/runs/2026-12-10-to-11-01": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72",
+        "reports/runs/2026-12-11-to-12-01": "2908a95921ed7ee1f86db1b5d4ce49b8481e7745a3bf73cfe69d6f07487655ab",
+        "reports/runs/2026-12-12-to-13-01": "e71ac451d55b958c17cfdc122431f82105a29a16049bf481695e1154c9ffbfd8",
+        "reports/runs/2026-12-13-to-14-01": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe"
+      },
+      "counts": {
+        "in_window": 146,
+        "newly_reviewed": 110,
+        "aps_accepted_awaiting_publication": 2,
+        "historically_reviewed": 123,
+        "state_updates": 31,
+        "categories": {
+          "excluded": 136,
+          "core": 8
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "83791e965d1b9e6f7bfb2dbc22304ac61702f6e0feffb23d6af49f7806d38e99"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1038/s41467-026-79967-8",
+      "recommended_on": "2026-12-15",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-14-to-15-01",
+      "publication_sha256": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+      "assessment_sha256": "60976cc813ad5d2125dc742e8cb6f7ef09ff53575a9753c583a6a3c06eef4079",
+      "input_sha256": "eb0ef4039335af1c052fea3cf4b5b46ed7f778794add4c4f442594910db1cca6",
+      "evidence_sha256": "6896dd04c54c3119bd39082c5939baff95af8aa3697b319982a9597a53f36507",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-15T07:42:08.774239+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-79967-8",
+        "title": "Emergent directedness in social contagion",
+        "sha256": "d5516568509eff6db210d8b22cd4cc37a371518b1b410813c293cca4bca00fd0",
+        "version": "Nature Communications, publisher Article in Press, published online 2026-12-14",
+        "source_url": "https://www.nature.com/articles/s41467-026-79967-8.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 15,
+        "read_scope": "Publisher PDF, selected introduction and results on pp. 1–4, Figure 1 checked visually, Figure 2 sampling conditions and core–periphery measurement on p. 12. Supplement and code not reviewed.",
+        "reviewed_at": "2026-12-15T07:42:08.774239+08:00"
+      },
+      "question": {
+        "zh": "朋友关系是双向的，为什么一种行为能从甲群体传到乙群体，反过来却会停住？",
+        "en": "Why can a behavior cross from one group to another but stall in reverse when every friendship is mutual?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "交换起点",
+            "en": "Swap the seeds"
+          },
+          "text": {
+            "zh": "图 1 把采纳门槛设为两位邻居。改变一条跨群联系后，从一侧出发能激活全网，从另一侧出发却凑不齐下一次采纳所需的两位邻居。",
+            "en": "In Figure 1, adoption requires two active neighbors. After one bridge changes, seeding one side activates the whole graph. Starting on the other side leaves no new node with two active neighbors."
+          }
+        },
+        {
+          "heading": {
+            "zh": "比较同一条边的两个方向",
+            "en": "Compare both directions"
+          },
+          "text": {
+            "zh": "作者在多组起点下记录每次采纳中各条边的贡献。比较同一条边正反两个方向的贡献，就能看出互惠关系上的传播偏向。",
+            "en": "Across seed sets, the authors track how each tie contributes to adoption. Comparing contributions in opposite directions reveals a directional bias on reciprocal ties."
+          }
+        },
+        {
+          "heading": {
+            "zh": "从边看向核心",
+            "en": "From ties to the core"
+          },
+          "text": {
+            "zh": "在学校友谊和村庄关系网络上模拟扩散时，较高门槛下传播对称性降低。比较边两端的度差和贡献差，还能检测从外围向核心的偏向。",
+            "en": "In simulations on school and village networks, flow symmetry fell at higher thresholds. Comparing differences in degree and directional contributions also reveals a bias toward the core."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究复杂传播、跨社区扩散和节点影响力的读者。",
+        "en": "For readers studying complex contagion, diffusion between communities and node influence."
+      },
+      "reading_caveat": {
+        "zh": "真实关系网络上的采纳过程来自模拟。图 2 只保留传播密度超过 10% 的情形，门槛与起点选择会影响结果。未独立复现。",
+        "en": "Adoption was simulated on empirical ties. Figure 2 retains spreading densities above 10%. Thresholds and seeding choices matter. No independent replication."
+      },
+      "reading_comment": {
+        "zh": [
+          "先遮住图 1 的时间序列，从两侧分别出发，把每一步有两位活跃邻居的节点圈出来。第一次找不到下一位采纳者时，检查跨群边落在哪些节点上。",
+          "再读第 12 页的度差与边贡献差。前者描述两端的连接数，后者来自模拟过程。两者的相关性帮助判断传播偏向哪一侧。"
+        ],
+        "en": [
+          "Cover the time steps in Figure 1 and start from each side. Circle nodes with two active neighbors. When one sequence stalls, inspect where the bridges land.",
+          "On page 12, compare the degree difference with the directional difference in tie importance. One measures connectivity, the other comes from simulated adoption. Their correlation indicates which end tends to receive more influence."
+        ]
+      }
+    },
     {
       "doi": "10.1038/s41467-026-80553-1",
       "recommended_on": "2026-12-14",
@@ -65559,6 +66352,84 @@
       }
     },
     {
+      "doi": "10.1038/s41467-026-79967-8",
+      "recommended_on": "2026-12-15",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-14-to-15-01",
+      "publication_sha256": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+      "assessment_sha256": "60976cc813ad5d2125dc742e8cb6f7ef09ff53575a9753c583a6a3c06eef4079",
+      "input_sha256": "eb0ef4039335af1c052fea3cf4b5b46ed7f778794add4c4f442594910db1cca6",
+      "evidence_sha256": "6896dd04c54c3119bd39082c5939baff95af8aa3697b319982a9597a53f36507",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-15T07:42:08.774239+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-79967-8",
+        "title": "Emergent directedness in social contagion",
+        "sha256": "d5516568509eff6db210d8b22cd4cc37a371518b1b410813c293cca4bca00fd0",
+        "version": "Nature Communications, publisher Article in Press, published online 2026-12-14",
+        "source_url": "https://www.nature.com/articles/s41467-026-79967-8.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 15,
+        "read_scope": "Publisher PDF, selected introduction and results on pp. 1–4, Figure 1 checked visually, Figure 2 sampling conditions and core–periphery measurement on p. 12. Supplement and code not reviewed.",
+        "reviewed_at": "2026-12-15T07:42:08.774239+08:00"
+      },
+      "question": {
+        "zh": "朋友关系是双向的，为什么一种行为能从甲群体传到乙群体，反过来却会停住？",
+        "en": "Why can a behavior cross from one group to another but stall in reverse when every friendship is mutual?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "交换起点",
+            "en": "Swap the seeds"
+          },
+          "text": {
+            "zh": "图 1 把采纳门槛设为两位邻居。改变一条跨群联系后，从一侧出发能激活全网，从另一侧出发却凑不齐下一次采纳所需的两位邻居。",
+            "en": "In Figure 1, adoption requires two active neighbors. After one bridge changes, seeding one side activates the whole graph. Starting on the other side leaves no new node with two active neighbors."
+          }
+        },
+        {
+          "heading": {
+            "zh": "比较同一条边的两个方向",
+            "en": "Compare both directions"
+          },
+          "text": {
+            "zh": "作者在多组起点下记录每次采纳中各条边的贡献。比较同一条边正反两个方向的贡献，就能看出互惠关系上的传播偏向。",
+            "en": "Across seed sets, the authors track how each tie contributes to adoption. Comparing contributions in opposite directions reveals a directional bias on reciprocal ties."
+          }
+        },
+        {
+          "heading": {
+            "zh": "从边看向核心",
+            "en": "From ties to the core"
+          },
+          "text": {
+            "zh": "在学校友谊和村庄关系网络上模拟扩散时，较高门槛下传播对称性降低。比较边两端的度差和贡献差，还能检测从外围向核心的偏向。",
+            "en": "In simulations on school and village networks, flow symmetry fell at higher thresholds. Comparing differences in degree and directional contributions also reveals a bias toward the core."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究复杂传播、跨社区扩散和节点影响力的读者。",
+        "en": "For readers studying complex contagion, diffusion between communities and node influence."
+      },
+      "reading_caveat": {
+        "zh": "真实关系网络上的采纳过程来自模拟。图 2 只保留传播密度超过 10% 的情形，门槛与起点选择会影响结果。未独立复现。",
+        "en": "Adoption was simulated on empirical ties. Figure 2 retains spreading densities above 10%. Thresholds and seeding choices matter. No independent replication."
+      },
+      "reading_comment": {
+        "zh": [
+          "先遮住图 1 的时间序列，从两侧分别出发，把每一步有两位活跃邻居的节点圈出来。第一次找不到下一位采纳者时，检查跨群边落在哪些节点上。",
+          "再读第 12 页的度差与边贡献差。前者描述两端的连接数，后者来自模拟过程。两者的相关性帮助判断传播偏向哪一侧。"
+        ],
+        "en": [
+          "Cover the time steps in Figure 1 and start from each side. Circle nodes with two active neighbors. When one sequence stalls, inspect where the bridges land.",
+          "On page 12, compare the degree difference with the directional difference in tie importance. One measures connectivity, the other comes from simulated adoption. Their correlation indicates which end tends to receive more influence."
+        ]
+      }
+    },
+    {
       "doi": "10.1103/pngx-s5xx",
       "recommended_on": "2026-10-06",
       "selection": "new_in_update",
@@ -65638,5 +66509,5 @@
       }
     }
   ],
-  "daily_suggestions_sha256": "7ace9494838df4b76e0497a3061366c549961ec16852b80129a6d3c303e6ef11"
+  "daily_suggestions_sha256": "442a94aacb192d6f8eee38bf528a232147a6c60c8c0daceac86b5444de3f4f82"
 }
