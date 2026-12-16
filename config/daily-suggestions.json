@@ -5430,6 +5430,84 @@
           "On page 12, compare the degree difference with the directional difference in tie importance. One measures connectivity, the other comes from simulated adoption. Their correlation indicates which end tends to receive more influence."
         ]
       }
+    },
+    {
+      "doi": "10.1038/s41467-026-79873-z",
+      "recommended_on": "2026-12-16",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-15-to-16-01",
+      "publication_sha256": "68e9cc9a2eef27fcc225f4313f09307fa71856aabe454b97c93c58ab98319a6d",
+      "assessment_sha256": "b87ecec910dccb53232bd599332401003dcec422eb321298b7defd363e6dbd02",
+      "input_sha256": "23703f4bc21b4730276955f5b3b2dee18def0363382f1e157be031e739f063b2",
+      "evidence_sha256": "d8f729a079d52d6df24d0d16176aea3fdb55137da1321bff7a0a0d394c69abab",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-16T10:22:36.846105+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-79873-z",
+        "title": "Decoding cell signaling via optimal transport and information theory",
+        "sha256": "0e2351ecdc6a207d5793e8381900a4dea5ec34b203d4be064783dc59d60c2f68",
+        "version": "Nature Communications 17, 12304 (2026), publisher version of record",
+        "source_url": "https://www.nature.com/articles/s41467-026-79873-z.pdf",
+        "source_kind": "publisher_fulltext",
+        "pages": 14,
+        "read_scope": "Publisher PDF, main text including results, methods and limitations, figures via captions and visual inspection of Figure 6 on p. 7. Supplement and code not reviewed.",
+        "reviewed_at": "2026-12-16T10:22:36.846105+08:00"
+      },
+      "question": {
+        "zh": "细胞能分辨不同剂量的刺激，输出分布就一定和输入相似吗？",
+        "en": "If a cell can distinguish stimulus doses, does its response distribution also resemble the input distribution?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "放大信号",
+            "en": "Amplify the signal"
+          },
+          "text": {
+            "zh": "把每个输出值都翻倍，互信息保持不变，输出分布却可能离输入更远。作者用二阶 Wasserstein 距离衡量这种偏离。",
+            "en": "Doubling every output preserves mutual information but can move the output distribution farther from the input. The authors measure this shift with the 2-Wasserstein distance."
+          }
+        },
+        {
+          "heading": {
+            "zh": "比较六种调控模体",
+            "en": "Compare six regulatory motifs"
+          },
+          "text": {
+            "zh": "在所考察的参数下，一致型前馈环可以兼顾状态区分和分布匹配。负反馈环更偏向保留输入的分布特征。",
+            "en": "In the parameter ranges studied, coherent feed-forward loops can achieve both aims. Negative feedback favors distributional matching."
+          }
+        },
+        {
+          "heading": {
+            "zh": "换一个观测时间",
+            "en": "Change the observation time"
+          },
+          "text": {
+            "zh": "TNF 刺激后 30 分钟，野生型细胞的互信息更高。4 小时后，缺失 A20 的细胞互信息更高，而野生型的输入输出分布更接近。",
+            "en": "Wild-type cells show higher mutual information 30 minutes after TNF stimulation. At four hours, A20-deficient cells lead on mutual information while wild-type cells show closer distributional agreement."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究调控网络、噪声传播和单细胞信号的读者。",
+        "en": "For readers studying regulatory networks, noise propagation and single-cell signaling."
+      },
+      "reading_caveat": {
+        "zh": "模体分析采用线性噪声和高斯近似。TNF 分布由汇总统计量重建，反馈机制只作定性比较。未独立复现。",
+        "en": "The motif analysis uses linear noise and Gaussian approximations. TNF distributions were reconstructed from summary statistics. The feedback comparison is qualitative. No independent replication."
+      },
+      "reading_comment": {
+        "zh": [
+          "先看图 6d 和 6f。比较同一颜色的圆和三角，分别沿纵轴读出互信息、沿横轴读出分布匹配程度。",
+          "再读方法中的式（9）。高斯近似下，均值和标准差的差异决定了距离。对照 TNF 数据的量纲转换，想想哪些指标可以跨实验比较。"
+        ],
+        "en": [
+          "In Figures 6d and 6f, compare circles and triangles of the same color. Read mutual information vertically and distributional agreement horizontally.",
+          "Equation (9) links the Gaussian distance to differences in means and standard deviations. Check how the TNF responses were rescaled before comparing experiments."
+        ]
+      }
     }
   ],
   "revisions": [
