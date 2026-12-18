@@ -80,6 +80,48 @@ class EvidenceTests(unittest.TestCase):
                 events = [{'kind':'publisher_type_mapping_reviewed','data':{**mapping, **changes}}]
                 s.validate_non_target_type(record, events, decision)
 
+    def test_science_correspondence_needs_individual_review_and_frozen_permission(self):
+        doi = '10.1126/science.example'
+        url = 'https://www.science.org/doi/' + doi
+        entry = dict(doi=doi, title='A request to preserve a museum', article_type='Letters',
+                     article_url=url, directory_url='https://www.science.org/toc/science/392/1')
+        record = dict(doi=doi, title=entry['title'], journal='Science', identity_verified=True,
+                      publisher_records=[entry], window_membership='in_window')
+        protocol = 'science_reader_letter'
+        check = dict(status='verified', value='Letters', basis_kind=protocol,
+                     basis='A reader appeal for museum funding, unrelated to networks.', scope_unrelated=True)
+        decision = dict(category='excluded', sources=[url], hard_checks={
+            'identity': {'status': 'verified'}, 'type': check})
+        w = object.__new__(s.Workflow)
+        w.records, w.protocol, w.log = {doi: record}, protocol, s.BufferedLog([])
+        w.log.add('batch_selected', {'batch_dois': [doi]})
+        with patch.object(s.Workflow, 'fetch_active') as fetch, patch.object(s.Workflow, 'prepare_openalex'):
+            self.assertEqual(w.collect_batch(1)['results'], {'type_evidence_ready': 1})
+            fetch.assert_not_called()
+        self.assertEqual(w.review_pack(), [{'doi': doi, 'record': record, 'material': None}])
+        self.assertFalse(w.assessments())
+        s.validate_non_target_type(record, [], decision, protocol)
+        self.assertFalse(s.type_ready_for_review(record, 'old rules'))
+        with self.assertRaises(ValueError):
+            s.validate_non_target_type(record, [], decision, 'old rules')
+        for changes in [{'scope_unrelated': False}, {'basis': ' '}, {'basis_kind': None}]:
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                s.validate_non_target_type(record, [], {**decision, 'hard_checks': {
+                    **decision['hard_checks'], 'type': {**check, **changes}}}, protocol)
+        for changes in [{'journal': 'PRL'}, {'identity_verified': False}, {'issues': ['conflict']},
+                        {'publisher_records': [entry, {**entry, 'article_type': 'Research Article'}]},
+                        *[{'publisher_records': [{**entry, k: v}]} for k, v in [
+                            ('article_type', 'Letter'), ('title', 'Different paper'), ('doi', '10.1/other'),
+                            ('directory_url', None), ('article_url', 'https://example.org/article')]]]:
+            other = {**record, **changes}
+            with self.subTest(changes=changes):
+                self.assertFalse(s.type_ready_for_review(other, protocol))
+                with self.assertRaises(ValueError):
+                    s.validate_non_target_type(other, [], decision, protocol)
+        event = {'kind': 'publisher_type_observed', 'data': {'doi': doi, 'article_type': 'Article'}}
+        with self.assertRaises(ValueError):
+            s.validate_non_target_type(record, [event], decision, protocol)
+
     def test_official_news_section_names_remain_type_exclusions(self):
         for typ in ['Muse', 'Technology Feature', 'This Week In Pnas']:
             decision = {'category':'excluded','hard_checks':{'type':{'status':'verified','value':typ}}}
@@ -325,6 +367,7 @@ class EvidenceTests(unittest.TestCase):
 
     def test_rate_limit_does_not_submit_remaining_batch_or_claim_absence(self):
         w = object.__new__(s.Workflow)
+        w.protocol = 'rules'
         records = [{**self.r, 'doi': f'10.1/paper-{i}', 'window_membership': 'in_window'}
                    for i in range(3)]
         w.records = {r['doi']: r for r in records}

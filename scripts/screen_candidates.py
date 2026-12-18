@@ -246,12 +246,44 @@ def validate_short_comment_review(short_review, r, decision):
     safe_url(short_review['source_url'])
 
 
-def validate_non_target_type(record, events, decision):
+def science_letter_entry(record, protocol):
+    """Return an official correspondence candidate for editorial review, never a decision."""
+    if ('science_reader_letter' not in protocol or record.get('journal') != 'Science'
+            or not record.get('identity_verified') or record.get('issues')
+            or not record.get('title') or not record['doi'].startswith('10.1126/science.')):
+        return None
+    entries = record.get('publisher_records', [])
+    if not entries or any(
+            p.get('article_type') != 'Letters' or p.get('doi') != record['doi']
+            or not p.get('title') or normalized_title(p['title']) != normalized_title(record['title'])
+            or p.get('article_url') != 'https://www.science.org/doi/' + record['doi']
+            or not (p.get('directory_url') or '').startswith('https://www.science.org/toc/science/')
+            for p in entries):
+        return None
+    return entries[0]
+
+
+def type_ready_for_review(record, protocol):
+    types = {p['article_type'] for p in record.get('publisher_records', []) if p.get('article_type')}
+    return (len(types) == 1 and types <= NON_TARGET_TYPES) or science_letter_entry(record, protocol) is not None
+
+
+def validate_non_target_type(record, events, decision, protocol=''):
     """An absent abstract is never evidence of a non-target article type."""
     types = {p['article_type'] for p in record.get('publisher_records', []) if p.get('article_type')}
     types.update(e['data']['article_type'] for e in events
                  if e['kind'] == 'publisher_type_observed'
                  and e['data'].get('doi') == record['doi'] and e['data'].get('article_type'))
+    check = decision['hard_checks']['type']
+    if check.get('basis_kind') == 'science_reader_letter':
+        entry = science_letter_entry(record, protocol)
+        if (not entry or types != {'Letters'} or decision['category'] != 'excluded'
+                or decision['hard_checks']['identity'].get('status') != 'verified'
+                or check.get('status') != 'verified' or check.get('value') != 'Letters'
+                or check.get('scope_unrelated') is not True or not (check.get('basis') or '').strip()
+                or entry['article_url'] not in decision.get('sources', [])):
+            raise ValueError('Science reader correspondence requires a verified section and individual scope review')
+        return
     # Journal-specific headings need an actual, identity-bound interpretation.
     # Do not treat an unfamiliar section name as non-research automatically.
     for event in events:
@@ -259,6 +291,8 @@ def validate_non_target_type(record, events, decision):
         if event['kind'] != 'publisher_type_mapping_reviewed' or mapping.get('doi') != record['doi']:
             continue
         original, canonical = mapping.get('official_type'), mapping.get('article_type')
+        if 'science_reader_letter' in protocol and (original or '').casefold() in {'letter', 'letters'}:
+            raise ValueError('Letter labels cannot be mapped to a generic non-target type')
         if (mapping.get('record_sha256') != digest(record) or not mapping.get('reason')
                 or not mapping.get('reviewer') or canonical not in NON_TARGET_TYPES
                 or original not in types):
@@ -277,7 +311,6 @@ def validate_non_target_type(record, events, decision):
         safe_url(source)
         types.remove(original)
         types.add(canonical)
-    check = decision['hard_checks']['type']
     if (decision['category'] != 'excluded' or len(types) != 1 or not types <= NON_TARGET_TYPES
             or check.get('status') != 'verified' or check.get('value') not in types):
         raise ValueError('Non-target exclusion requires an observed official non-target type and matching verified check')
@@ -584,8 +617,7 @@ class Workflow:
                           'request_stop': stop}
             t = time.monotonic()
             r = self.records[doi]
-            types = {p['article_type'] for p in r.get('publisher_records', []) if p.get('article_type')}
-            if len(types) == 1 and types <= NON_TARGET_TYPES:
+            if type_ready_for_review(r, self.protocol):
                 return doi, 'type_evidence_ready', time.monotonic()-t, w.log.pending
             try:
                 w.fetch_active()
@@ -656,8 +688,7 @@ class Workflow:
             w.__dict__ = {**self.__dict__, 'collection_doi': doi}
             r = self.records[doi]
             m = w.current_material()
-            types = {p['article_type'] for p in r.get('publisher_records', []) if p.get('article_type')}
-            if not m and not (len(types) == 1 and types <= NON_TARGET_TYPES):
+            if not m and not type_ready_for_review(r, self.protocol):
                 continue
             pack.append({'doi': doi, 'record': r, 'material': m})
             if len(pack) >= limit:
@@ -920,7 +951,7 @@ class Workflow:
             raise ValueError('No-abstract editorial exclusion requires explicit personally reviewed user verdict')
         typ = decision['hard_checks']['type']
         if decision.get('exclusion_basis') == 'publisher_non_target_type':
-            validate_non_target_type(r, self.log.events, decision)
+            validate_non_target_type(r, self.log.events, decision, self.protocol)
         if typ.get('basis_kind') == 'explicit_abstract_research_inference':
             declared_types = [p.get('article_type') for p in r.get('publisher_records', [])]
             declared_types.append(m.get('article_type') if m else None)

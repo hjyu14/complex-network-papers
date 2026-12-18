@@ -52,6 +52,8 @@
 
 - 核对 DOI、题名、期刊与白名单 ISSN。数学排版差异与实质题名变化分别处理；材料错配或不足不能靠哈希或 DOI 字符串消除。
 - 不收预印本、新闻、职业新闻、选文亮点、Editorial、勘误、撤稿、书评、讣告等明确非目标类型。Review、Perspective、Analysis、Resource 等不能自动类型排除；同名栏目须逐刊解释。Reply 排除，PRL 的研究 Letter 不因此排除。Accepted Paper 是状态，不是类型。
+- **明确非研究性栏目直接排除。** 整刊登记后，主代理逐篇核对出版方栏目、身份、题名及可见内容。栏目和可见信息足以确认属于读者来信、职业随笔、新闻、社论等非研究性内容且不在收录范围时，直接记为 `excluded`，保留官方链接、原栏目和具体理由。无需为此补找全文或要求用户亲自复核。已有明确非目标类型和已核验的栏目映射仍走原路径。
+- **Science 读者来信（`science_reader_letter`）**。仅对 Science 官方目录中 DOI 和题名匹配的 `Letters` 栏目启用。主代理核实是编辑通讯且内容明确与网络科学无关，方可按 `publisher_non_target_type` 排除。将官方文章链接列入 `sources`，在 `hard_checks.type` 中保留原栏目，填写 `status=verified`、`basis_kind=science_reader_letter`、`basis`（具体可见依据）和 `scope_unrelated=true`。不能凭缺摘要、访问受限、题名关键词或 Letter 字样直接排除。栏目冲突、可能包含原创研究或可能有网络科学贡献时继续按常规取证和审读。PRL 等研究 Letter 及其他期刊同名栏目不适用该路径。
 - 默认日期优先为明确首次在线发表日，其次纸刊日，再 published/issued；CSF／Physica A 按下述政策严格核验官方首次在线日。优先字段不完整时不补造日、不静默回退。未来日期或未解决冲突进入未决；卷期日、接收日与开放归档日不冒充发表日。
 - 已在线发表的 Online First／Article in Press 不需等待期号；缺少版本标签不是排除理由。
 - 已授权接收稿例外：出版社确认 Accepted Paper，首次发表日尚未确认时可用完整、非未来、窗口内接收日定窗，显示已接收，`published_date=null`。不计入已发表数。
