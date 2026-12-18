@@ -44,6 +44,8 @@ function renderSuggestion() {
   $("#suggestion").hidden = !paper;
   $("#suggestion-content").replaceChildren();
   if (!paper) return;
+  $("#suggestion-title").textContent = entry.recommended_on < state.data.window_end
+    ? tr("Latest reading pick", "最近荐读") : tr("Today’s reading pick", "今日荐读");
   $("#suggestion-date").textContent = tr(`Recommended ${entry.recommended_on}`, `推荐于 ${entry.recommended_on}`);
   const card = element("article", "suggestion-card");
   const body = element("div", "suggestion-body");
@@ -73,10 +75,19 @@ function renderSuggestion() {
     row.append(element("span", "reason-number", String(index + 1).padStart(2, "0")), text);
     reasons.append(row);
   });
-  reasons.append(element("p", "suggestion-audience", tr("For: ", "适合读者：") + tr(entry.audience.en, entry.audience.zh)));
+  const audience = tr(entry.audience.en, entry.audience.zh);
+  const prefix = /^(For\b|适合)/i.test(audience) ? "" : tr("For: ", "适合读者：");
+  reasons.append(element("p", "suggestion-audience", prefix + audience));
   body.append(intro, reasons);
   const footer = element("div", "suggestion-footer");
-  footer.append(element("p", "", entry.selection === "from_archive" ? tr("From the collection · original paper date shown above", "馆藏回选 · 原文日期如上") : tr("Newly added in this update", "本轮新收录")));
+  const addedNow = state.data.latest_update?.newly_included_dois?.includes(entry.doi);
+  const origin = entry.selection === "from_archive"
+    ? tr("From the collection · original paper date shown above", "馆藏回选 · 原文日期如上")
+    : addedNow ? tr("Newly added in this update", "本轮新收录")
+      : entry.recommended_on === state.data.window_end
+        ? tr("Added in today’s daily update", "今日常规更新收录")
+        : tr("Previous reading pick", "往期荐读");
+  footer.append(element("p", "", origin));
   const details = element("details");
   details.append(element("summary", "", tr("Reading basis & limitations", "审读依据与阅读提示")),
     element("p", "", tr(entry.reading_caveat.en, entry.reading_caveat.zh)));
@@ -115,7 +126,9 @@ function renderCollectionUpdate() {
   $("#period-update").title = update ? tr(`This update · ${update.date}`, `本次更新 · ${update.date}`) : "";
   if (!update) return;
   $("#collection-update-title").textContent = tr(`Latest update · ${update.date}`, `最近更新 · ${update.date}`);
-  $("#collection-update-counts").textContent = tr(
+  $("#collection-update-counts").textContent = update.kind === "historical_backfill"
+    ? tr(`${update.newly_included_count} papers added from earlier dates`, `历史补收 ${update.newly_included_count} 篇`)
+    : tr(
     `${update.newly_included_count} newly added · ${update.accepted_to_published_count} accepted manuscripts now published`,
     `新增收录 ${update.newly_included_count} 篇 · 接收转正式发表 ${update.accepted_to_published_count} 篇`);
   $("#read-update").disabled = update.dois.size === 0;
@@ -270,7 +283,7 @@ function renderPagination(pages) {
   nav.append(next);
 }
 function bindControls() {
-  const journalOrder = ["Nature", "Science", "NMI", "NCS", "NC", "NP", "PRX", "SA", "PNAS", "PRL", "CP", "PRResearch", "Chaos", "PRE"];
+  const journalOrder = ["Nature", "Science", "NMI", "NCS", "NC", "NP", "PRX", "SA", "PNAS", "PRL", "NHB", "NCities", "NEE"];
   const journals = [...state.data.journals].sort((a, b) => {
     const rank = (journal) => {
       const index = journalOrder.indexOf(journal.short);
@@ -336,7 +349,9 @@ function renderSnapshot() {
   $("#updated").textContent = tr(`Updated ${updated}`, `更新于 ${updated}`);
   const update = data.latest_update;
   $("#update-summary").hidden = !update;
-  if (update) $("#update-summary").textContent = tr(
+  if (update) $("#update-summary").textContent = update.kind === "historical_backfill"
+    ? tr(`Collection expansion · ${update.newly_included_count} earlier papers added`, `馆藏扩展 · 历史补收 ${update.newly_included_count} 篇`)
+    : tr(
     `Latest collection: ${update.newly_included_count} newly added · ${update.accepted_to_published_count} accepted manuscripts now published`,
     `最近一轮采集：新增 ${update.newly_included_count} 篇 · 接收转正式发表 ${update.accepted_to_published_count} 篇`);
   $("#featured-list").replaceChildren(...featured.slice(0, 6).map(featureCard));

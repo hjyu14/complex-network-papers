@@ -397,13 +397,66 @@ def publication_transitions(papers, audits, histories):
     return transitions
 
 
-def build_release(runs):
+def collection_selection(release, runs):
+    pin = json.loads(Path(release).read_text(encoding='utf8')).get('collection_selection')
+    if pin is None:
+        return None
+    path = ROOT/'config/collection-selection.json'
+    if pin != {'file': 'config/collection-selection.json', 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}:
+        raise ValueError('Collection selection pin mismatch')
+    scope = json.loads(path.read_text(encoding='utf8'))
+    names = [run.relative_to(ROOT).as_posix() for run in runs]
+    if (scope['version'] != 'collection-selection-1' or not scope['authorization']
+            or scope['baseline_run'] not in names or scope['backfill_run'] not in names
+            or names.index(scope['baseline_run']) + 1 != names.index(scope['backfill_run'])):
+        raise ValueError('Invalid collection selection baseline')
+    protocol = ROOT/scope['backfill_run']/'inputs/screening-protocol.md'
+    if hashlib.sha256(protocol.read_bytes()).hexdigest() != scope['protocol_sha256']:
+        raise ValueError('Selection protocol mismatch')
+    return scope
+
+
+def verify_selection_baseline(scope, candidates, retired):
+    # Evaluate at the original cutoff, before later assessments replace earlier ones.
+    baseline = {doi: v for doi, v in candidates.items() if v['decision']
+                and v['decision']['category'] in {'core', 'transferable_application'}}
+    if digest({doi: digest(v['decision']) for doi, v in baseline.items()}) != scope['baseline_sha256']:
+        raise ValueError('Historical selection assessment set changed')
+    active = {doi for doi, v in baseline.items() if v['record']['journal'] not in retired}
+    if set(scope['decisions']) != active or any(
+            row['code'] not in {'A','B','E','X','M'} or not row['reason'].strip()
+            for row in scope['decisions'].values()):
+        raise ValueError('Incomplete historical selection')
+
+
+def verify_reader_selection(scope, candidates, retired):
+    """Bind the display revision to the original selection plus its backfill."""
+    revision = scope['reader_selection']
+    previous = {
+        doi: digest(v['decision']) for doi, v in candidates.items()
+        if v['decision'] and v['decision']['category'] in {'core', 'transferable_application'}
+        and v['record']['journal'] not in retired
+        and scope['decisions'].get(doi, {}).get('code') not in {'E', 'X', 'M'}
+    }
+    removed = revision['removed']
+    if (not revision['authorization'].strip() or digest(previous) != revision['input_sha256']
+            or not removed.keys() <= previous.keys()
+            or any(not reason.strip() for reason in removed.values())
+            or digest(sorted(previous.keys() - removed.keys())) != revision['retained_sha256']):
+        raise ValueError('Reader selection does not match reviewed papers')
+
+
+def build_release(runs, *, selection=None):
     if not runs or len(runs) != len({Path(p).resolve() for p in runs}):
         raise ValueError('Select distinct runs')
     if len(runs) == 1:
         return build_snapshot(runs[0])
     notes = json.loads((ROOT/'config/publication-notes.json').read_text(encoding='utf-8'))
     display = json.loads((ROOT/'config/sources.json').read_text(encoding='utf-8'))
+    retired = {j['short']:j for j in selection['retired']} if selection else {}
+    active = {j['short'] for j in display['journals']}
+    if selection and (active & retired.keys() or set(display['featured_journals']) != active):
+        raise ValueError('Active and retired journal lists disagree with Spotlight')
     papers, candidates, coverage, inputs = {}, {}, {}, []
     coverage_parts = {}
     windows = []
@@ -474,6 +527,12 @@ def build_release(runs):
             candidates[doi] = value
             if record.get('publisher_records'):
                 verified_dois.setdefault(record['journal'],set()).add(doi)
+        if selection and relative == selection['baseline_run']:
+            if current_window[1] != selection['cutoff']:
+                raise ValueError('Selection cutoff mismatch')
+            verify_selection_baseline(selection, candidates, retired)
+        if selection and relative == selection['backfill_run'] and 'reader_selection' in selection:
+            verify_reader_selection(selection, candidates, retired)
         for paper in part['papers']:
             doi = paper['doi']
             if doi in papers and papers[doi] != paper:
@@ -509,15 +568,18 @@ def build_release(runs):
     # Every displayed journal must span the advertised range, without an uncollected gap.
     for c in merged_coverage:
         if (min(v['window_start'] for v in c['windows']),
-                max(v['window_end'] for v in c['windows'])) != window:
+                max(v['window_end'] for v in c['windows'])) != (
+                    window[0], selection['cutoff'] if c['journal'] in retired else window[1]):
             raise ValueError('Journal coverage does not span the release window: '+c['journal'])
     coverage = {c['journal']: c for c in merged_coverage}
     if set(notes['papers']) != set(papers):
         raise ValueError('Notes must match exactly the selected release inclusion union')
-    journals = {j['short']: j for j in display['journals']}
+    journals = {**retired, **{j['short']: j for j in display['journals']}}
     used = {v['record']['journal'] for v in candidates.values()} | set(coverage)
     if not used <= set(journals):
         raise ValueError('Selected release journal missing from display whitelist')
+    if selection and set(coverage) != set(journals):
+        raise ValueError('Missing selected journal coverage')
     for p in papers.values():
         j = journals[p['journal_short']]
         if not set(p['issns']) & set(j['issns']) or p['journal'] != j['name']:
@@ -525,14 +587,38 @@ def build_release(runs):
         p['featured'] = j['short'] if j['short'] in display['featured_journals'] else None
         p['retrieved_by'] = ['Explicitly selected journal inventories; DOI-bound reviewed evidence']
     transitions = publication_transitions(papers, overlap_audits, histories)
-    latest_transitions = sorted(doi for doi, value in transitions.items() if value['source_run'] == relative)
+    # All frozen inputs, authors, notes and transitions have been checked above.
+    # This is a display decision, never a replacement scientific assessment.
+    archived = []
+    if selection:
+        coverage = {k:v for k,v in coverage.items() if k in active}
+        removed = selection.get('reader_selection', {}).get('removed', {})
+        for doi,p in list(papers.items()):
+            code = ('retired' if p['journal_short'] in retired else
+                    'E' if doi in removed else
+                    selection['decisions'].get(doi, {}).get('code'))
+            if code in {'retired','E','X','M'}:
+                keys = ('doi','journal_short','assessment_sha256','publication_status','accepted_date',
+                        'published_date','publication_transition','scope_authority','scope_class',
+                        'editorial_support_sha256','entry_kind','scope_exception','article_type',
+                        'review_evidence_kind','review_evidence_sha256','material_sha256')
+                archived.append({'reason_code': code, **{k:p[k] for k in keys if k in p}})
+                del papers[doi]
+        newly_included &= papers.keys()
+    latest_transitions = sorted(doi for doi, value in transitions.items()
+                                if value['source_run'] == relative and doi in papers)
     latest_update = {'run': relative, 'reviewed_at': w.log.events[-1]['at'],
                      'newly_included_count': len(newly_included),
                      'newly_included_dois': sorted(newly_included),
                      'accepted_to_published_count': len(latest_transitions),
                      'accepted_to_published_dois': latest_transitions}
     rows = sorted(papers.values(), key=lambda p: (p['date'], p['doi']), reverse=True)
+    if selection and relative == selection['backfill_run']:
+        latest_update['kind'] = 'historical_backfill'
     counts = Counter(v['decision']['category'] for v in candidates.values() if v['decision'] is not None)
+    for row in archived:
+        counts[row['scope_class']] -= 1
+        counts['outside_selection'] += 1
     waiting = sorted(doi for doi, value in candidates.items() if 'aps_deferral' in value)
     if waiting:
         counts['aps_accepted_awaiting_publication'] = len(waiting)
@@ -560,10 +646,15 @@ def build_release(runs):
             'Coverage flags preserve original source-relative enumeration limits; separately pinned supplemental evidence is retained in run_inputs.',
             'Assistant screening of authorized evidence and explicit user decisions; not full-text expert review.'],
         'papers': rows}
+    if selection:
+        snapshot['collection_selection'] = {'cutoff':selection['cutoff'], 'sha256':digest(selection),
+            'outside_selection':dict(Counter(p['reason_code'] for p in archived))}
     if overlap_audits:
         snapshot['carryover_audits'] = [{k:a[k] for k in ['current_run','candidate_sha256',
             'previous_publications','counts','limitations']} | {'audit_sha256':digest(a)} for a in overlap_audits]
     audit = {k:v for k,v in snapshot.items() if k not in {'papers','categories','journals','coverage','featured_journals','source'}}
+    if selection:
+        audit['archived_assessments'] = sorted(archived, key=lambda p:p['doi'])
     audit['included_assessments'] = [{k:p[k] for k in ['doi','scope_class','publication_status',
         'assessment_sha256','input_sha256','material_sha256','review_evidence_kind','review_evidence_sha256',
         'rule_sha256','scope_authority','author_metadata_status','author_metadata_sha256']} for p in rows]
@@ -579,7 +670,8 @@ def main():
     parser.add_argument('--release', default='config/release.json', help='Explicit list of completed run directories')
     parser.add_argument('--check', action='store_true', help='Verify public snapshot matches the audited inputs without rewriting it')
     args = parser.parse_args()
-    artifacts = build_release(selected_runs(ROOT/args.release))
+    runs = selected_runs(ROOT/args.release)
+    artifacts = build_release(runs, selection=collection_selection(ROOT/args.release, runs))
     from daily_suggestions import attach_suggestions
     artifacts = attach_suggestions(artifacts, ROOT/'config/daily-suggestions.json', ROOT,
                                    as_of=artifacts['papers.json']['window_end'])

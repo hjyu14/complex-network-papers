@@ -32,7 +32,8 @@
 - `config/review-collection.json`：钉住历史、补充及每周增量综述选集；`weekly_review_policy` 指向 `sources.json.review_journals` 白名单。零新增检查也保留正式记录，不伪造增量来源。
 - `reports/reviews/nrp-history-2026-11-08/` 与 `nrp-weekly-<date>-<id>/`：NRP历史来源与每周增量，采用相同冻结、目录／审核日志和证据约定；逐刊截止日独立保存。
 - `config/release.json`：直接选定原始轮，并钉住各轮 `publication.json`。该文件列出有序修订及作者、补证来源；不嵌套发布视图。
-- `config/publication-notes.json`：当前中英文短说明与主题，按 DOI 绑定正式判断。
+- `config/collection-selection.json`：由 release 钉住的历史展示选择，绑定复筛时的纳入集合、原判断哈希、停收刊身份与逐篇理由。原始审核和作者来源保留。
+- `config/publication-notes.json`：原始轮有效纳入并集的中英文短说明与主题，按 DOI 绑定正式判断，包括后来停止展示的条目。
 - `config/daily-suggestions.json`：按日期保存原创双语荐读及历史，绑定原始发布清单、判断与材料；与摘要缓存分离，执行约定见发布文档。
 - `site/data/`：唯一当前网站快照，不是审核记录的来源。
 - `site/changelog.html`：面向读者的双语网站更新日志，维护约定见发布文档；不替代正式文献审核日志，未上线的预览不计作发布。

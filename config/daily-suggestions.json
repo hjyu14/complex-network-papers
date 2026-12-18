@@ -5667,6 +5667,85 @@
         "read_scope": "Complete main text, Appendices A-E, equations and Figures 1-13; rendered visual checks. Code and numerical experiments were not independently reproduced.",
         "reviewed_at": "2026-10-06T15:43:21+08:00"
       }
+    },
+    {
+      "doi": "10.1073/pnas.2621837123",
+      "recommended_on": "2026-12-17",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-16-to-17-01",
+      "publication_sha256": "13aac0048b2bad10453221491dc23c0d346ce6a915f2aae4c3e09ae2f9b24a3c",
+      "assessment_sha256": "74cc191f7524b7122138e5f2c19a9f2c43ba3886f3bcf327ce6db5b7bd5e9857",
+      "input_sha256": "f4d967f3d29912079b00a6a86ded7d1ddbf6e3d162cb4943239f17db2d5596c6",
+      "evidence_sha256": "0dd9a9794c8b100eb2aaa6d6603ccdf4af395483bcedf7fae1e9223f02dfa3eb",
+      "review_evidence_kind": "fulltext",
+      "reviewed_at": "2026-12-17T21:42:59.494595+08:00",
+      "question": {
+        "en": "After both players defect, how often can they risk cooperating again? What changes when the same 51 players move from a star to a cycle?",
+        "zh": "双方都背叛后，以多大概率重新合作，策略还能保持稳健？把同样的 51 人从星形网络排成一个环，答案会变吗？"
+      },
+      "reading_comment": {
+        "en": [
+          "Start with Figure 4. In the repeated prisoner’s dilemma, a CSDT player keeps their own last move when the other player cooperates. After a defection, the response depends on what both players did.",
+          "Suppose a player who cooperated and got exploited always retaliates next round. After mutual defection, the highest probability of returning to cooperation covered by the authors’ guarantee is about 37.1% on the star and just 5.7% on the cycle. The payoffs are identical."
+        ],
+        "zh": [
+          "先看图 4。在重复囚徒困境中，采用 CSDT 策略的人遇到对方合作，就沿用自己上一轮的行动。遇到对方背叛，则要看自己上一轮做了什么。",
+          "假设自己合作却遭到背叛时，下一轮一定选择背叛。现在看双方都背叛的情形。按作者给出的条件，在同一套收益下，下一轮重新合作的概率上限在星形网络上约为 37.1%，在环形网络上仅约为 5.7%。"
+        ]
+      },
+      "reasons": [
+        {
+          "heading": {
+            "en": "Read the two axes together",
+            "zh": "两种宽容彼此制约"
+          },
+          "text": {
+            "en": "Equation (5) links two choices. The more often you forgive a partner who exploited you, the less room the bound leaves for restarting cooperation after mutual defection.",
+            "zh": "式（5）把两种选择联系起来。自己单方面吃亏后越愿意继续合作，双方都背叛后，仍能保证稳健的合作概率上限就越低。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Trace the difference back to the graph",
+            "zh": "从图上的边追到策略上限"
+          },
+          "text": {
+            "en": "Follow the random walks in the Methods back to Figure 4. How long they take to meet determines a structural coefficient that sets the slope of the boundary.",
+            "zh": "沿着方法部分的随机游走推导回看图 4。不同节点出发的游走何时相遇、合并，决定了结构系数，进而改变蓝色区域的边界斜率。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Ask what robustness buys",
+            "zh": "稳健意味着什么"
+          },
+          "text": {
+            "en": "The authors compare a single mutant’s chance of taking over with its chance under neutral drift. A wider blue region certifies more strategies. It tells us little by itself about how often people cooperate.",
+            "zh": "作者把单个突变者取代整个群体的概率与中性漂变基准比较。蓝色区域越大，能证明稳健的策略就越多。仅凭面积，无法判断哪个网络的实际合作率更高。"
+          }
+        }
+      ],
+      "audience": {
+        "en": "For readers studying evolutionary games, random walks or how network structure shapes direct reciprocity.",
+        "zh": "适合研究演化博弈、随机游走，或关心网络结构如何影响直接互惠的读者。"
+      },
+      "reading_caveat": {
+        "en": "Read the PNAS article and methods and checked Figures 1–6 in the 11-page published PDF. The two bounds follow from Eq. (5) at pCD = 0 using Fig. 4A,D. The guarantee is sufficient, to first order under weak selection with death–birth updating and vanishing action errors. Drift and indirect invasion remain possible. Simulations were not independently reproduced.",
+        "zh": "已读 PNAS 正式版正文与方法，核对了 11 页 PDF 中的图 1–6。两项上限按图 4A、4D 的参数，令 pCD = 0 代入式（5）计算。这里采用死亡–出生更新，行动失误率趋于零。该判据是弱选择一阶近似下的充分条件，仍可能发生随机漂变和间接入侵。未独立复现模拟。"
+      },
+      "screening_evidence_kind": "abstract",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2621837123",
+        "title": "Cooperate-stay, defect-tolerate: Evolutionary robustness in repeated games on networks",
+        "version": "PNAS 123 (51), e2621837123 (2026), version of record, published online 2026-12-16",
+        "source_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2621837123?download=true",
+        "source_kind": "publisher_fulltext",
+        "pages": 11,
+        "sha256": "479071a0e33feed0d35fc1b23c93e757a14310bddc5520ff4f30eee0d054930f",
+        "reviewed_at": "2026-12-17T21:42:59.494595+08:00",
+        "read_scope": "Read the publisher HTML main text, discussion and mathematical methods. Checked the 11-page version of record and visually inspected Figs. 1–6 on PDF pp. 3–7. Recalculated the Fig. 4A,D intercepts from Eq. (5). No independent replication of simulations or symbolic calculations."
+      },
+      "supersedes_sha256": "9bbaeab5ccbe87538505825bed4b5f17c406949eb60f24274ea8c8882bf981a0"
     }
   ]
 }

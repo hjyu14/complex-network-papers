@@ -11,6 +11,39 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
 from publish_snapshot import author_record, editorial_reference, continued_editorial_reference, publication_evidence, ROOT
 from screen_candidates import digest
 
+class SelectionTests(unittest.TestCase):
+    def test_reader_selection_binds_baseline_and_backfill(self):
+        from publish_snapshot import verify_reader_selection
+        candidates = {d: {'record': {'journal': j}, 'decision': {'doi': d, 'category': 'core'}}
+                      for d,j in [('a','N'),('b','NCities'),('c','N'),('d','PRE')]}
+        revision = {'authorization':'Confirmed',
+                    'input_sha256':digest({d:digest(candidates[d]['decision']) for d in 'ab'}),
+                    'retained_sha256':digest(['a']), 'removed':{'b':'Outside selection'}}
+        scope = {'decisions':{'a':{'code':'A'},'c':{'code':'X'}}, 'reader_selection':revision}
+        verify_reader_selection(scope, candidates, {'PRE'})
+        for bad in [{}, {'b':''}, {'a':'Changed'}, {'c':'Already hidden'}, {'z':'Unknown'}]:
+            with self.assertRaisesRegex(ValueError,'Reader selection'):
+                verify_reader_selection(dict(scope,reader_selection=dict(revision,removed=bad)), candidates, {'PRE'})
+        candidates['b']['decision']['category'] = 'transferable_application'
+        with self.assertRaisesRegex(ValueError,'Reader selection'):
+            verify_reader_selection(scope, candidates, {'PRE'})
+
+    def test_baseline_binds_assessments_and_all_active_decisions(self):
+        from publish_snapshot import verify_selection_baseline
+        decisions = {d: {'doi':d,'category':'core'} for d in ('a','b')}
+        candidates = {d: {'record':{'journal':j}, 'decision':decisions[d]}
+                      for d,j in [('a','N'),('b','retired')]}
+        scope = {'baseline_sha256': digest({k:digest(v) for k,v in decisions.items()}),
+                 'decisions': {'a':{'code':'X','reason':'Scope unresolved'}}}
+        verify_selection_baseline(scope, candidates, {'retired'})
+        for bad in [{}, {'a':{'code':'Z','reason':'Invalid'}}, {'a':{'code':'M','reason':''}}]:
+            with self.assertRaisesRegex(ValueError,'Incomplete'):
+                verify_selection_baseline(dict(scope,decisions=bad), candidates, {'retired'})
+        decisions['b']['category'] = 'excluded'
+        with self.assertRaisesRegex(ValueError,'changed'):
+            verify_selection_baseline(scope, candidates, {'retired'})
+
+
 class AuthorMetadataTests(unittest.TestCase):
     def setUp(self):
         self.record = {'doi':'10.1/test', 'title':'Test', 'issns':['0000-0001']}

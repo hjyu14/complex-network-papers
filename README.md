@@ -24,7 +24,7 @@ Studies of specific systems are included when network organization is a central 
 
 ## Journals and Spotlight
 
-Spotlight displays included papers from the following ten journals. The homepage shows the latest six; the Spotlight link opens the full Spotlight list. This is a display grouping, not a quality ranking, and all papers follow the same inclusion criteria.
+Spotlight and the main collection cover the same thirteen journals. The homepage highlights the six most recent papers. We select work that advances network science or offers evidence about network organization or dynamics that readers outside the application domain can learn from.
 
 - Nature
 - Nature Physics
@@ -36,13 +36,9 @@ Spotlight displays included papers from the following ten journals. The homepage
 - Physical Review Letters
 - Science Advances
 - Proceedings of the National Academy of Sciences
-
-The complete list also includes papers from:
-
-- Communications Physics
-- Physical Review Research
-- Physical Review E
-- Chaos: An Interdisciplinary Journal of Nonlinear Science
+- Nature Human Behaviour
+- Nature Cities
+- Nature Ecology & Evolution
 
 ## Current coverage and limitations
 

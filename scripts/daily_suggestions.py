@@ -10,7 +10,7 @@ from publication_view import publication_workflow
 from screen_candidates import digest
 
 
-def validate_suggestions(config, papers, sources, *, as_of):
+def validate_suggestions(config, papers, sources, *, as_of, archived=(), cutoff=None):
     shapes = {'daily-suggestions-1': {'version', 'entries'},
               'daily-suggestions-2': {'version', 'entries', 'revisions'}}
     if config.get('version') not in shapes or set(config) != shapes[config['version']]:
@@ -22,27 +22,39 @@ def validate_suggestions(config, papers, sources, *, as_of):
     required = {'doi', 'recommended_on', 'selection', 'source_run', 'publication_sha256',
                 'assessment_sha256', 'input_sha256', 'evidence_sha256', 'review_evidence_kind',
                 'reviewed_at', 'question', 'reasons', 'audience', 'reading_caveat'}
-    seen_dois, seen_dates = set(), set()
+    seen_dois = set()
     fulltext_fields = {'screening_evidence_kind', 'fulltext_review', 'reading_comment'}
     active = {}
     for entry in entries:
-        if entry['doi'] in seen_dois or entry['recommended_on'] in seen_dates:
+        if entry['doi'] in seen_dois or entry['recommended_on'] in active:
             raise ValueError('Recommend each DOI once and at most one paper per date')
-        seen_dois.add(entry['doi']); seen_dates.add(entry['recommended_on'])
-        active[entry['doi']] = entry
+        seen_dois.add(entry['doi'])
+        active[entry['recommended_on']] = entry
     for entry in revisions:
-        prior = active.get(entry['doi'])
+        prior = active.get(entry['recommended_on'])
         if (not prior or entry.get('supersedes_sha256') != digest(prior)
                 or any(entry[k] != prior[k] for k in ('recommended_on', 'selection'))):
             raise ValueError('Recommendation revision must bind its exact predecessor and original date')
+        if entry['doi'] != prior['doi']:
+            # A selection change may retire the pick on the cutoff day itself.
+            if (entry['recommended_on'] != cutoff or prior['doi'] not in archived
+                    or entry['doi'] in seen_dois or entry['doi'] in archived or entry['doi'] not in papers
+                    or entry['source_run'] != prior['source_run'] or entry['review_evidence_kind'] != 'fulltext'):
+                raise ValueError('Replacement requires an archived cutoff-day pick and a fresh full-text pick')
+            seen_dois.add(entry['doi'])
         revision_time = datetime.fromisoformat(entry['reviewed_at'])
         prior_time = datetime.fromisoformat(prior['reviewed_at'])
         if revision_time.tzinfo is None or prior_time.tzinfo is None:
             raise ValueError('Reading timestamp must include a time zone')
         if revision_time < prior_time:
             raise ValueError('Recommendation revision cannot predate its predecessor')
-        active[entry['doi']] = entry
-    latest_date = max((e['recommended_on'] for e in active.values()), default=None)
+        active[entry['recommended_on']] = entry
+    # Keep validating the complete recommendation chain, including archived sources.
+    visible = [e for e in active.values() if e['doi'] not in archived]
+    if any(e['doi'] in archived and (not cutoff or e['recommended_on'] > cutoff)
+           for e in active.values()):
+        raise ValueError('New recommendation outside the selected collection')
+    latest_date = max((e['recommended_on'] for e in visible), default=None)
 
     def bilingual(value, limit):
         if (not isinstance(value, dict) or set(value) != {'en', 'zh'}
@@ -85,7 +97,7 @@ def validate_suggestions(config, papers, sources, *, as_of):
         reviewed = datetime.fromisoformat(entry['reviewed_at'])
         if reviewed.tzinfo is None or reviewed.astimezone(ZoneInfo('Asia/Shanghai')).date().isoformat() > day:
             raise ValueError('Reading timestamp must precede publication of the recommendation')
-        current = entry is active[doi] and day == latest_date
+        current = entry is active[day] and day == latest_date
         if current and doi not in papers:
             raise ValueError('The current suggestion must be in the reviewed public paper list')
         if current and (papers[doi].get('publication_status') != 'published'
@@ -132,7 +144,7 @@ def validate_suggestions(config, papers, sources, *, as_of):
             if not isinstance(reason, dict) or set(reason) != {'heading', 'text'}:
                 raise ValueError('Invalid reading reason')
             bilingual(reason['heading'], 15); bilingual(reason['text'], 80)
-    return sorted(active.values(), key=lambda e: e['recommended_on'], reverse=True)
+    return sorted(visible, key=lambda e: e['recommended_on'], reverse=True)
 
 
 def attach_suggestions(artifacts, config_path, root, *, as_of):
@@ -153,10 +165,14 @@ def attach_suggestions(artifacts, config_path, root, *, as_of):
             for decision in decisions:
                 sources[(relative, digest(decision))] = {'decision': decision, 'publication_sha256': manifest_hash}
     snapshot = artifacts['papers.json']
-    entries = validate_suggestions(config, {p['doi']: p for p in snapshot['papers']}, sources, as_of=as_of)
+    archived = {r['doi'] for r in artifacts['screening-report.json'].get('archived_assessments', [])}
+    entries = validate_suggestions(config, {p['doi']: p for p in snapshot['papers']}, sources,
+                                   as_of=as_of, archived=archived,
+                                   cutoff=snapshot.get('collection_selection', {}).get('cutoff'))
     snapshot['daily_suggestions'] = entries
     if config.get('revisions'):
-        snapshot['daily_suggestions_history'] = config['entries'] + config['revisions']
+        snapshot['daily_suggestions_history'] = [e for e in config['entries'] + config['revisions']
+                                                   if e['doi'] not in archived]
     snapshot['daily_suggestions_sha256'] = digest(config)
     artifacts['screening-report.json']['daily_suggestions_sha256'] = digest(config)
     return artifacts

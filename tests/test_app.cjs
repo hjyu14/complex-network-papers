@@ -36,6 +36,14 @@ class Node {
   scrollIntoView() {}
 }
 const collectionConfig = JSON.parse(fs.readFileSync(path.join(__dirname, '../config/sources.json'), 'utf8'));
+const selection = JSON.parse(reportText('config/collection-selection.json'));
+function historicalAssessments(data) {
+  const audit = JSON.parse(reportText('site/data/screening-report.json'));
+  assert.deepEqual(audit.collection_selection, data.collection_selection);
+  const records = data.papers.concat(audit.archived_assessments);
+  assert.equal(new Set(records.map(p=>p.doi)).size, records.length);
+  return records;
+}
 // The published September fixture remains bound to its frozen nine-journal inputs.
 const config = JSON.parse(fs.readFileSync(path.join(__dirname, '../reports/runs/2026-09/inputs/sources.json'), 'utf8'));
 const topics = JSON.parse(fs.readFileSync(path.join(__dirname, '../config/publication-notes.json'), 'utf8'));
@@ -250,14 +258,12 @@ test('relative date labels disclose the snapshot cutoff and retain inclusive sev
 test('reader-facing journal groups match the configured spotlight scope', () => {
   const rules = fs.readFileSync(path.join(__dirname, '../site/rules.html'), 'utf8');
   const groups = [...rules.matchAll(/<h3>(.*?)<\/h3>\s*<ul class="rules-journals">(.*?)<\/ul>/g)];
-  assert.deepEqual(groups.map(g => g[1]), ['Spotlight journals', 'Other included journals', 'Spotlight 期刊', '其他收录期刊']);
-  const names = group => [...group[2].matchAll(/<li>(.*?)<\/li>/g)].map(m => m[1]);
+  assert.deepEqual(groups.map(g => g[1]), ['Spotlight journals', 'Spotlight 期刊']);
+  const names = group => [...group[2].matchAll(/<li>(.*?)<\/li>/g)].map(m => m[1].replaceAll('&amp;', '&'));
   const featured = collectionConfig.journals.filter(j => collectionConfig.featured_journals.includes(j.short)).map(j => j.name).sort();
-  const other = collectionConfig.journals.filter(j => !collectionConfig.featured_journals.includes(j.short)).map(j => j.short === 'Chaos' ? 'Chaos' : j.name).sort();
+  assert.equal(featured.length, collectionConfig.journals.length);
   assert.deepEqual(names(groups[0]).sort(), featured);
-  assert.deepEqual(names(groups[1]).sort(), other);
-  assert.deepEqual(names(groups[2]).sort(), featured);
-  assert.deepEqual(names(groups[3]).sort(), other);
+  assert.deepEqual(names(groups[1]).sort(), featured);
   assert.doesNotMatch(rules, /original nine|additional four|原九刊|新增四刊|尚未开始|have not yet begun/);
   assert.match(rules, /not a quality ranking/);
   assert.match(rules, /不代表质量排名/);
@@ -379,14 +385,17 @@ test('journal display uses PNAS and Chaos and otherwise full names', async () =>
   assert.deepEqual(node('#journal').children.map((n)=>n.textContent).sort(),config.journals.map((j)=>['PNAS','Chaos'].includes(j.short)?j.short:j.name).sort());
   const {context,node:expandedNode} = setup('newflow-1', collectionConfig); await ready();
   assert.equal(vm.runInContext('journalLabel({journal_short:"Chaos",journal:"Chaos: An Interdisciplinary Journal of Nonlinear Science"})',context),'Chaos');
-  expandedNode('#journal').events.change({target:{value:'Chaos'}});
-  assert.match(expandedNode('#result-count').textContent,/ · Chaos$/);
+  expandedNode('#journal').events.change({target:{value:'NEE'}});
+  assert.match(expandedNode('#result-count').textContent,/ · Nature Ecology & Evolution$/);
 });
 
-test('published full-text commentary renders bilingually with its actual reading basis', async () => {
+test('archived full-text commentary retains its bilingual reading basis outside the public selection', async () => {
   const {node,context,data} = setup(); await ready();
   const snapshot = JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
-  const entry = snapshot.daily_suggestions.find(e => e.recommended_on === '2026-10-30');
+  const history = JSON.parse(reportText('config/daily-suggestions.json'));
+  const entry = [...history.entries, ...history.revisions].find(e => e.recommended_on === '2026-10-30' && e.review_evidence_kind === 'fulltext');
+  assert.ok(Object.hasOwn(selection.reader_selection.removed, entry.doi));
+  assert.ok(![...snapshot.daily_suggestions,...snapshot.daily_suggestions_history].some(e => e.doi===entry.doi));
   assert.equal(entry.review_evidence_kind,'fulltext');
   assert.equal(entry.reasons.length,3);
   data.daily_suggestions = [{...entry,doi:data.papers[0].doi}];
@@ -406,20 +415,20 @@ test('journal filter order is independent of spotlight membership', async () => 
   const data = JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
   assert.deepEqual(data.journals.map(j=>j.short).sort(),collectionConfig.journals.map(j=>j.short).sort());
   for (const short of ['CP','PRResearch','PRE','Chaos']) {
-    assert.ok(collectionConfig.journals.some(j=>j.short===short));
+    assert.ok(!collectionConfig.journals.some(j=>j.short===short));
     assert.ok(!collectionConfig.featured_journals.includes(short));
-    assert.ok(data.journals.some(j=>j.short===short));
-    assert.ok(data.papers.some(p=>p.journal_short===short));
-    assert.ok(data.papers.filter(p=>p.journal_short===short).every(p=>p.featured===null));
+    assert.ok(!data.journals.some(j=>j.short===short));
+    assert.ok(!data.papers.some(p=>p.journal_short===short));
+    assert.ok(historicalAssessments(data).some(p=>p.journal_short===short && p.reason_code==='retired'));
   }
   const expanded = setup('newflow-1',collectionConfig); await ready();
   const options = expanded.node('#journal').children;
-  assert.deepEqual(options.map(n=>n.value), ['Nature','Science','NMI','NCS','NC','NP','PRX','SA','PNAS','PRL','CP','PRResearch','Chaos','PRE']);
+  assert.deepEqual(options.map(n=>n.value), ['Nature','Science','NMI','NCS','NC','NP','PRX','SA','PNAS','PRL','NHB','NCities','NEE']);
   assert.equal(options[5].textContent, 'Nature Physics');
   assert.equal(options[7].textContent, 'Science Advances');
   assert.equal(options[8].textContent, 'PNAS');
-  assert.equal(options[10].textContent, 'Communications Physics');
-  assert.equal(expanded.node('#scope-control').hidden,false);
+  assert.equal(options[10].textContent, 'Nature Human Behaviour');
+  assert.ok(data.papers.every(p=>p.featured===p.journal_short));
 });
 
 test('failure UI also switches language', async () => {
@@ -493,12 +502,13 @@ test('published artifact has consistent rules, date bounds, counts and unique DO
   assert.equal(new Set(data.papers.map(p => p.doi)).size, data.papers.length);
   assert.ok(data.papers.every(p => p.date >= data.window_start && p.date <= data.window_end && !('abstract' in p)));
   assert.equal((Date.parse(data.window_end) - Date.parse(data.window_start)) / 86400000 + 1,data.window_days);
-  assert.equal(data.coverage.length,14);
+  assert.deepEqual(data.coverage.map(c=>c.journal).sort(), collectionConfig.journals.map(j=>j.short).sort());
   assert.equal(data.coverage.find(q => q.journal === 'NC').candidate_inventory_complete,false);
   const waitingForPublication = data.screening_counts.aps_accepted_awaiting_publication ?? 0;
   assert.equal(waitingForPublication, (data.latest_update.aps_accepted_awaiting_publication_dois ?? []).length);
   assert.equal(data.screening_counts.excluded + data.papers.length + data.screening_counts.review
-    + data.screening_counts.deferred_unassessed + waitingForPublication, data.candidate_count);
+    + data.screening_counts.deferred_unassessed + waitingForPublication + audit.archived_assessments.length, data.candidate_count);
+  assert.equal(data.screening_counts.outside_selection, audit.archived_assessments.length);
   assert.equal(data.published_count,data.papers.filter(paper=>paper.publication_status==='published').length);
   assert.equal(data.accepted_count,data.papers.filter(paper=>paper.publication_status==='accepted').length);
 });
@@ -582,7 +592,7 @@ test('editor-selected related readings are not advertised as core transferable m
   const translated=vm.runInContext('paperCard({...state.papers[0],scope_class:"transferable_application",entry_kind:"editorial_related_reading"})',context).children.at(-1);
   assert.ok(translated.children.some(n=>/编辑选入的延伸阅读/.test(n.textContent)));
   const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
-  const related=data.papers.filter(p=>p.scope_exception);
+  const related=historicalAssessments(data).filter(p=>p.scope_exception);
   assert.deepEqual(related.map(p=>p.doi).sort(),['10.1073/pnas.2611888123','10.1103/kwr4-pzn2','10.1103/qnhv-yp69','10.1103/vxkg-41kp'].sort());
   assert.ok(related.every(p=>p.scope_authority==='human user in current conversation' && p.editorial_support_sha256 && p.entry_kind==='editorial_related_reading'));
 });
@@ -628,7 +638,27 @@ test('public export has notes for exactly the current included DOIs and preserve
     for (const [doi,decision] of releaseDecisions(input)) latest.set(doi,decision);
   }
   const included=[...latest.values()].filter(d => ['core','transferable_application'].includes(d.category));
-  assert.deepEqual(data.papers.map(p => p.doi).sort(),included.map(d => d.doi).sort());
+  assert.deepEqual(historicalAssessments(data).map(p => p.doi).sort(),included.map(d => d.doi).sort());
+  const decisions = Object.entries(selection.decisions);
+  const retained = decisions.filter(([,r])=>['A','B'].includes(r.code)).map(([doi])=>doi);
+  const expansion = data.run_inputs.find(i=>i.run===selection.backfill_run);
+  const additions = [...releaseDecisions(expansion).values()].filter(d=>d.category==='core').map(d=>d.doi);
+  assert.equal(retained.length,89);
+  assert.equal(additions.length,9);
+  const removed = new Set(Object.keys(selection.reader_selection.removed));
+  const selected = [...retained,...additions].filter(doi=>!removed.has(doi));
+  assert.equal(removed.size,27);
+  assert.equal(selected.length,71);
+  assert.equal(additions.filter(doi=>!removed.has(doi)).length,7);
+  assert.ok(data.papers.every(p=>!removed.has(p.doi)));
+  for (const doi of ['10.1038/s41559-026-03195-y','10.1038/s41559-026-03188-x','10.1103/3wr7-t9hm']) {
+    assert.ok(selected.includes(doi));
+  }
+  const later = new Set(data.run_inputs.slice(data.run_inputs.indexOf(expansion)+1).flatMap(i=>[...releaseDecisions(i).keys()]));
+  assert.deepEqual(data.papers.filter(p=>!later.has(p.doi)).map(p=>p.doi).sort(),
+    selected.filter(doi=>!later.has(doi)).sort());
+  assert.ok(data.daily_suggestions.every(s=>data.papers.some(p=>p.doi===s.doi)));
+  assert.ok(data.papers.every(p=>!['E','X','M'].includes(selection.decisions[p.doi]?.code)));
   for (const paper of data.papers) {
     assert.ok(paper.note_en && paper.note_zh);
     assert.equal(paper.scope_class,latest.get(paper.doi).category);
@@ -641,17 +671,17 @@ test('public export has notes for exactly the current included DOIs and preserve
 });
 
 
-test('fourteen journals have traced author records and ten enter spotlight', () => {
+test('all thirteen journals have traced author records and enter Spotlight', () => {
   const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
   const authorRows=new Map();
   for (const input of data.run_inputs) {
     const metadata=JSON.parse(reportText(`${input.run}/author-metadata.json`));
     for (const row of Object.values(metadata.records)) authorRows.set(row.metadata_sha256,row);
   }
-  assert.equal(data.featured_journals.length,10);
+  assert.equal(data.featured_journals.length,13);
   assert.deepEqual([...data.featured_journals].sort(),[...collectionConfig.featured_journals].sort());
   assert.equal(data.author_available_count,data.papers.length);
-  assert.equal(data.journals.length,14);
+  assert.equal(data.journals.length,13);
   assert.deepEqual(data.journals.map(j=>j.short).sort(),collectionConfig.journals.map(j=>j.short).sort());
   for(const p of data.papers) {
     const row=authorRows.get(p.author_metadata_sha256);
@@ -668,13 +698,14 @@ test('fourteen journals have traced author records and ten enter spotlight', () 
 
 test('carryover preserves earlier transitions and binds the latest update', () => {
   const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
+  const historical=historicalAssessments(data);
   const audit=JSON.parse(reportText('reports/runs/2026-10-05-to-06-carryover-01/evidence/cross-run-audit.json'));
   assert.equal(audit.blockers.length,0);
   assert.equal(audit.counts.in_window,135);
   assert.equal(audit.counts.newly_reviewed,107);
   assert.equal(audit.records.filter(r=>r.window_membership==='out_of_window' && r.history_status==='assessed').length,93);
   for(const doi of ['10.1103/bg2r-m6g5','10.1103/8p2h-fzt8','10.1103/ppm1-mxhz']) {
-    const rows=data.papers.filter(p=>p.doi===doi);
+    const rows=historical.filter(p=>p.doi===doi);
     assert.equal(rows.length,1);
     assert.equal(rows[0].publication_status,'published');
     assert.equal(rows[0].published_date,'2026-10-05');
@@ -698,6 +729,7 @@ test('carryover preserves earlier transitions and binds the latest update', () =
   }
   const newDois=[...releaseDecisions(latest)]
     .filter(([doi,row])=>!seen.has(doi) && ['core','transferable_application'].includes(row.category))
+    .filter(([doi])=>!Object.hasOwn(selection.reader_selection.removed,doi))
     .map(([doi])=>doi).sort();
   assert.deepEqual(data.latest_update.newly_included_dois,newDois);
   assert.equal(data.latest_update.newly_included_count,newDois.length);
@@ -705,7 +737,7 @@ test('carryover preserves earlier transitions and binds the latest update', () =
   assert.deepEqual(data.latest_update.accepted_to_published_dois,stateChanges);
   assert.equal(data.latest_update.accepted_to_published_count,stateChanges.length);
   // Earlier November7 additions remain alongside the November12 increment.
-  const additions=data.papers.filter(p=>["10.1038/s41467-026-78777-2","10.1038/s41467-026-78879-x","10.1103/5h59-b6xz","10.1103/8dj9-xp98"].includes(p.doi));
+  const additions=historical.filter(p=>["10.1038/s41467-026-78777-2","10.1038/s41467-026-78879-x","10.1103/5h59-b6xz","10.1103/8dj9-xp98"].includes(p.doi));
   assert.equal(additions.length,4);
   for (const paper of additions) {
     if (paper.doi.startsWith('10.1038/')) {
@@ -749,7 +781,7 @@ test('carryover preserves earlier transitions and binds the latest update', () =
   const awaitingPublication = [...deferred].filter(doi => !assessed.has(doi)).sort();
   assert.deepEqual(data.latest_update.aps_accepted_awaiting_publication_dois ?? [], awaitingPublication);
   for (const doi of awaitingPublication) assert.ok(!data.papers.some(p => p.doi === doi));
-  const relatedTransition=data.papers.find(p=>p.doi==='10.1103/qnhv-yp69');
+  const relatedTransition=historical.find(p=>p.doi==='10.1103/qnhv-yp69');
   assert.equal(relatedTransition.publication_status,'published');
   assert.equal(relatedTransition.published_date,'2026-11-05');
   assert.equal(relatedTransition.scope_class,'transferable_application');
@@ -757,19 +789,19 @@ test('carryover preserves earlier transitions and binds the latest update', () =
   assert.equal(relatedTransition.entry_kind,'editorial_related_reading');
   assert.equal(relatedTransition.editorial_support_sha256,'c1dec22fd3e2d236d115634dff9e4e07b4add214b35f27349df57ba6d27d774c');
   for (const [doi, acceptedDate] of [['10.1103/2bvb-fnrb','2026-10-30'],['10.1103/lv5x-mvvh','2026-11-02']]) {
-    const paper=data.papers.find(p=>p.doi===doi);
+    const paper=historical.find(p=>p.doi===doi);
     assert.equal(paper.publication_status,'published');
     assert.equal(paper.accepted_date,acceptedDate);
     assert.equal(paper.published_date,'2026-11-18');
     assert.equal(paper.publication_transition.source_run,'reports/runs/2026-11-18-to-19-01');
   }
-  const newTransition=data.papers.find(p=>p.doi==='10.1103/y353-z8sb');
+  const newTransition=historical.find(p=>p.doi==='10.1103/y353-z8sb');
   assert.equal(newTransition.publication_status,'published');
   assert.equal(newTransition.publication_transition.source_run,'reports/runs/2026-10-30-to-31-02');
   assert.equal(newTransition.published_date,'2026-10-30');
   // Earlier transitions remain part of collection history alongside today's update.
   for (const doi of ['10.1103/996v-4djr','10.1103/9y9m-q7qj','10.1103/c9vq-tclt','10.1103/nl4b-7sfq']) {
-    const paper=data.papers.find(p=>p.doi===doi);
+    const paper=historical.find(p=>p.doi===doi);
     assert.equal(paper.publication_status,'published');
     assert.equal(paper.published_date,'2026-10-16');
     assert.equal(paper.publication_transition.kind,'accepted_to_published');
@@ -795,6 +827,48 @@ test('publication transitions show bilingual history and count separately from a
   assert.match(texts(node('#paper-list')),/此前以接收稿收录/);
   assert.match(texts(node('#paper-list')),/接收稿已正式发表/);
   assert.match(node('#update-summary').textContent,/新增 2 篇 · 接收转正式发表 1 篇/);
+});
+
+test('a same-day daily pick stays current alongside a separate historical backfill', async () => {
+  const {node,data}=setup();
+  data.latest_update={kind:'historical_backfill',reviewed_at:'2026-09-30T04:00:00Z',
+    newly_included_count:1,newly_included_dois:[data.papers[12].doi],
+    accepted_to_published_count:0,accepted_to_published_dois:[]};
+  const pick=JSON.parse(reportText('site/data/papers.json')).daily_suggestions[0];
+  data.daily_suggestions=[{...pick,doi:data.papers[0].doi,selection:'new_in_update',recommended_on:data.window_end}];
+  await ready();
+  const text = n => [n.textContent,...n.children.map(text)].join(' ');
+  assert.equal(node('#suggestion-title').textContent,'Today’s reading pick');
+  assert.match(text(node('#suggestion-content')),/Added in today’s daily update/);
+  node('#language-toggle').events.click();
+  assert.equal(node('#suggestion-title').textContent,'今日荐读');
+  assert.match(text(node('#suggestion-content')),/今日常规更新收录/);
+  assert.equal(node('#collection-update-counts').textContent,'历史补收 1 篇');
+});
+
+test('historical additions use the full date range and retain the last eligible recommendation date', async () => {
+  const {context,node,data}=setup();
+  data.latest_update={kind:'historical_backfill', reviewed_at:'2026-09-29T17:00:00Z',
+    newly_included_count:1,newly_included_dois:[data.papers[12].doi],
+    accepted_to_published_count:0,accepted_to_published_dois:[]};
+  const picks=JSON.parse(reportText('site/data/papers.json')).daily_suggestions;
+  data.daily_suggestions=[{...picks[0],selection:'new_in_update',recommended_on:'2026-09-29',
+    audience:{en:'For researchers',zh:'适合网络研究者'},doi:data.papers[0].doi}];
+  await ready();
+  assert.equal(node('#suggestion-title').textContent,'Latest reading pick');
+  const text = n => [n.textContent,...n.children.map(text)].join(' ');
+  assert.match(text(node('#suggestion-content')),/Previous reading pick/);
+  assert.doesNotMatch(text(node('#suggestion-content')),/For: For|Newly added in this update/);
+  assert.match(node('#suggestion-date').textContent,/2026-09-29/);
+  assert.match(node('#collection-update-counts').textContent,/earlier dates/);
+  node('#language-toggle').events.click();
+  assert.equal(node('#collection-update-counts').textContent,'历史补收 1 篇');
+  assert.equal(node('#suggestion-title').textContent,'最近荐读');
+  assert.match(text(node('#suggestion-content')),/往期荐读/);
+  assert.doesNotMatch(text(node('#suggestion-content')),/适合读者：适合|本轮新收录/);
+  node('#read-update').events.click();
+  assert.equal(node('#result-count').textContent,'1 篇文献');
+  assert.equal(vm.runInContext('state.days',context),0);
 });
 
 test('this update filters by audited DOI membership, includes older papers and preserves intersections', async () => {
@@ -862,9 +936,10 @@ test('empty updates display the actual review date; incomplete or inconsistent m
 
 test('explicit editorial revision adds six and preserves three exclusions with bound source views', () => {
   const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
+  const historical=historicalAssessments(data);
   const included=['10.1073/pnas.2620995123','10.1103/mnvf-tq6g','10.1103/m6s5-r1cq','10.1073/pnas.2601203123','10.1038/s41467-026-77850-0','10.1103/vxkg-41kp'];
   for(const doi of included) {
-    const p=data.papers.find(p=>p.doi===doi);
+    const p=historical.find(p=>p.doi===doi);
     assert.ok(p);
     if (doi==='10.1103/m6s5-r1cq') {
       assert.equal(p.scope_authority,'assistant_abstract_screening');
@@ -873,7 +948,7 @@ test('explicit editorial revision adds six and preserves three exclusions with b
     } else assert.ok(p.scope_authority==='human user in current conversation' && p.editorial_support_sha256);
   }
   for(const doi of ['10.1103/xsg5-cb6l','10.1103/g76v-wxz7','10.1103/twww-yj1y']) assert.ok(!data.papers.some(p=>p.doi===doi));
-  const updatedRelated=data.papers.find(p=>p.doi==='10.1103/vxkg-41kp');
+  const updatedRelated=historical.find(p=>p.doi==='10.1103/vxkg-41kp');
   assert.equal(updatedRelated.publication_status,'published');
   assert.equal(updatedRelated.published_date,'2026-11-02');
   assert.equal(updatedRelated.publication_transition.source_run,'reports/runs/2026-11-02-to-03-01');
@@ -881,7 +956,7 @@ test('explicit editorial revision adds six and preserves three exclusions with b
   assert.equal(revisions.length,2);
   assert.equal(revisions.flatMap(i=>i.targets).length,9);
   assert.ok(revisions.every(i=>i.source.run==='reports/reviews/2026-10-05-editorial-revision-01'));
-  assert.equal(data.papers.find(p=>p.doi==='10.1103/vxkg-41kp').entry_kind,'editorial_related_reading');
+  assert.equal(updatedRelated.entry_kind,'editorial_related_reading');
 });
 
 test('details preserve all authors and use the paper link instead of evidence APIs', async () => {
@@ -912,10 +987,10 @@ test('commentary review and abstract excerpt are distinguished in both languages
   const card=vm.runInContext('paperCard({...state.papers[0],review_evidence_kind:"online_short_comment",article_type:"Commentary"})',context);
   assert.ok(card.children.at(-1).children.some(n=>/在线审读的无摘要科学评论正文/.test(n.textContent)));
   const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
-  const comment=data.papers.find(p=>p.doi==='10.1073/pnas.2622915123');
+  const comment=historicalAssessments(data).find(p=>p.doi==='10.1073/pnas.2622915123');
   assert.equal(comment.material_sha256,null);
   assert.equal(comment.review_evidence_kind,'online_short_comment');
-  assert.ok(comment.review_evidence_sha256 && comment.evidence_url);
+  assert.ok(comment.review_evidence_sha256 && comment.assessment_sha256);
   assert.equal(data.screening_counts.review,0);
   assert.equal(data.screening_counts.deferred_unassessed,0);
 });
@@ -953,7 +1028,8 @@ test('ordinary inferred research has no subtype badge while verified reviews are
   node('#language-toggle').events.click();
   assert.equal(vm.runInContext('articleBadge({article_type:"Review Article"}).textContent',context),'综述');
   const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
-  const review=data.papers.find(p=>p.doi==='10.1063/5.0348359');
+  const review=historicalAssessments(data).find(p=>p.doi==='10.1063/5.0348359');
   assert.equal(review.article_type,'Review Article');
-  assert.match(review.note_en,/scoping review/);
+  assert.match(topics.papers[review.doi].note_en,/scoping review/);
+  assert.equal(data.papers.find(p=>p.doi==='10.1038/s41559-026-03188-x').article_type,'Review Article');
 });

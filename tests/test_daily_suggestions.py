@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
-from daily_suggestions import validate_suggestions
+from daily_suggestions import digest, validate_suggestions
 
 
 class SuggestionTests(unittest.TestCase):
@@ -35,6 +35,42 @@ class SuggestionTests(unittest.TestCase):
         self.assertEqual(self.check()[0]['review_evidence_kind'], 'fulltext')
         wrong = deepcopy(self.config); wrong['entries'].append(deepcopy(wrong['entries'][0]))
         with self.assertRaisesRegex(ValueError, 'once'): self.check(wrong)
+
+    def test_historical_selection_keeps_original_checks_and_blocks_new_archived_picks(self):
+        def selected(cutoff):
+            return validate_suggestions(self.config, {}, self.sources, as_of='2026-10-06',
+                                        archived=set(self.papers), cutoff=cutoff)
+        self.assertEqual(selected('2026-10-06'), [])
+        with self.assertRaisesRegex(ValueError, 'outside'):
+            selected('2026-10-05')
+        self.sources.clear()
+        with self.assertRaises(ValueError):
+            selected('2026-10-06')
+
+    def test_cutoff_day_replacement_requires_archived_original_and_exact_binding(self):
+        prior = self.config['revisions'][-1]
+        replacement = deepcopy(prior)
+        new = '10.1234/replacement'
+        replacement.update(doi=new, assessment_sha256='a'*64, supersedes_sha256=digest(prior))
+        replacement['fulltext_review']['doi'] = new
+        self.config['revisions'].append(replacement)
+        source = deepcopy(next(iter(self.sources.values())))
+        source['decision']['doi'] = new
+        self.sources[(prior['source_run'], replacement['assessment_sha256'])] = source
+        papers = {new: dict(self.papers[prior['doi']], assessment_sha256=replacement['assessment_sha256'])}
+
+        def selected(archived, cutoff='2026-10-06'):
+            return validate_suggestions(self.config, papers, self.sources, as_of='2026-10-06',
+                                        archived=archived, cutoff=cutoff)
+
+        self.assertEqual(selected(set(self.papers)), [replacement])
+        with self.assertRaisesRegex(ValueError, 'archived cutoff-day'):
+            selected(set())
+        with self.assertRaisesRegex(ValueError, 'archived cutoff-day'):
+            selected(set(self.papers), '2026-10-05')
+        replacement['supersedes_sha256'] = digest(self.config['entries'][0])
+        with self.assertRaisesRegex(ValueError, 'predecessor'):
+            selected(set(self.papers))
 
     def test_accepted_unknown_and_future_publication_rejected(self):
         source = next(iter(self.sources.values()))['decision']['hard_checks']['date']
