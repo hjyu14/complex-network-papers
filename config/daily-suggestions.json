@@ -5664,6 +5664,84 @@
         ]
       },
       "publication_sha256": "a52c24eb8e4964eef59eafc143e71030d4442d197b161ff4b1f1d04e63900a8b"
+    },
+    {
+      "doi": "10.1073/pnas.2535282123",
+      "recommended_on": "2026-12-19",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-18-to-19-01",
+      "assessment_sha256": "6d9eceb05d236553a88e9ab1ce73b31848067207b2dc7a0d264b560b26b5d788",
+      "input_sha256": "8b39154d9203f8f40424c687f5769bc7b48cdd2610b46f05e68724a4376097c5",
+      "evidence_sha256": "4cf2d95ebd7ba3e5f3d46aa99398fa23209d16bb7c1fd6cef95129a671431b43",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-19T07:47:56.461931+08:00",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2535282123",
+        "title": "Limits of learning node classes with message passing in graph neural networks",
+        "sha256": "d41f464dfe7c2066c8a2688286ac6b76473f244e2803d82407dc5d102b72677d",
+        "version": "PNAS 123 (51) e2535282123, version of record",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2535282123",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "Read all 12 pages of the published paper including Figures 1–3, Tables 1–3, Algorithm 1, methods, limitations and references. Did not inspect supplementary proofs or code or replicate experiments.",
+        "reviewed_at": "2026-12-19T07:47:56.461931+08:00"
+      },
+      "question": {
+        "zh": "如果每个节点都只连向另一类节点，图卷积还能分清这两类吗？",
+        "en": "Can a graph convolution tell two classes apart if every edge connects nodes of different classes?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "走两步试试",
+            "en": "Try two steps"
+          },
+          "text": {
+            "zh": "在只有两类节点的二部图上，走一步必然换类，走两步又回到原来的类别。图 3B 展示了为什么只统计同类边会漏掉这个规律。",
+            "en": "In a bipartite graph with one class on each side, every step switches class. Two steps bring you back to the starting class. Figure 3B shows what counting same-class edges alone misses."
+          }
+        },
+        {
+          "heading": {
+            "zh": "同一个瓶颈，换一组标签",
+            "en": "Change the labels at a bottleneck"
+          },
+          "text": {
+            "zh": "对照图 1B 和 1C。通路一样窄，汇入目标的信号却可能来自不同类别，也可能来自同一类、彼此增强。公式 16 把这种区别写成汇入同一节点的路径对。",
+            "en": "Compare Figures 1B and 1C. The same narrow passage can funnel signals from different classes or reinforce signals from one class. Equation 16 counts weighted pairs of walks that meet at a node."
+          }
+        },
+        {
+          "heading": {
+            "zh": "先问消息能不能到",
+            "en": "Can a message arrive?"
+          },
+          "text": {
+            "zh": "公式 23 先按最短距离分组，再看给定距离下消息能传过来多少。这样可以区分模型层数不够和距离够近但可用路径太少这两种情形。",
+            "en": "Equation 23 groups node pairs by shortest distance and then measures propagation at each distance. It separates sources beyond the model’s reach from those within reach but connected by too few paths."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究节点分类、随机块模型，或想判断何时值得给图神经网络重新连边的读者。",
+        "en": "For readers working on node classification, stochastic block models or deciding when to rewire a graph for learning."
+      },
+      "reading_caveat": {
+        "zh": "读完 PNAS 正式版 12 页。信噪比近似用到特征在原点附近的一阶展开，路径分析对图的稀疏性和边的条件独立性有要求。残差连接混合奇偶阶传播，文中的最优连边结论不能直接照搬。未核查补充证明和代码，未独立复现。",
+        "en": "I read the 12-page PNAS version of record. The signal-to-noise approximation uses a first-order expansion near zero. The path analysis assumes sparse graphs with conditionally independent edges. Residual connections mix odd and even orders, so the optimal rewiring result need not carry over. I did not check supplementary proofs or code or replicate the experiments."
+      },
+      "reading_comment": {
+        "zh": [
+          "我会先把图 3B 里的二阶曲线遮住，猜一猜同类边占多少时，图卷积最难判断节点类别。",
+          "在作者的等规模双块模型里，最容易混淆的是同类边和异类边各占一半附近。再翻到表 3，重连让 Actor 上的准确率从 25.95% 升到 30.79%，在 Cora 上几乎没变化。决定改图之前，值得先看原图走几步还能留下多少类别信息。"
+        ],
+        "en": [
+          "Try covering the second-order curve in Figure 3B. At what fraction of same-class edges would you expect a graph convolution to struggle most?",
+          "In the balanced two-block example, the difficult region is near an even split between same-class and cross-class edges. In Table 3, rewiring raises accuracy on Actor from 25.95% to 30.79% but barely changes it on Cora. Before changing a graph, I would check how much class information survives several steps."
+        ]
+      },
+      "publication_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8"
     }
   ],
   "revisions": [

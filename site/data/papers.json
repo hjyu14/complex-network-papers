@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-18T06:38:49.977279+00:00",
+  "generated_at": "2026-12-19T00:02:13.512455+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-18",
-  "window_days": 109,
+  "window_end": "2026-12-19",
+  "window_days": 110,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "013298a5009628ce5502519a889c37793a7d1afb38cd31f60f286915d58d3fc1",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "bcba216907d59d0c0a772419bcb6db9b4b576395a04f96954b77e86fa190671b",
-  "author_metadata_sha256": "a738423a55a6e7cadf3e5bdb4d076706c9da98f5b8247620e948d7b1cb1a4cd9",
+  "reading_notes_sha256": "4bfbeae3e045a2def4edf79d10a37e02581be79df35a798100425d13bff36e11",
+  "author_metadata_sha256": "8b8dad0362ed0b97c9aef27626493db1b2f847e6847a5d04dbb3035b1414d1f1",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -4956,9 +4956,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-18-to-19-01",
+      "config_sha256": "27ecffb24a0856d36e9dacdd192d27f8b3eaa34d66223259381be359c083c271",
+      "window_start": "2026-12-18",
+      "window_end": "2026-12-19",
+      "rule_sha256": "10ea5a61433c1dc3441389e954c05685afbe1e3b689b82774cbd87ea3354d101",
+      "screening_log_sha256": "e056e2c186b86a999fbf4dab2fa2b2ef120a72678bcc46096071c61a925ee987",
+      "candidate_sha256": "b2e27342636e7434cb95b40d6198b4fab91f45186bf9997b18ac17c69e90dad4",
+      "author_metadata_sha256": "cf22739409ddf0ccc1eb1ea1d4b7ed47b1b19e4f74be52310bcea409167e7466",
+      "run_manifest_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-18-to-19-01",
+          "files": {
+            "candidates.json": "b2e27342636e7434cb95b40d6198b4fab91f45186bf9997b18ac17c69e90dad4",
+            "coverage.json": "6b998ac60bf167d15936d82b4fb31a749ce918bfc264ffac9d9554897cd3308d",
+            "collection-log.jsonl": "d35b7f821a159311d56600f39fa9ce3e8abbd7bc0b2a913d480a8a24fbb6521e",
+            "screening-log.jsonl": "21959b86af5e402b6082adf877479d8910a221f5ce46b676c7d0ebd9be207ac5",
+            "inputs/manifest.json": "c18ffaaf2d9b2d179e3f195d2ce0196199e803b1cea127d8b1c444493c15607d",
+            "inputs/sources.json": "76f039278ad1049589c58b77d9e8b99cdd8554735ea58a39cb6c97e5f058040c",
+            "inputs/screening-protocol.md": "e1f0351796a5357379a25c6e2a0680b2a195e2a0d392ac6c06e9e8f55bc50a25"
+          },
+          "candidate_sha256": "b2e27342636e7434cb95b40d6198b4fab91f45186bf9997b18ac17c69e90dad4",
+          "rule_sha256": "10ea5a61433c1dc3441389e954c05685afbe1e3b689b82774cbd87ea3354d101",
+          "screening_log_sha256": "e056e2c186b86a999fbf4dab2fa2b2ef120a72678bcc46096071c61a925ee987"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "cf22739409ddf0ccc1eb1ea1d4b7ed47b1b19e4f74be52310bcea409167e7466",
+          "audit": {
+            "path": "reports/runs/2026-12-18-to-19-01/screening-log.jsonl",
+            "sha256": "21959b86af5e402b6082adf877479d8910a221f5ce46b676c7d0ebd9be207ac5"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "b5de34c61bb8c87695c487c2cb3b5e90736f368c0519ab36c5a7189b4d2de428"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": false
     }
   ],
-  "author_available_count": 73,
+  "author_available_count": 76,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -5102,8 +5146,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1448,
-      "publisher_verified_inventory_count": 1448,
+      "candidate_count": 1460,
+      "publisher_verified_inventory_count": 1460,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -5851,6 +5895,15 @@
           "publisher_verified_inventory_count": 12,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "Nature",
+          "candidate_count": 12,
+          "publisher_verified_inventory_count": 12,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -6562,13 +6615,22 @@
           "publisher_verified_inventory_count": 47,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 3203,
-      "publisher_verified_inventory_count": 3193,
+      "candidate_count": 3258,
+      "publisher_verified_inventory_count": 3246,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7264,6 +7326,15 @@
           "publisher_verified_inventory_count": 59,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "NC",
+          "candidate_count": 67,
+          "publisher_verified_inventory_count": 67,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": false
         }
       ]
     },
@@ -7966,13 +8037,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "NMI",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NCS",
-      "candidate_count": 57,
-      "publisher_verified_inventory_count": 57,
+      "candidate_count": 63,
+      "publisher_verified_inventory_count": 63,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -8668,13 +8748,22 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "NCS",
+          "candidate_count": 6,
+          "publisher_verified_inventory_count": 6,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 141,
-      "publisher_verified_inventory_count": 141,
+      "candidate_count": 146,
+      "publisher_verified_inventory_count": 146,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9370,13 +9459,22 @@
           "publisher_verified_inventory_count": 5,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "PRX",
+          "candidate_count": 5,
+          "publisher_verified_inventory_count": 5,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1128,
-      "publisher_verified_inventory_count": 1128,
+      "candidate_count": 1146,
+      "publisher_verified_inventory_count": 1146,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10072,13 +10170,22 @@
           "publisher_verified_inventory_count": 18,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "PRL",
+          "candidate_count": 29,
+          "publisher_verified_inventory_count": 29,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "SA",
-      "candidate_count": 1327,
-      "publisher_verified_inventory_count": 1327,
+      "candidate_count": 1369,
+      "publisher_verified_inventory_count": 1369,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10774,13 +10881,22 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "SA",
+          "candidate_count": 42,
+          "publisher_verified_inventory_count": 42,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1488,
-      "publisher_verified_inventory_count": 1488,
+      "candidate_count": 1500,
+      "publisher_verified_inventory_count": 1500,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11476,6 +11592,15 @@
           "publisher_verified_inventory_count": 11,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "PNAS",
+          "candidate_count": 12,
+          "publisher_verified_inventory_count": 12,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12133,6 +12258,15 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12158,6 +12292,15 @@
           "journal": "NHB",
           "candidate_count": 1,
           "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "NHB",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -12187,13 +12330,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "NCities",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NEE",
-      "candidate_count": 88,
-      "publisher_verified_inventory_count": 88,
+      "candidate_count": 89,
+      "publisher_verified_inventory_count": 89,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -12214,37 +12366,48 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-18",
+          "window_end": "2026-12-19",
+          "journal": "NEE",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 11554,
+  "candidate_count": 11705,
   "screening_counts": {
-    "excluded": 11057,
-    "core": 63,
+    "excluded": 11204,
+    "core": 66,
     "transferable_application": 10,
     "outside_selection": 421,
-    "aps_accepted_awaiting_publication": 3,
+    "aps_accepted_awaiting_publication": 4,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 73
+    "included": 76
   },
-  "published_count": 67,
+  "published_count": 70,
   "accepted_count": 6,
   "latest_update": {
-    "run": "reports/runs/2026-12-17-to-18-01",
-    "reviewed_at": "2026-12-18T06:27:18.685241+00:00",
-    "newly_included_count": 2,
+    "run": "reports/runs/2026-12-18-to-19-01",
+    "reviewed_at": "2026-12-18T23:47:55.584670+00:00",
+    "newly_included_count": 3,
     "newly_included_dois": [
-      "10.1038/s41467-026-79857-z",
-      "10.1038/s41467-026-81280-3"
+      "10.1038/s41467-026-81198-w",
+      "10.1073/pnas.2535282123",
+      "10.1073/pnas.2610617123"
     ],
     "accepted_to_published_count": 0,
     "accepted_to_published_dois": [],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/57fp-dg3l",
       "10.1103/7xh9-y1ql",
-      "10.1103/nmb2-2y4d"
+      "10.1103/nmb2-2y4d",
+      "10.1103/yzry-9g3b"
     ]
   },
   "candidate_inventory_complete": false,
@@ -12255,6 +12418,139 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1073/pnas.2610617123",
+      "url": "https://doi.org/10.1073/pnas.2610617123",
+      "title": "Rock diversity drives river network reorganization with implications for biotic diversification in continent interiors",
+      "authors": [
+        "Pedro Val",
+        "Daniel Peifer",
+        "Camila C. Ribas"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "2c760f58ff9eee1bac10ec54bdce5bbe399ccc9b23f41f160cbe99781ca8d482",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2610617123",
+      "author_retrieved_at": "2026-12-18T23:22:25.825586+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-18",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-18",
+        "basis": "published-online",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2610617123",
+        "publication_status": "published",
+        "published_date": "2026-12-18"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-18",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Simulations show that exposed resistant rocks can shift drainage divides far upstream, allowing persistent contrasts in erosion to drive repeated changes in river connectivity.",
+      "note_zh": "模拟显示，耐侵蚀岩层出露会推动远处上游的分水岭移动，持续的侵蚀差异可能让河网反复改道。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "21bb33ce7fd9300a66a032d39be5d406acd91316b1eb2b6a1741021d1678ef70",
+      "input_sha256": "83edf37bbb8e190ce75d0f0db10499914815363ef8a0f41bdd657513124e22cf",
+      "material_sha256": "57755485ca790b7e0517ff8aee7b5c30931b3920b3314582cad80e58753a5ef2",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "57755485ca790b7e0517ff8aee7b5c30931b3920b3314582cad80e58753a5ef2",
+      "rule_sha256": "10ea5a61433c1dc3441389e954c05685afbe1e3b689b82774cbd87ea3354d101",
+      "featured": "PNAS",
+      "evidence": [
+        "Erosion contrasts sustain repeated drainage rewiring far upstream in simulations. Comparing predicted divide shifts with American landscapes makes connectivity change interpretable across scales, without establishing biological diversification."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2610617123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2610617123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1073/pnas.2535282123",
+      "url": "https://doi.org/10.1073/pnas.2535282123",
+      "title": "Limits of learning node classes with message passing in graph neural networks",
+      "authors": [
+        "Jonathan Rubin",
+        "Sahil Loomba",
+        "Nick S. Jones"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "acc25a17a5817ce3226615b05ecbb827df88bf33f0b70de0cf222f43fa84521a",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2535282123",
+      "author_retrieved_at": "2026-12-18T23:22:23.813945+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-18",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-18",
+        "basis": "published-online",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2535282123",
+        "publication_status": "published",
+        "published_date": "2026-12-18"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-18",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_inference",
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "The class labels of nodes along multi-hop walks help explain why graph convolutions can distinguish classes even when most immediate neighbors belong to a different class.",
+      "note_zh": "作者用多跳路径上节点的类别分布解释消息传递的瓶颈，说明为何直接邻居大多属于异类时，图卷积仍可能分清节点。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "6d9eceb05d236553a88e9ab1ce73b31848067207b2dc7a0d264b560b26b5d788",
+      "input_sha256": "8b39154d9203f8f40424c687f5769bc7b48cdd2610b46f05e68724a4376097c5",
+      "material_sha256": "4cf2d95ebd7ba3e5f3d46aa99398fa23209d16bb7c1fd6cef95129a671431b43",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "4cf2d95ebd7ba3e5f3d46aa99398fa23209d16bb7c1fd6cef95129a671431b43",
+      "rule_sha256": "10ea5a61433c1dc3441389e954c05685afbe1e3b689b82774cbd87ea3354d101",
+      "featured": "PNAS",
+      "evidence": [
+        "Multi-hop label mixing bounds message-passing sensitivity. Separating insufficient depth from too few paths in graph ensembles gives a concrete structural diagnostic beyond direct homophily, with synthetic and real graph tests."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2535282123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2535282123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1038/s41467-026-81280-3",
       "url": "https://doi.org/10.1038/s41467-026-81280-3",
@@ -12269,9 +12565,9 @@
         "Igor Linkov"
       ],
       "author_metadata_status": "available",
-      "author_metadata_sha256": "fc5d26ea77667fcc0072358d93d3960ccfe0911abe7ea74a884ff1ec60e98d00",
+      "author_metadata_sha256": "631f198e7082a4cc44c5d28d06adc7ba0f65de53708ba0cb8174c87d6264eea6",
       "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81280-3",
-      "author_retrieved_at": "2026-12-18T04:25:57.463940+00:00",
+      "author_retrieved_at": "2026-12-18T23:22:29.676930+00:00",
       "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
       "journal": "Nature Communications",
       "journal_short": "NC",
@@ -12305,19 +12601,156 @@
       "note_zh": "从美国铜线进口缺口沿贸易网络反推上游损失。缺口大小改变时，按预期损失排序的供应商名单也会变化。",
       "scope_authority": "assistant_abstract_screening",
       "editorial_support_sha256": null,
-      "assessment_sha256": "2a69f48ef87e4030141e6d1c6f6958331bd936b53b0a4b99348b495914771630",
-      "input_sha256": "f4338838886b3e4c8553e4e73c239df70d639771952ce4f6c0ab5f263e1179c0",
+      "assessment_sha256": "099c6e311f764718d631802e4b79eac616be2d8e69b0f2a7a94ac6f3f395d64e",
+      "input_sha256": "a6a2571c040cfda134441d732eb6ebbf2cf6b45f7230fbfb089c9f1eb673b73b",
       "material_sha256": "8dc9431a37d4f7d11406bd75779506c243bffa1edde48c1883ab3065bfce88dd",
       "review_evidence_kind": "abstract",
       "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
       "review_evidence_sha256": "8dc9431a37d4f7d11406bd75779506c243bffa1edde48c1883ab3065bfce88dd",
-      "rule_sha256": "464014ee44dbddd8fa54138df0ea39d658ce38f5fbde3ad3b77973a4d0ba25e3",
+      "rule_sha256": "10ea5a61433c1dc3441389e954c05685afbe1e3b689b82774cbd87ea3354d101",
       "featured": "NC",
       "evidence": [
-        "给定下游损失，反推哪些供应关系更可能关联中断。美国铜线进口的风险来源随损失门槛改变，说明应按严重度比较上游角色。读者只需理解供货方向和条件概率，估计不代表因果归责。"
+        "Reverse stress tests condition supplier risk on losses at an importing entity. US copper wire supply links show different likely contributors at small versus catastrophic losses, giving network researchers a way to test severity-dependent exposure rather than fixed supplier rankings."
       ],
       "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81280-3",
       "evidence_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81280-3",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-81198-w",
+      "url": "https://doi.org/10.1038/s41467-026-81198-w",
+      "title": "Local habitat quality and landscape effects on plant-pollinator network functioning and robustness across Europe",
+      "authors": [
+        "Corina Maurer",
+        "Anina Knauer",
+        "Carolin Biegerl",
+        "Riccardo Bommarco",
+        "Mark J. F. Brown",
+        "Laura Burkle",
+        "Domingo Cano",
+        "Yann Clough",
+        "Christophe Dominik",
+        "Yoko L. Dupont",
+        "Chiara A. Durrer",
+        "Maxime Eeraerts",
+        "Oskar Erlandsson",
+        "Anne Farruggia",
+        "Emeline Felten",
+        "Aurélie Ferrer",
+        "Laura Figueroa",
+        "Michael Garratt",
+        "Carmelo Gómez-Martínez",
+        "Juan P. González-Varo",
+        "Heather Grab",
+        "Ingo Grass",
+        "Veronica Hederström",
+        "Jonna M. Heuschele",
+        "Andrea Holzschuh",
+        "Hanna Honchar",
+        "Sebastian Hopfenmüller",
+        "Birgit Jauker",
+        "Shalene Jha",
+        "David Kleijn",
+        "Theresia Krausl",
+        "Jochen Krauss",
+        "Emilien Laurent",
+        "Amparo Lázaro",
+        "Felipe Librán-Embid",
+        "Yicong Liu",
+        "Ainhoa Magrach",
+        "Carlos Martínez-Núñez",
+        "Gabrielle McLaughlin",
+        "Ivan Meeus",
+        "Stefan Michalski",
+        "Alice Michelot-Antalik",
+        "Marija Miličić",
+        "Nerea Montes-Pérez",
+        "Sebastián Montoya-Bustamante",
+        "Morgan A. Morrison",
+        "Martin Musche",
+        "Erik Öckinger",
+        "Simon G. Potts",
+        "Willem Proesmans",
+        "Pedro. J. Rey",
+        "Stuart. P. M. Roberts",
+        "Maj Rundlöf",
+        "Jeroen Scheper",
+        "Oliver Schweiger",
+        "Deepa Senapathi",
+        "Henrik G. Smith",
+        "Ingolf Steffan-Dewenter",
+        "Jane C. Stout",
+        "Louis Sutter",
+        "Markus. A. K. Sydenham",
+        "Hajnalka Szentgyörgyi",
+        "Coralie Triquet",
+        "Teja Tscharntke",
+        "Adam J. Vanbergen",
+        "Montserrat Vilà",
+        "Ante Vujić",
+        "Richard E. Walton",
+        "Catrin Westphal",
+        "Cian White",
+        "Simon. F. A. Wogram",
+        "Jie Zhang",
+        "Aleksandra Żmuda",
+        "Matthias Albrecht"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "0206c344c87f1c7400aff9e44b540008a10db9287e156c1ba20b7fb934d39c23",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81198-w",
+      "author_retrieved_at": "2026-12-18T23:22:27.953311+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-18",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-18",
+        "basis": "published-online",
+        "source_url": "https://www.nature.com/articles/s41467-026-81198-w",
+        "publication_status": "published",
+        "published_date": "2026-12-18"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-18",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_resilience",
+        "network_structure"
+      ],
+      "scope_class": "core",
+      "note_en": "Across 618 European agricultural landscapes, local flower richness was associated with greater plant–pollinator network robustness, while some predictors of robustness were linked to lower mean pollination service.",
+      "note_zh": "欧洲 618 处农业景观的传粉网络中，当地花卉种类越丰富，网络往往越能抵御物种消失，但网络稳健性和平均传粉服务并不总是同步变化。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "6135496ef4513f2aae6af61d55b15dd84c6457088d9f9502e281a61868f57748",
+      "input_sha256": "df065c5bf4ed09ae0ec1ef50e81fe40509d7dcec9a681ccfec48881f3c7fdaa1",
+      "material_sha256": "d330ec469e673537fb33126982db4052159f673b781bc2a9180db80a5d10c70d",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "d330ec469e673537fb33126982db4052159f673b781bc2a9180db80a5d10c70d",
+      "rule_sha256": "10ea5a61433c1dc3441389e954c05685afbe1e3b689b82774cbd87ea3354d101",
+      "featured": "NC",
+      "evidence": [
+        "Across 618 landscapes, models link plant-pollinator network robustness more strongly to local flower richness than landscape intensity. Specialization relates differently to robustness and mean pollination service, separating structural resilience from function in a readily interpretable bipartite system."
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81198-w",
+      "evidence_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81198-w",
       "source": "Crossref and verified publisher/user evidence",
       "retrieved_by": [
         "Explicitly selected journal inventories; DOI-bound reviewed evidence"
@@ -22957,9 +23390,194 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "2e53c9dcef1a6d20f2fb82db9ec8e736d61cf5f5cf71ab73bfdd13f53275c0f6"
+    },
+    {
+      "current_run": "reports/runs/2026-12-18-to-19-01",
+      "candidate_sha256": "b2e27342636e7434cb95b40d6198b4fab91f45186bf9997b18ac17c69e90dad4",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14",
+        "reports/runs/2026-12-06-to-07-01": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+        "reports/runs/2026-12-07-to-08-01": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663",
+        "reports/runs/2026-12-08-to-09-01": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a",
+        "reports/runs/2026-12-09-to-10-01": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16",
+        "reports/runs/2026-12-10-to-11-01": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72",
+        "reports/runs/2026-12-11-to-12-01": "2908a95921ed7ee1f86db1b5d4ce49b8481e7745a3bf73cfe69d6f07487655ab",
+        "reports/runs/2026-12-12-to-13-01": "e71ac451d55b958c17cfdc122431f82105a29a16049bf481695e1154c9ffbfd8",
+        "reports/runs/2026-12-13-to-14-01": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+        "reports/runs/2026-12-14-to-15-01": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+        "reports/runs/2026-12-15-to-16-01": "68e9cc9a2eef27fcc225f4313f09307fa71856aabe454b97c93c58ab98319a6d",
+        "reports/runs/2026-12-16-to-17-01": "13aac0048b2bad10453221491dc23c0d346ce6a915f2aae4c3e09ae2f9b24a3c",
+        "reports/runs/2026-09-01-to-12-17-expansion-01": "aaba04657109d1a112c6355d708035b04f3c65bb4f5d8aaedb58d92ba0fc56db",
+        "reports/runs/2026-12-17-to-18-01": "a52c24eb8e4964eef59eafc143e71030d4442d197b161ff4b1f1d04e63900a8b"
+      },
+      "counts": {
+        "in_window": 174,
+        "newly_reviewed": 150,
+        "aps_accepted_awaiting_publication": 1,
+        "historically_reviewed": 26,
+        "state_updates": 11,
+        "categories": {
+          "excluded": 169,
+          "core": 4
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "284986964740dc89192c7285f835544f991002c38d45678fcdabb3bc37f1b1b8"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1073/pnas.2535282123",
+      "recommended_on": "2026-12-19",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-18-to-19-01",
+      "assessment_sha256": "6d9eceb05d236553a88e9ab1ce73b31848067207b2dc7a0d264b560b26b5d788",
+      "input_sha256": "8b39154d9203f8f40424c687f5769bc7b48cdd2610b46f05e68724a4376097c5",
+      "evidence_sha256": "4cf2d95ebd7ba3e5f3d46aa99398fa23209d16bb7c1fd6cef95129a671431b43",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-19T07:47:56.461931+08:00",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2535282123",
+        "title": "Limits of learning node classes with message passing in graph neural networks",
+        "sha256": "d41f464dfe7c2066c8a2688286ac6b76473f244e2803d82407dc5d102b72677d",
+        "version": "PNAS 123 (51) e2535282123, version of record",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2535282123",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "Read all 12 pages of the published paper including Figures 1–3, Tables 1–3, Algorithm 1, methods, limitations and references. Did not inspect supplementary proofs or code or replicate experiments.",
+        "reviewed_at": "2026-12-19T07:47:56.461931+08:00"
+      },
+      "question": {
+        "zh": "如果每个节点都只连向另一类节点，图卷积还能分清这两类吗？",
+        "en": "Can a graph convolution tell two classes apart if every edge connects nodes of different classes?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "走两步试试",
+            "en": "Try two steps"
+          },
+          "text": {
+            "zh": "在只有两类节点的二部图上，走一步必然换类，走两步又回到原来的类别。图 3B 展示了为什么只统计同类边会漏掉这个规律。",
+            "en": "In a bipartite graph with one class on each side, every step switches class. Two steps bring you back to the starting class. Figure 3B shows what counting same-class edges alone misses."
+          }
+        },
+        {
+          "heading": {
+            "zh": "同一个瓶颈，换一组标签",
+            "en": "Change the labels at a bottleneck"
+          },
+          "text": {
+            "zh": "对照图 1B 和 1C。通路一样窄，汇入目标的信号却可能来自不同类别，也可能来自同一类、彼此增强。公式 16 把这种区别写成汇入同一节点的路径对。",
+            "en": "Compare Figures 1B and 1C. The same narrow passage can funnel signals from different classes or reinforce signals from one class. Equation 16 counts weighted pairs of walks that meet at a node."
+          }
+        },
+        {
+          "heading": {
+            "zh": "先问消息能不能到",
+            "en": "Can a message arrive?"
+          },
+          "text": {
+            "zh": "公式 23 先按最短距离分组，再看给定距离下消息能传过来多少。这样可以区分模型层数不够和距离够近但可用路径太少这两种情形。",
+            "en": "Equation 23 groups node pairs by shortest distance and then measures propagation at each distance. It separates sources beyond the model’s reach from those within reach but connected by too few paths."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究节点分类、随机块模型，或想判断何时值得给图神经网络重新连边的读者。",
+        "en": "For readers working on node classification, stochastic block models or deciding when to rewire a graph for learning."
+      },
+      "reading_caveat": {
+        "zh": "读完 PNAS 正式版 12 页。信噪比近似用到特征在原点附近的一阶展开，路径分析对图的稀疏性和边的条件独立性有要求。残差连接混合奇偶阶传播，文中的最优连边结论不能直接照搬。未核查补充证明和代码，未独立复现。",
+        "en": "I read the 12-page PNAS version of record. The signal-to-noise approximation uses a first-order expansion near zero. The path analysis assumes sparse graphs with conditionally independent edges. Residual connections mix odd and even orders, so the optimal rewiring result need not carry over. I did not check supplementary proofs or code or replicate the experiments."
+      },
+      "reading_comment": {
+        "zh": [
+          "我会先把图 3B 里的二阶曲线遮住，猜一猜同类边占多少时，图卷积最难判断节点类别。",
+          "在作者的等规模双块模型里，最容易混淆的是同类边和异类边各占一半附近。再翻到表 3，重连让 Actor 上的准确率从 25.95% 升到 30.79%，在 Cora 上几乎没变化。决定改图之前，值得先看原图走几步还能留下多少类别信息。"
+        ],
+        "en": [
+          "Try covering the second-order curve in Figure 3B. At what fraction of same-class edges would you expect a graph convolution to struggle most?",
+          "In the balanced two-block example, the difficult region is near an even split between same-class and cross-class edges. In Table 3, rewiring raises accuracy on Actor from 25.95% to 30.79% but barely changes it on Cora. Before changing a graph, I would check how much class information survives several steps."
+        ]
+      },
+      "publication_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8"
+    },
     {
       "doi": "10.1038/s41467-026-81280-3",
       "recommended_on": "2026-12-18",
@@ -27098,6 +27716,84 @@
       "publication_sha256": "a52c24eb8e4964eef59eafc143e71030d4442d197b161ff4b1f1d04e63900a8b"
     },
     {
+      "doi": "10.1073/pnas.2535282123",
+      "recommended_on": "2026-12-19",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-18-to-19-01",
+      "assessment_sha256": "6d9eceb05d236553a88e9ab1ce73b31848067207b2dc7a0d264b560b26b5d788",
+      "input_sha256": "8b39154d9203f8f40424c687f5769bc7b48cdd2610b46f05e68724a4376097c5",
+      "evidence_sha256": "4cf2d95ebd7ba3e5f3d46aa99398fa23209d16bb7c1fd6cef95129a671431b43",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-19T07:47:56.461931+08:00",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2535282123",
+        "title": "Limits of learning node classes with message passing in graph neural networks",
+        "sha256": "d41f464dfe7c2066c8a2688286ac6b76473f244e2803d82407dc5d102b72677d",
+        "version": "PNAS 123 (51) e2535282123, version of record",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2535282123",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "Read all 12 pages of the published paper including Figures 1–3, Tables 1–3, Algorithm 1, methods, limitations and references. Did not inspect supplementary proofs or code or replicate experiments.",
+        "reviewed_at": "2026-12-19T07:47:56.461931+08:00"
+      },
+      "question": {
+        "zh": "如果每个节点都只连向另一类节点，图卷积还能分清这两类吗？",
+        "en": "Can a graph convolution tell two classes apart if every edge connects nodes of different classes?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "走两步试试",
+            "en": "Try two steps"
+          },
+          "text": {
+            "zh": "在只有两类节点的二部图上，走一步必然换类，走两步又回到原来的类别。图 3B 展示了为什么只统计同类边会漏掉这个规律。",
+            "en": "In a bipartite graph with one class on each side, every step switches class. Two steps bring you back to the starting class. Figure 3B shows what counting same-class edges alone misses."
+          }
+        },
+        {
+          "heading": {
+            "zh": "同一个瓶颈，换一组标签",
+            "en": "Change the labels at a bottleneck"
+          },
+          "text": {
+            "zh": "对照图 1B 和 1C。通路一样窄，汇入目标的信号却可能来自不同类别，也可能来自同一类、彼此增强。公式 16 把这种区别写成汇入同一节点的路径对。",
+            "en": "Compare Figures 1B and 1C. The same narrow passage can funnel signals from different classes or reinforce signals from one class. Equation 16 counts weighted pairs of walks that meet at a node."
+          }
+        },
+        {
+          "heading": {
+            "zh": "先问消息能不能到",
+            "en": "Can a message arrive?"
+          },
+          "text": {
+            "zh": "公式 23 先按最短距离分组，再看给定距离下消息能传过来多少。这样可以区分模型层数不够和距离够近但可用路径太少这两种情形。",
+            "en": "Equation 23 groups node pairs by shortest distance and then measures propagation at each distance. It separates sources beyond the model’s reach from those within reach but connected by too few paths."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究节点分类、随机块模型，或想判断何时值得给图神经网络重新连边的读者。",
+        "en": "For readers working on node classification, stochastic block models or deciding when to rewire a graph for learning."
+      },
+      "reading_caveat": {
+        "zh": "读完 PNAS 正式版 12 页。信噪比近似用到特征在原点附近的一阶展开，路径分析对图的稀疏性和边的条件独立性有要求。残差连接混合奇偶阶传播，文中的最优连边结论不能直接照搬。未核查补充证明和代码，未独立复现。",
+        "en": "I read the 12-page PNAS version of record. The signal-to-noise approximation uses a first-order expansion near zero. The path analysis assumes sparse graphs with conditionally independent edges. Residual connections mix odd and even orders, so the optimal rewiring result need not carry over. I did not check supplementary proofs or code or replicate the experiments."
+      },
+      "reading_comment": {
+        "zh": [
+          "我会先把图 3B 里的二阶曲线遮住，猜一猜同类边占多少时，图卷积最难判断节点类别。",
+          "在作者的等规模双块模型里，最容易混淆的是同类边和异类边各占一半附近。再翻到表 3，重连让 Actor 上的准确率从 25.95% 升到 30.79%，在 Cora 上几乎没变化。决定改图之前，值得先看原图走几步还能留下多少类别信息。"
+        ],
+        "en": [
+          "Try covering the second-order curve in Figure 3B. At what fraction of same-class edges would you expect a graph convolution to struggle most?",
+          "In the balanced two-block example, the difficult region is near an even split between same-class and cross-class edges. In Table 3, rewiring raises accuracy on Actor from 25.95% to 30.79% but barely changes it on Cora. Before changing a graph, I would check how much class information survives several steps."
+        ]
+      },
+      "publication_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8"
+    },
+    {
       "doi": "10.1073/pnas.2621837123",
       "recommended_on": "2026-12-17",
       "selection": "new_in_update",
@@ -27177,5 +27873,5 @@
       "supersedes_sha256": "9bbaeab5ccbe87538505825bed4b5f17c406949eb60f24274ea8c8882bf981a0"
     }
   ],
-  "daily_suggestions_sha256": "0afd99de5aef12b3b7faedc038316f722ccb181904811b0d39c1cb1f9a6e47d1"
+  "daily_suggestions_sha256": "17da659cff3e89e498467ba47d1bdd8ff63499e3185f4428ecd1d0f6a6495c2b"
 }
