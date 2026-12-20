@@ -5742,6 +5742,84 @@
         ]
       },
       "publication_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8"
+    },
+    {
+      "doi": "10.1038/s41467-026-81198-w",
+      "recommended_on": "2026-12-20",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-12-18-to-19-01",
+      "assessment_sha256": "6135496ef4513f2aae6af61d55b15dd84c6457088d9f9502e281a61868f57748",
+      "input_sha256": "df065c5bf4ed09ae0ec1ef50e81fe40509d7dcec9a681ccfec48881f3c7fdaa1",
+      "evidence_sha256": "d330ec469e673537fb33126982db4052159f673b781bc2a9180db80a5d10c70d",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-20T11:10:53.154535+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-81198-w",
+        "title": "Local habitat quality and landscape effects on plant-pollinator network functioning and robustness across Europe",
+        "sha256": "42702ff5e80854d315171fb0fc7e5601cb326d85b8159c824d897364b985eb07",
+        "version": "Nature Communications, Article in Press, published online 18 December 2026",
+        "source_url": "https://www.nature.com/articles/s41467-026-81198-w",
+        "source_kind": "publisher_fulltext",
+        "pages": 17,
+        "read_scope": "All 17 pages including Figures 1–7, methods and references. No supplementary materials, replication or independent data checks.",
+        "reviewed_at": "2026-12-20T11:10:53.154535+08:00"
+      },
+      "question": {
+        "zh": "更经得起物种消失的网络，也能给植物提供更好的传粉服务吗？",
+        "en": "Do networks that withstand species loss also deliver better pollination to plants?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "对照图 4 的两个面板",
+            "en": "Compare the two panels in Figure 4"
+          },
+          "text": {
+            "zh": "作者用访花频率给植物和传粉昆虫之间的连边赋权。在欧洲 13 国的 618 个农业景观中，样地里开花植物的种类越多，网络在模拟中越能承受物种消失，植物的平均传粉服务指数却越低。",
+            "en": "The authors weighted links between plants and pollinators by visit frequency. Across 618 agricultural landscapes in 13 European countries, sites with more flowering plant species had networks that withstood more simulated species loss, yet plants had a lower mean pollination service index."
+          }
+        },
+        {
+          "heading": {
+            "zh": "失去伙伴后，谁能替代它？",
+            "en": "Which partners can fill a gap?"
+          },
+          "text": {
+            "zh": "模型用昆虫的食性广度和花形限制新连边。图 6 把模拟剩余的物种数与配对的、花种较少的样地作比较。中等或严格的重连限制比宽松限制更接近观测，两者之间没有显著差异。",
+            "en": "The model uses pollinator diet breadth and flower shape to constrain new links. Figure 6 compares simulated species counts with counts at paired sites with fewer flower species. Moderate and strict constraints both fit better than permissive rewiring, with no significant difference between the two tighter rules."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用种子检验网络指标",
+            "en": "Check the index against seeds"
+          },
+          "text": {
+            "zh": "传粉服务指数用访花记录估计同种花粉的传递。图 5 用两项研究中八种植物的数据做了检验，指数较高时，有活力的种子占比也较高。这给网络指标提供了一个能在野外核对的参照。",
+            "en": "The service index estimates the transfer of pollen between plants of the same species from visit records. In data for eight plant species from two studies, higher index values were associated with a larger fraction of viable seeds. Figure 5 gives the network measure a field check."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究二部网络、级联失效和网络重连的读者，尤其是想知道如何用观测数据检验重连假设的人。",
+        "en": "For readers studying bipartite networks, cascading failures or rewiring who want to test their assumptions against field observations."
+      },
+      "reading_caveat": {
+        "zh": "已读 12 月 18 日在线发表的出版方 Article in Press 全文 17 页，包括图 1–7、方法和参考文献，最终编辑版尚待发布。样地配对比较没有跟踪同一地点物种消失前后的变化，不能据此推断增加花种会降低传粉服务。未核查补充材料和原始数据，未独立复现。",
+        "en": "I read all 17 pages of the publisher’s Article in Press, published online on 18 December, including Figures 1–7, methods and references. Final editing is pending. The paired sites do not track extinctions over time at one location, so the comparison cannot establish that adding flower species reduces pollination. I did not check the supplements or raw data or replicate the analysis."
+      },
+      "reading_comment": {
+        "zh": [
+          "一只蜂原来常去的花消失了。换一种花，它或许还能找到食物。但对下一朵花来说，重要的是这只蜂身上有没有来自同种植物的花粉。",
+          "带着这两个问题读图 4。作者在模拟中先移除连接最少的植物，记录要移除多大比例才会让网络损失一半物种。再看另一张图，那里问的是平均每种植物能得到多少传粉服务。用同一批访花记录衡量这两件事，竟会看到相反的趋势。"
+        ],
+        "en": [
+          "A bee loses its usual flower. Switching to another species might keep the bee fed. For the next flower, what matters is whether the bee carries pollen from its own species.",
+          "Read Figure 4 with both questions in mind. The simulation removes the least connected plants first and tracks the fraction that must disappear before the network loses half its species. The other panel asks how much pollination service the average plant species receives. The same visit records yield opposite trends."
+        ]
+      },
+      "publication_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8"
     }
   ],
   "revisions": [
