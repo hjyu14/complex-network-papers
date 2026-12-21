@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T03:31:46.204305+00:00",
+  "generated_at": "2026-12-21T03:00:05.534155+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-20",
-  "window_days": 111,
+  "window_end": "2026-12-21",
+  "window_days": 112,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "013298a5009628ce5502519a889c37793a7d1afb38cd31f60f286915d58d3fc1",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "4bfbeae3e045a2def4edf79d10a37e02581be79df35a798100425d13bff36e11",
-  "author_metadata_sha256": "86eb7254b03efa3c7a99284f275fb9962560b4316f26bc91bd11ad20ca602913",
+  "reading_notes_sha256": "6a261ec537ef7247d577ade52dfe0ab4ebf8e7a61fe15d01219991e906c46bfe",
+  "author_metadata_sha256": "190c7a3e32de24d2a4e4fca0da0a64049982729cae61e675fa427ca868deb4d6",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -5044,9 +5044,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-20-to-21-01",
+      "config_sha256": "7752147f00c90771d40ca4ab8ad3c2a64294270a78df151138803283a9c17e21",
+      "window_start": "2026-12-20",
+      "window_end": "2026-12-21",
+      "rule_sha256": "5170742a37ded2211e3e329987dc6eb6797bb9adbfce86b0c6f9213e1d31cf86",
+      "screening_log_sha256": "71d241f0c9ba26b369e76c3508418f78850067212a74ce319852472a764ec482",
+      "candidate_sha256": "934fbcaa9d32b18b6c4845eb406e040d11f2f74c124ea60b7258c717bc004563",
+      "author_metadata_sha256": "0b157662ec82cc0ba1745968fee5f2ec6265e6c4eaf2a49facf644bef7fb4dc7",
+      "run_manifest_sha256": "82807eb4cfac4df9d0370a2ea4e917272e460ec598e76b446d72af4600c90767",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-20-to-21-01",
+          "files": {
+            "candidates.json": "934fbcaa9d32b18b6c4845eb406e040d11f2f74c124ea60b7258c717bc004563",
+            "coverage.json": "15947c3b19f64201baccb966b883cf1c1ef3de1d68fa34d4c86df199c603e925",
+            "collection-log.jsonl": "afba9749dcc775995e16257ea94d2c785b2234e0d71d7f3296eff5c288cabd9a",
+            "screening-log.jsonl": "5c9c9b9decf147c769872de882e4554ff0dafe504a20656981c52844f64ac6c6",
+            "inputs/manifest.json": "808467ecab8e772e77efc1b3a97706508217e4ffbc008dc9262bced5678a8956",
+            "inputs/sources.json": "02a9b25cd600fba1d558c69dae81f15d97ba5d6ce17b1894ccd9ffaf947f06f2",
+            "inputs/screening-protocol.md": "e1f0351796a5357379a25c6e2a0680b2a195e2a0d392ac6c06e9e8f55bc50a25"
+          },
+          "candidate_sha256": "934fbcaa9d32b18b6c4845eb406e040d11f2f74c124ea60b7258c717bc004563",
+          "rule_sha256": "5170742a37ded2211e3e329987dc6eb6797bb9adbfce86b0c6f9213e1d31cf86",
+          "screening_log_sha256": "71d241f0c9ba26b369e76c3508418f78850067212a74ce319852472a764ec482"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "0b157662ec82cc0ba1745968fee5f2ec6265e6c4eaf2a49facf644bef7fb4dc7",
+          "audit": {
+            "path": "reports/runs/2026-12-20-to-21-01/screening-log.jsonl",
+            "sha256": "5c9c9b9decf147c769872de882e4554ff0dafe504a20656981c52844f64ac6c6"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "8efda69d54968aed948f44523f8313da5c8aea64dd69b08c6e8f055a7c2ab776"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": false
     }
   ],
-  "author_available_count": 76,
+  "author_available_count": 77,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -5190,7 +5234,7 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1461,
+      "candidate_count": 1462,
       "publisher_verified_inventory_count": 1461,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
@@ -5957,6 +6001,15 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "Nature",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": false
         }
       ]
     },
@@ -6686,13 +6739,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 3289,
-      "publisher_verified_inventory_count": 3277,
+      "candidate_count": 3313,
+      "publisher_verified_inventory_count": 3301,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7404,6 +7466,15 @@
           "journal": "NC",
           "candidate_count": 31,
           "publisher_verified_inventory_count": 31,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "NC",
+          "candidate_count": 25,
+          "publisher_verified_inventory_count": 25,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -8121,6 +8192,15 @@
         {
           "window_start": "2026-12-19",
           "window_end": "2026-12-20",
+          "journal": "NMI",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
           "journal": "NMI",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -8846,6 +8926,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -9561,6 +9650,15 @@
         {
           "window_start": "2026-12-19",
           "window_end": "2026-12-20",
+          "journal": "PRX",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
           "journal": "PRX",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -10286,6 +10384,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "PRL",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -11001,6 +11108,15 @@
         {
           "window_start": "2026-12-19",
           "window_end": "2026-12-20",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
           "journal": "SA",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -11726,6 +11842,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "PNAS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12401,6 +12526,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12441,6 +12575,15 @@
         {
           "window_start": "2026-12-19",
           "window_end": "2026-12-20",
+          "journal": "NHB",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
           "journal": "NHB",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -12491,6 +12634,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "NCities",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12536,28 +12688,39 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-20",
+          "window_end": "2026-12-21",
+          "journal": "NEE",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 11737,
+  "candidate_count": 11762,
   "screening_counts": {
-    "excluded": 11236,
-    "core": 66,
+    "excluded": 11260,
+    "core": 67,
     "transferable_application": 10,
     "outside_selection": 421,
     "aps_accepted_awaiting_publication": 4,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 76
+    "included": 77
   },
-  "published_count": 70,
+  "published_count": 71,
   "accepted_count": 6,
   "latest_update": {
-    "run": "reports/runs/2026-12-19-to-20-01",
-    "reviewed_at": "2026-12-20T03:20:04.056171+00:00",
-    "newly_included_count": 0,
-    "newly_included_dois": [],
+    "run": "reports/runs/2026-12-20-to-21-01",
+    "reviewed_at": "2026-12-21T02:47:31.993012+00:00",
+    "newly_included_count": 1,
+    "newly_included_dois": [
+      "10.1038/s41467-026-81236-7"
+    ],
     "accepted_to_published_count": 0,
     "accepted_to_published_dois": [],
     "aps_accepted_awaiting_publication_dois": [
@@ -12575,6 +12738,75 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1038/s41467-026-81236-7",
+      "url": "https://doi.org/10.1038/s41467-026-81236-7",
+      "title": "Structural change in the global maritime network 1880-2020",
+      "authors": [
+        "César Ducruet",
+        "Dimitrios Tsiotas",
+        "Bruno Marnot",
+        "Bárbara Polo-Martín",
+        "Hidekazu Itoh",
+        "Elyass Sayd"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "4ebc5d859455a3f149ccf54a535b5df543763263cdf6d657aa6a2360ee4ca077",
+      "author_source_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81236-7",
+      "author_retrieved_at": "2026-12-21T02:35:41.926771+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-20",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-20",
+        "basis": "published-online",
+        "source_url": "https://www.nature.com/articles/s41467-026-81236-7",
+        "publication_status": "published",
+        "published_date": "2026-12-20"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-20",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Explicit abstract was read and supports original research; official type retained."
+      },
+      "categories": [
+        "network_structure",
+        "network_resilience"
+      ],
+      "scope_class": "core",
+      "note_en": "The authors reconstructed global shipping networks from 1880 to 2020. Normalized rounds to fragment the network rose over time when removing one hub at a time and fell when removing all ports tied for the highest degree together.",
+      "note_zh": "作者重建了 1880 至 2020 年的全球海运网络。逐个移除连接最多的港口与成批移除并列第一的港口时，拆散网络所需的归一化轮数呈相反的历史趋势。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "96aeec6e117c176b40ebf309a8d399568b7c8fc23282903471b17fc14cd20275",
+      "input_sha256": "a843591ba1cfda997d9a240c2404c1ce863576a193d6b17a15a01a39223fb1da",
+      "material_sha256": "dbaa2df67d4888fa0bdc830a6f1c115e000a9b8f27a2ad857e3a0bb54fb4cf75",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "dbaa2df67d4888fa0bdc830a6f1c115e000a9b8f27a2ad857e3a0bb54fb4cf75",
+      "rule_sha256": "5170742a37ded2211e3e329987dc6eb6797bb9adbfce86b0c6f9213e1d31cf86",
+      "featured": "NC",
+      "evidence": [
+        "从跨越 140 年的船舶移动记录重建港口网络，考察连接效率、空间与拓扑稀疏化及定向移除核心时的脆弱性。不同网络指标随时间出现相反变化，直接回答交通网络的效率与鲁棒性是否同步改善。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-81236-7",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-81236-7",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1073/pnas.2610617123",
       "url": "https://doi.org/10.1073/pnas.2610617123",
@@ -23760,9 +23992,195 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "54f56c837083056fe80fa108fc02fa23df002fe344732d8af54369f809fa8503"
+    },
+    {
+      "current_run": "reports/runs/2026-12-20-to-21-01",
+      "candidate_sha256": "934fbcaa9d32b18b6c4845eb406e040d11f2f74c124ea60b7258c717bc004563",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14",
+        "reports/runs/2026-12-06-to-07-01": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+        "reports/runs/2026-12-07-to-08-01": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663",
+        "reports/runs/2026-12-08-to-09-01": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a",
+        "reports/runs/2026-12-09-to-10-01": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16",
+        "reports/runs/2026-12-10-to-11-01": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72",
+        "reports/runs/2026-12-11-to-12-01": "2908a95921ed7ee1f86db1b5d4ce49b8481e7745a3bf73cfe69d6f07487655ab",
+        "reports/runs/2026-12-12-to-13-01": "e71ac451d55b958c17cfdc122431f82105a29a16049bf481695e1154c9ffbfd8",
+        "reports/runs/2026-12-13-to-14-01": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+        "reports/runs/2026-12-14-to-15-01": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+        "reports/runs/2026-12-15-to-16-01": "68e9cc9a2eef27fcc225f4313f09307fa71856aabe454b97c93c58ab98319a6d",
+        "reports/runs/2026-12-16-to-17-01": "13aac0048b2bad10453221491dc23c0d346ce6a915f2aae4c3e09ae2f9b24a3c",
+        "reports/runs/2026-09-01-to-12-17-expansion-01": "aaba04657109d1a112c6355d708035b04f3c65bb4f5d8aaedb58d92ba0fc56db",
+        "reports/runs/2026-12-17-to-18-01": "a52c24eb8e4964eef59eafc143e71030d4442d197b161ff4b1f1d04e63900a8b",
+        "reports/runs/2026-12-18-to-19-01": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8",
+        "reports/runs/2026-12-19-to-20-01": "9e66d06989298b74caa457e4206bf3978f4a9793dce9c553a85f5bd2efd8d651"
+      },
+      "counts": {
+        "in_window": 26,
+        "newly_reviewed": 25,
+        "historically_reviewed": 1,
+        "state_updates": 0,
+        "categories": {
+          "excluded": 25,
+          "core": 1
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "da8ff55aadd380cc0d1e25f64d4a606e2e1d07c4e7c35c332a5578bb049605de"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1038/s41467-026-81236-7",
+      "recommended_on": "2026-12-21",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-20-to-21-01",
+      "assessment_sha256": "96aeec6e117c176b40ebf309a8d399568b7c8fc23282903471b17fc14cd20275",
+      "input_sha256": "a843591ba1cfda997d9a240c2404c1ce863576a193d6b17a15a01a39223fb1da",
+      "evidence_sha256": "dbaa2df67d4888fa0bdc830a6f1c115e000a9b8f27a2ad857e3a0bb54fb4cf75",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-21T10:39:58.035343+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-81236-7",
+        "title": "Structural change in the global maritime network 1880-2020",
+        "sha256": "ab7cba6d9afeb1838ac62f29992bebb25e666c06817ed7beb601d3ae0eb45181",
+        "version": "Nature Communications, Article in Press, published online 20 December 2026",
+        "source_url": "https://www.nature.com/articles/s41467-026-81236-7",
+        "source_kind": "publisher_fulltext",
+        "pages": 18,
+        "read_scope": "Read the main text, discussion, methods, figure captions, tables and data statement in the 18-page publisher PDF. Visually checked Figs 2, 4 and 7 and Tables 2–3. Did not verify references, supplements or source data or reproduce the study.",
+        "reviewed_at": "2026-12-21T10:39:58.035343+08:00"
+      },
+      "question": {
+        "zh": "几个港口并列第一时，先移走一个，还是同时移走？",
+        "en": "What changes if you remove tied shipping hubs together or one at a time?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "一艘船，几条边？",
+            "en": "Count the links"
+          },
+          "text": {
+            "zh": "一艘船依次停靠甲、乙、丙三港，只留下甲乙和乙丙两条无向边。边权计航次数。要找邻港最多的枢纽，不能直接拿吞吐量排名。",
+            "en": "A ship calling at A, B and C in order adds two undirected links, A–B and B–C. Weights count voyages. The port with the most distinct neighbors need not handle the most cargo."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把两条曲线放在一起",
+            "en": "Read Figure 7"
+          },
+          "text": {
+            "zh": "看图 7 中最大连通分量缩至自身初始规模 5% 以下的情形。逐个移除当前度最高的港口，归一化轮数随年代上升。每轮一起移走并列第一的所有港口，趋势却向下。",
+            "en": "In Figure 7, follow the largest component down to under 5% of its initial size. Normalized rounds rise across the historical snapshots for single removals and fall when all ports tied for the highest degree go together."
+          }
+        },
+        {
+          "heading": {
+            "zh": "每一轮移走多少港口？",
+            "en": "What is a round?"
+          },
+          "text": {
+            "zh": "作者用网络规模归一化移除轮数。一轮可以移走多个港口，所以轮数减少并不意味着让网络解体所需关闭的港口也更少。",
+            "en": "The authors divide the number of rounds by network size. A round can remove several ports, so fewer rounds need not mean fewer ports lost."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究交通网络、节点重要性，或需要为网络瓦解实验选择比较尺度的读者。",
+        "en": "For readers studying transport networks, ranking nodes or choosing how to compare dismantling strategies."
+      },
+      "reading_caveat": {
+        "zh": "读过已在线发表的 18 页 Article in Press 正文、方法、图表和数据声明，版本尚待最终编辑。历史快照上的移除实验没有模拟船舶改道和港口恢复。未核查补充材料和原始数据，未独立复现。",
+        "en": "I read the text, methods, figures, tables and data statement in the 18-page published Article in Press, pending final editing. The removal experiments on historical snapshots do not model rerouting or recovery. I did not check supplements or raw data or reproduce the results."
+      },
+      "reading_comment": {
+        "zh": [
+          "假设两个相连的港口各有十个邻港，并列第一。先移走一个，另一个就只剩九个邻港。重新排名时，它可能已经让出了第一的位置。若第一轮同时移走两个，就没有这个重新排名的机会。",
+          "这也是我会把图 7 的两种移除方式放在一起看的原因。作者用劳合社的航运记录，大约每五年取一次样，拼出 140 年的海运网络变化。同一批历史快照，光是改变何时重新排名，就足以让我们对网络是否越来越难拆散给出不同的回答。"
+        ],
+        "en": [
+          "Imagine two connected ports tied for first with ten neighbors each. Remove one and the other now has nine. When you rank the ports again, it might have lost the top spot. Remove both in the first round and there is no chance to reconsider the second port.",
+          "That is why I would read the two experiments in Figure 7 side by side. The authors sampled Lloyd’s Shipping Index at roughly five-year intervals over 140 years. On the same snapshots, the timing of the next ranking can change the answer to a basic question. Is the network getting harder to break apart?"
+        ]
+      },
+      "publication_sha256": "82807eb4cfac4df9d0370a2ea4e917272e460ec598e76b446d72af4600c90767"
+    },
     {
       "doi": "10.1038/s41467-026-81198-w",
       "recommended_on": "2026-12-20",
@@ -28213,6 +28631,84 @@
       "publication_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8"
     },
     {
+      "doi": "10.1038/s41467-026-81236-7",
+      "recommended_on": "2026-12-21",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-20-to-21-01",
+      "assessment_sha256": "96aeec6e117c176b40ebf309a8d399568b7c8fc23282903471b17fc14cd20275",
+      "input_sha256": "a843591ba1cfda997d9a240c2404c1ce863576a193d6b17a15a01a39223fb1da",
+      "evidence_sha256": "dbaa2df67d4888fa0bdc830a6f1c115e000a9b8f27a2ad857e3a0bb54fb4cf75",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-21T10:39:58.035343+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-81236-7",
+        "title": "Structural change in the global maritime network 1880-2020",
+        "sha256": "ab7cba6d9afeb1838ac62f29992bebb25e666c06817ed7beb601d3ae0eb45181",
+        "version": "Nature Communications, Article in Press, published online 20 December 2026",
+        "source_url": "https://www.nature.com/articles/s41467-026-81236-7",
+        "source_kind": "publisher_fulltext",
+        "pages": 18,
+        "read_scope": "Read the main text, discussion, methods, figure captions, tables and data statement in the 18-page publisher PDF. Visually checked Figs 2, 4 and 7 and Tables 2–3. Did not verify references, supplements or source data or reproduce the study.",
+        "reviewed_at": "2026-12-21T10:39:58.035343+08:00"
+      },
+      "question": {
+        "zh": "几个港口并列第一时，先移走一个，还是同时移走？",
+        "en": "What changes if you remove tied shipping hubs together or one at a time?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "一艘船，几条边？",
+            "en": "Count the links"
+          },
+          "text": {
+            "zh": "一艘船依次停靠甲、乙、丙三港，只留下甲乙和乙丙两条无向边。边权计航次数。要找邻港最多的枢纽，不能直接拿吞吐量排名。",
+            "en": "A ship calling at A, B and C in order adds two undirected links, A–B and B–C. Weights count voyages. The port with the most distinct neighbors need not handle the most cargo."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把两条曲线放在一起",
+            "en": "Read Figure 7"
+          },
+          "text": {
+            "zh": "看图 7 中最大连通分量缩至自身初始规模 5% 以下的情形。逐个移除当前度最高的港口，归一化轮数随年代上升。每轮一起移走并列第一的所有港口，趋势却向下。",
+            "en": "In Figure 7, follow the largest component down to under 5% of its initial size. Normalized rounds rise across the historical snapshots for single removals and fall when all ports tied for the highest degree go together."
+          }
+        },
+        {
+          "heading": {
+            "zh": "每一轮移走多少港口？",
+            "en": "What is a round?"
+          },
+          "text": {
+            "zh": "作者用网络规模归一化移除轮数。一轮可以移走多个港口，所以轮数减少并不意味着让网络解体所需关闭的港口也更少。",
+            "en": "The authors divide the number of rounds by network size. A round can remove several ports, so fewer rounds need not mean fewer ports lost."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究交通网络、节点重要性，或需要为网络瓦解实验选择比较尺度的读者。",
+        "en": "For readers studying transport networks, ranking nodes or choosing how to compare dismantling strategies."
+      },
+      "reading_caveat": {
+        "zh": "读过已在线发表的 18 页 Article in Press 正文、方法、图表和数据声明，版本尚待最终编辑。历史快照上的移除实验没有模拟船舶改道和港口恢复。未核查补充材料和原始数据，未独立复现。",
+        "en": "I read the text, methods, figures, tables and data statement in the 18-page published Article in Press, pending final editing. The removal experiments on historical snapshots do not model rerouting or recovery. I did not check supplements or raw data or reproduce the results."
+      },
+      "reading_comment": {
+        "zh": [
+          "假设两个相连的港口各有十个邻港，并列第一。先移走一个，另一个就只剩九个邻港。重新排名时，它可能已经让出了第一的位置。若第一轮同时移走两个，就没有这个重新排名的机会。",
+          "这也是我会把图 7 的两种移除方式放在一起看的原因。作者用劳合社的航运记录，大约每五年取一次样，拼出 140 年的海运网络变化。同一批历史快照，光是改变何时重新排名，就足以让我们对网络是否越来越难拆散给出不同的回答。"
+        ],
+        "en": [
+          "Imagine two connected ports tied for first with ten neighbors each. Remove one and the other now has nine. When you rank the ports again, it might have lost the top spot. Remove both in the first round and there is no chance to reconsider the second port.",
+          "That is why I would read the two experiments in Figure 7 side by side. The authors sampled Lloyd’s Shipping Index at roughly five-year intervals over 140 years. On the same snapshots, the timing of the next ranking can change the answer to a basic question. Is the network getting harder to break apart?"
+        ]
+      },
+      "publication_sha256": "82807eb4cfac4df9d0370a2ea4e917272e460ec598e76b446d72af4600c90767"
+    },
+    {
       "doi": "10.1073/pnas.2621837123",
       "recommended_on": "2026-12-17",
       "selection": "new_in_update",
@@ -28292,5 +28788,5 @@
       "supersedes_sha256": "9bbaeab5ccbe87538505825bed4b5f17c406949eb60f24274ea8c8882bf981a0"
     }
   ],
-  "daily_suggestions_sha256": "8952f8a80f2a6474183f94dfbc2b793a9c8ea1cb9311227ad38331ed992ff300"
+  "daily_suggestions_sha256": "55f563f367bb315a9edc0bda213d165a743fb26832cea2880abcb1e2eb24e096"
 }

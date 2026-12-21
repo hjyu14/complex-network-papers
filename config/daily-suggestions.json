@@ -5820,6 +5820,84 @@
         ]
       },
       "publication_sha256": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8"
+    },
+    {
+      "doi": "10.1038/s41467-026-81236-7",
+      "recommended_on": "2026-12-21",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-20-to-21-01",
+      "assessment_sha256": "96aeec6e117c176b40ebf309a8d399568b7c8fc23282903471b17fc14cd20275",
+      "input_sha256": "a843591ba1cfda997d9a240c2404c1ce863576a193d6b17a15a01a39223fb1da",
+      "evidence_sha256": "dbaa2df67d4888fa0bdc830a6f1c115e000a9b8f27a2ad857e3a0bb54fb4cf75",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-21T10:39:58.035343+08:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-81236-7",
+        "title": "Structural change in the global maritime network 1880-2020",
+        "sha256": "ab7cba6d9afeb1838ac62f29992bebb25e666c06817ed7beb601d3ae0eb45181",
+        "version": "Nature Communications, Article in Press, published online 20 December 2026",
+        "source_url": "https://www.nature.com/articles/s41467-026-81236-7",
+        "source_kind": "publisher_fulltext",
+        "pages": 18,
+        "read_scope": "Read the main text, discussion, methods, figure captions, tables and data statement in the 18-page publisher PDF. Visually checked Figs 2, 4 and 7 and Tables 2–3. Did not verify references, supplements or source data or reproduce the study.",
+        "reviewed_at": "2026-12-21T10:39:58.035343+08:00"
+      },
+      "question": {
+        "zh": "几个港口并列第一时，先移走一个，还是同时移走？",
+        "en": "What changes if you remove tied shipping hubs together or one at a time?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "一艘船，几条边？",
+            "en": "Count the links"
+          },
+          "text": {
+            "zh": "一艘船依次停靠甲、乙、丙三港，只留下甲乙和乙丙两条无向边。边权计航次数。要找邻港最多的枢纽，不能直接拿吞吐量排名。",
+            "en": "A ship calling at A, B and C in order adds two undirected links, A–B and B–C. Weights count voyages. The port with the most distinct neighbors need not handle the most cargo."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把两条曲线放在一起",
+            "en": "Read Figure 7"
+          },
+          "text": {
+            "zh": "看图 7 中最大连通分量缩至自身初始规模 5% 以下的情形。逐个移除当前度最高的港口，归一化轮数随年代上升。每轮一起移走并列第一的所有港口，趋势却向下。",
+            "en": "In Figure 7, follow the largest component down to under 5% of its initial size. Normalized rounds rise across the historical snapshots for single removals and fall when all ports tied for the highest degree go together."
+          }
+        },
+        {
+          "heading": {
+            "zh": "每一轮移走多少港口？",
+            "en": "What is a round?"
+          },
+          "text": {
+            "zh": "作者用网络规模归一化移除轮数。一轮可以移走多个港口，所以轮数减少并不意味着让网络解体所需关闭的港口也更少。",
+            "en": "The authors divide the number of rounds by network size. A round can remove several ports, so fewer rounds need not mean fewer ports lost."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究交通网络、节点重要性，或需要为网络瓦解实验选择比较尺度的读者。",
+        "en": "For readers studying transport networks, ranking nodes or choosing how to compare dismantling strategies."
+      },
+      "reading_caveat": {
+        "zh": "读过已在线发表的 18 页 Article in Press 正文、方法、图表和数据声明，版本尚待最终编辑。历史快照上的移除实验没有模拟船舶改道和港口恢复。未核查补充材料和原始数据，未独立复现。",
+        "en": "I read the text, methods, figures, tables and data statement in the 18-page published Article in Press, pending final editing. The removal experiments on historical snapshots do not model rerouting or recovery. I did not check supplements or raw data or reproduce the results."
+      },
+      "reading_comment": {
+        "zh": [
+          "假设两个相连的港口各有十个邻港，并列第一。先移走一个，另一个就只剩九个邻港。重新排名时，它可能已经让出了第一的位置。若第一轮同时移走两个，就没有这个重新排名的机会。",
+          "这也是我会把图 7 的两种移除方式放在一起看的原因。作者用劳合社的航运记录，大约每五年取一次样，拼出 140 年的海运网络变化。同一批历史快照，光是改变何时重新排名，就足以让我们对网络是否越来越难拆散给出不同的回答。"
+        ],
+        "en": [
+          "Imagine two connected ports tied for first with ten neighbors each. Remove one and the other now has nine. When you rank the ports again, it might have lost the top spot. Remove both in the first round and there is no chance to reconsider the second port.",
+          "That is why I would read the two experiments in Figure 7 side by side. The authors sampled Lloyd’s Shipping Index at roughly five-year intervals over 140 years. On the same snapshots, the timing of the next ranking can change the answer to a basic question. Is the network getting harder to break apart?"
+        ]
+      },
+      "publication_sha256": "82807eb4cfac4df9d0370a2ea4e917272e460ec598e76b446d72af4600c90767"
     }
   ],
   "revisions": [
