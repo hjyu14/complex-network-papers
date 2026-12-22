@@ -5898,6 +5898,84 @@
         ]
       },
       "publication_sha256": "82807eb4cfac4df9d0370a2ea4e917272e460ec598e76b446d72af4600c90767"
+    },
+    {
+      "doi": "10.1038/s41467-026-81181-5",
+      "recommended_on": "2026-12-22",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-21-to-22-01",
+      "assessment_sha256": "4bd42c1849a1d4e6663beea4b73b04ae2782f5a8648744096fc70804077df8b9",
+      "input_sha256": "d64e1bfa895586a32a51310f69b25ab4b91c6600b95c62cf7328f42fe8c783d9",
+      "evidence_sha256": "be78b0044c24ff0cfaa940eb98f59b8cfc846d8d5b0def309f7f693a125cd256",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-21T23:20:42.313828+00:00",
+      "fulltext_review": {
+        "doi": "10.1038/s41467-026-81181-5",
+        "title": "Coexpression between gene families improves prediction of stress response across angiosperms",
+        "sha256": "d6c3ee144bb09e489a59835ce9db839354d0dd528018a5fe16f0abb6ebb3097b",
+        "version": "Nature Communications, Article in Press",
+        "source_url": "https://www.nature.com/articles/s41467-026-81181-5",
+        "source_kind": "publisher_fulltext",
+        "pages": 11,
+        "read_scope": "逐页阅读出版方 PDF 第 1–11 页，含正文、图 1–4 和图注、讨论、方法、数据与代码声明、参考文献及文末说明。未核查补充材料、数据、代码及引文原文，未独立复现。首页在线日期占位，按出版方目录及登记的在线日期 2026-12-21。尚待最终编辑。",
+        "reviewed_at": "2026-12-21T23:20:42.313828+00:00"
+      },
+      "question": {
+        "zh": "换了一个邻居，网络的组织方式就变了吗？",
+        "en": "When a node changes neighbors, has the network really reorganized?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "先选节点，再算边",
+            "en": "Define nodes before estimating links"
+          },
+          "text": {
+            "zh": "同一家族的基因有共同祖先。作者先平均家族成员的表达量，再计算家族间的相关性。这个顺序决定了哪些变化会保留下来。",
+            "en": "Genes in a family share an ancestor. The authors average expression within each family before correlating families. This order determines which differences survive."
+          }
+        },
+        {
+          "heading": {
+            "zh": "把分组打乱再试一次",
+            "en": "Shuffle the groups"
+          },
+          "text": {
+            "zh": "图 3 把真实家族和随机分组放在一起。随机组的跨物种邻居预测接近随机水平。光靠求平均，很难解释真实分组的优势。",
+            "en": "In Fig. 3, predicting coexpression partners across species works far better for real families than for random groups, whose scores hover near chance. Averaging alone is a poor explanation."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用另一个问题检验尺度",
+            "en": "Test the scale on a second question"
+          },
+          "text": {
+            "zh": "七组植物物种配对中，应激后表达同向与反向变化的数量比平均从约 3 比 1 升至 6 比 1。人鼠炎症数据用相关系数比较，提升未达显著。",
+            "en": "Across seven plant species pairs, the average ratio of concordant to discordant stress responses rose from about 3 to 6. A separate human–mouse comparison using correlations found no significant gain."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合需要对齐不同网络、选择节点粒度或解释连边变化的读者。",
+        "en": "For readers aligning networks, choosing node resolution or interpreting changes in links."
+      },
+      "reading_caveat": {
+        "zh": "读过出版方 11 页在线版，含图 1–4 与方法，尚待最终编辑。未核查补充材料或原始数据，未运行代码。共表达衡量相关性，家族平均可能掩盖单个基因的分化。",
+        "en": "I read the 11-page publisher PDF (Article in Press), including Figs. 1–4 and methods. I did not check the supplements or raw data or run the code. Coexpression measures association, and averaging can hide changes in individual genes."
+      },
+      "reading_comment": {
+        "zh": [
+          "假设两种植物都有一组近亲基因。第一种植物里，甲和乙的表达量一起涨落。第二种植物里，接替乙的是它的近亲丙。逐个基因比较，甲换了邻居。把乙和丙看成一家，甲和这一家的联系却可能还在。",
+          "可以把图 1 和图 3 对着读。前者画出了什么变化会被合并掉，后者问随便凑几组能不能得到同样的结果。比较两张网络前，值得先写下自己想保留哪些差异，再决定节点该怎么定义。"
+        ],
+        "en": [
+          "Suppose gene A tracks gene B in one plant but tracks a close relative of B in another. A has changed neighbors at the gene level. Its relationship with that family may still hold.",
+          "Read Figs. 1 and 3 together. The first shows which differences pooling can hide. The second asks whether arbitrary groups work as well. Before comparing networks, name the changes you want to detect. That choice helps define a node."
+        ]
+      },
+      "publication_sha256": "488deb66e6866a5fd7ccd2f016d2e0aebb834b7f4b27cce0568d22e0ca2ffc40"
     }
   ],
   "revisions": [
