@@ -45,6 +45,32 @@ class APSAcceptedDeferralTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Invalid APS accepted-paper deferral'):
             awaiting_aps_publication(self.workflow)
 
+    def test_browser_deferral_needs_loaded_identity_bound_section(self):
+        self.observation.pop('http_status')
+        self.observation.update(channel='publisher_browser', reviewer='Codex', page_loaded=True,
+                                record_sha256=digest(self.record), observed_at='2026-11-18T00:00:00Z',
+                                observation='Only the supplemental material notice follows Abstract.',
+                                abstract_section='empty', verified_metadata=dict(
+                                    doi=self.doi, title='Example', journal='PRE',
+                                    publication_status='accepted', accepted_date=self.record['date']))
+        self.assertIn(self.doi, awaiting_aps_publication(self.workflow))
+        for key, value in [('page_loaded', False), ('record_sha256', 'other'), ('http_status', 403),
+                           ('observed_at', 'unknown'), ('abstract_section', 'challenge'),
+                           ('reviewer', ''), ('observation', '')]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                self.workflow.log.events[0]['data'] = dict(self.observation, **{key: value})
+                awaiting_aps_publication(self.workflow)
+        for key in self.observation['verified_metadata']:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                meta = dict(self.observation['verified_metadata'], **{key: 'unmatched'})
+                self.workflow.log.events[0]['data'] = dict(self.observation, verified_metadata=meta)
+                awaiting_aps_publication(self.workflow)
+        self.workflow.log.events[0]['data'] = dict(self.observation, abstract_section='explicit_no_abstract')
+        self.assertIn(self.doi, awaiting_aps_publication(self.workflow))
+        self.workflow.log.events.append(dict(kind='material_cached', data={'doi': self.doi}))
+        with self.assertRaises(ValueError):
+            awaiting_aps_publication(self.workflow)
+
     def test_historical_deferral_does_not_waive_published_review(self):
         waiting = awaiting_aps_publication(self.workflow)
         record = dict(self.record, window_membership='out_of_window')

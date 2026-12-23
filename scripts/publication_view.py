@@ -243,9 +243,7 @@ def awaiting_aps_publication(w):
                 or data.get('candidate_sha256') != w.input_sha
                 or data.get('record_sha256') != digest(record) or not data.get('authorization')
                 or evidence.get('doi') != doi or evidence.get('source_url') != url
-                or evidence.get('channel') != 'publisher'
-                or evidence.get('result') != 'no_explicit_abstract' or evidence.get('http_status') != 200
-                or (evidence.get('verified_metadata', {}).get('doi') or '').lower() != doi):
+                or not screen.aps_empty_abstract_observed(evidence, record)):
             raise ValueError('Invalid APS accepted-paper deferral: '+doi)
         deferred[doi] = {'deferral_sha256': event['sha256'], 'record_sha256': digest(record),
                          'journal': record['journal'], 'accepted_date': record['date']}

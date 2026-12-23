@@ -39,6 +39,33 @@ NON_TARGET_TYPES = {'News', 'Career Column', 'Career Feature', 'News & Views',
                     'Expression of Concern'}
 
 
+def aps_empty_abstract_observed(data, record):
+    """Match a successful publisher response or a reviewed, rendered Accepted page."""
+    doi = record['doi']
+    url = f"https://journals.aps.org/{record['journal'].lower()}/accepted/{doi}"
+    meta = data.get('verified_metadata') or {}
+    if (data.get('doi') != doi or data.get('source_url') != url
+            or data.get('result') != 'no_explicit_abstract'
+            or (meta.get('doi') or '').lower() != doi):
+        return False
+    if data.get('channel') == 'publisher':
+        return data.get('http_status') == 200
+    if data.get('channel') != 'publisher_browser' or 'http_status' in data:
+        return False
+    try:
+        stamp = datetime.fromisoformat(data['observed_at'].replace('Z', '+00:00'))
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return False
+    return bool(stamp.utcoffset() is not None and data.get('reviewer')
+                and data.get('record_sha256') == digest(record)
+                and data.get('page_loaded') is True and data.get('observation')
+                and data.get('abstract_section') in {'empty', 'explicit_no_abstract'}
+                and meta.get('title') == record['title']
+                and meta.get('journal') == record['journal']
+                and meta.get('publication_status') == 'accepted'
+                and meta.get('accepted_date') == record['date'])
+
+
 class BufferedLog:
     """Workers buffer public events; only the coordinator appends the shared log."""
     def __init__(self, events):
@@ -583,10 +610,7 @@ class Workflow:
             return
         for event in reversed(self.log.events):
             data = event['data']
-            if (event['kind'] == 'source_attempt' and data.get('doi') == doi
-                    and data.get('channel') == 'publisher' and data.get('source_url') == url
-                    and data.get('http_status') == 200 and data.get('result') == 'no_explicit_abstract'
-                    and (data.get('verified_metadata', {}).get('doi') or '').lower() == doi):
+            if event['kind'] == 'source_attempt' and aps_empty_abstract_observed(data, record):
                 self.log.add('aps_accepted_awaiting_publication', {
                     'doi': doi, 'candidate_sha256': self.input_sha, 'record_sha256': digest(record),
                     'observation_sha256': event['sha256'],

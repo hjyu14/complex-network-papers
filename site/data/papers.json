@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T03:18:19.344014+00:00",
+  "generated_at": "2026-12-23T00:00:33.132962+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-22",
-  "window_days": 113,
+  "window_end": "2026-12-23",
+  "window_days": 114,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "013298a5009628ce5502519a889c37793a7d1afb38cd31f60f286915d58d3fc1",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "c1c41b0bcb7190f0cd3660742ef9585af6879981f068b175b63f92eecc2d5385",
-  "author_metadata_sha256": "612f32c75ff3a370688ec9ab2e58ffd7909b461e3604dc17b7fab1dbfa4afc8d",
+  "reading_notes_sha256": "5a2addd1161fb41fe99ee69dd5720524e873e2206d2f887e246f3d33e0754b30",
+  "author_metadata_sha256": "bb3f0550282345ff37d7a9cabab43e964feb1e9c8985d24a30cbcebe20a5f698",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -5132,6 +5132,50 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-22-to-23-01",
+      "config_sha256": "d9a0da0b1a30ff077b3b3589f71181b853c77277772930717457ee46f4320fb2",
+      "window_start": "2026-12-22",
+      "window_end": "2026-12-23",
+      "rule_sha256": "19f992102d15a534c0fa55342ebcab5181b342222d90924d2f244e5c4c30cbe4",
+      "screening_log_sha256": "d527da86084c59115079fe1a738b8a4ed56e7dc7162989f34178bbf7f9958a26",
+      "candidate_sha256": "0b55873b62d2db13e5fe03f338916b656593d304c87679fb68e327cc9996ee66",
+      "author_metadata_sha256": "5fa29611df8d6a78a563ef1229ad4e23f6ebf6efd287481c8b09f9362ae2ea4f",
+      "run_manifest_sha256": "63469efb31629e29cf7ac09042d9d577620bcf678ced75d539f1281823e7e545",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-22-to-23-01",
+          "files": {
+            "candidates.json": "0b55873b62d2db13e5fe03f338916b656593d304c87679fb68e327cc9996ee66",
+            "coverage.json": "6e61fe4c77bda9e506d70f929f8103694e71ef9125bccabeaedd11ae938a095e",
+            "collection-log.jsonl": "1bd2f05b9966289f431c1f86bc7abcd46a17eb29280ded76b821dd0a2e358804",
+            "screening-log.jsonl": "c9795c8993705e31afa0da6bdb453d4f8a8aa33ebdb5f445b4654e8effa85657",
+            "inputs/manifest.json": "f6673f1dbd6d55e8f679c18c412da29ec2e700a47a26c3328e58a5454bb0077e",
+            "inputs/sources.json": "40a9246863513d9ef2c9caa6a3ec66967b62cfc24862e5f46affc76b51a19e58",
+            "inputs/screening-protocol.md": "e1f0351796a5357379a25c6e2a0680b2a195e2a0d392ac6c06e9e8f55bc50a25"
+          },
+          "candidate_sha256": "0b55873b62d2db13e5fe03f338916b656593d304c87679fb68e327cc9996ee66",
+          "rule_sha256": "19f992102d15a534c0fa55342ebcab5181b342222d90924d2f244e5c4c30cbe4",
+          "screening_log_sha256": "d527da86084c59115079fe1a738b8a4ed56e7dc7162989f34178bbf7f9958a26"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "5fa29611df8d6a78a563ef1229ad4e23f6ebf6efd287481c8b09f9362ae2ea4f",
+          "audit": {
+            "path": "reports/runs/2026-12-22-to-23-01/screening-log.jsonl",
+            "sha256": "c9795c8993705e31afa0da6bdb453d4f8a8aa33ebdb5f445b4654e8effa85657"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "6229760c54aeb2d9db73992a137e0bcfea6dd0a9406ba2dc5c06ab343ab8bd6f"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
   "author_available_count": 78,
@@ -5278,8 +5322,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1469,
-      "publisher_verified_inventory_count": 1469,
+      "candidate_count": 1476,
+      "publisher_verified_inventory_count": 1476,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6063,6 +6107,15 @@
           "publisher_verified_inventory_count": 8,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "Nature",
+          "candidate_count": 7,
+          "publisher_verified_inventory_count": 7,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -6810,13 +6863,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 3377,
-      "publisher_verified_inventory_count": 3365,
+      "candidate_count": 3431,
+      "publisher_verified_inventory_count": 3419,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7548,13 +7610,22 @@
           "publisher_verified_inventory_count": 64,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "NC",
+          "candidate_count": 54,
+          "publisher_verified_inventory_count": 54,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NMI",
-      "candidate_count": 62,
-      "publisher_verified_inventory_count": 62,
+      "candidate_count": 65,
+      "publisher_verified_inventory_count": 65,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -8281,6 +8352,15 @@
         {
           "window_start": "2026-12-21",
           "window_end": "2026-12-22",
+          "journal": "NMI",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
           "journal": "NMI",
           "candidate_count": 3,
           "publisher_verified_inventory_count": 3,
@@ -9024,13 +9104,22 @@
           "publisher_verified_inventory_count": 2,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 146,
-      "publisher_verified_inventory_count": 146,
+      "candidate_count": 148,
+      "publisher_verified_inventory_count": 148,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9762,13 +9851,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "PRX",
+          "candidate_count": 3,
+          "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1155,
-      "publisher_verified_inventory_count": 1155,
+      "candidate_count": 1170,
+      "publisher_verified_inventory_count": 1170,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10498,6 +10596,15 @@
           "journal": "PRL",
           "candidate_count": 18,
           "publisher_verified_inventory_count": 18,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "PRL",
+          "candidate_count": 33,
+          "publisher_verified_inventory_count": 33,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -11238,13 +11345,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1527,
-      "publisher_verified_inventory_count": 1527,
+      "candidate_count": 1538,
+      "publisher_verified_inventory_count": 1538,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -11976,6 +12092,15 @@
           "publisher_verified_inventory_count": 27,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "PNAS",
+          "candidate_count": 11,
+          "publisher_verified_inventory_count": 11,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12669,6 +12794,15 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12730,6 +12864,15 @@
           "journal": "NHB",
           "candidate_count": 4,
           "publisher_verified_inventory_count": 4,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "NHB",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -12795,13 +12938,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "NCities",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NEE",
-      "candidate_count": 89,
-      "publisher_verified_inventory_count": 89,
+      "candidate_count": 90,
+      "publisher_verified_inventory_count": 90,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -12858,35 +13010,48 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-22",
+          "window_end": "2026-12-23",
+          "journal": "NEE",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 11878,
+  "candidate_count": 11971,
   "screening_counts": {
-    "excluded": 11375,
+    "excluded": 11465,
     "core": 68,
     "transferable_application": 10,
     "outside_selection": 421,
-    "aps_accepted_awaiting_publication": 4,
+    "aps_accepted_awaiting_publication": 7,
     "review": 0,
     "deferred_unassessed": 0,
     "included": 78
   },
-  "published_count": 72,
-  "accepted_count": 6,
+  "published_count": 74,
+  "accepted_count": 4,
   "latest_update": {
-    "run": "reports/runs/2026-12-21-to-22-01",
-    "reviewed_at": "2026-12-22T03:05:32.049437+00:00",
-    "newly_included_count": 1,
-    "newly_included_dois": [
-      "10.1038/s41467-026-81181-5"
+    "run": "reports/runs/2026-12-22-to-23-01",
+    "reviewed_at": "2026-12-22T23:47:45.449353+00:00",
+    "newly_included_count": 0,
+    "newly_included_dois": [],
+    "accepted_to_published_count": 2,
+    "accepted_to_published_dois": [
+      "10.1103/3wr7-t9hm",
+      "10.1103/hgpw-33pw"
     ],
-    "accepted_to_published_count": 0,
-    "accepted_to_published_dois": [],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/57fp-dg3l",
       "10.1103/7xh9-y1ql",
+      "10.1103/bygc-g696",
+      "10.1103/dvp8-n3ld",
+      "10.1103/gb4w-nvmp",
       "10.1103/nmb2-2y4d",
       "10.1103/yzry-9g3b"
     ]
@@ -12899,6 +13064,178 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1103/hgpw-33pw",
+      "url": "https://doi.org/10.1103/hgpw-33pw",
+      "title": "Symmetry-Based Selection Rules for Higher-Order Interactions in Coupled Oscillators",
+      "authors": [
+        "Iván León",
+        "Riccardo Muolo",
+        "Yuanzhao Zhang",
+        "Maxime Lucas"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "1fe9ca8d42f451eedbaf5d6b9d43f5879c457767ba1c3e3db23952138d3a57f6",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2Fhgpw-33pw",
+      "author_retrieved_at": "2026-12-22T23:35:21.214740+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-22",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-22",
+        "basis": "published-online",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/hgpw-33pw",
+        "publication_status": "published",
+        "published_date": "2026-12-22"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-12-03",
+      "published_date": "2026-12-22",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis": "正式摘要报告原创分析，核对官方标题及目录无特殊类型冲突。作者用孤立振子和多体作用的对称性限制高阶相位耦合谐波。建模者可在相位约化前筛掉不相容的项，允许项的系数仍须另求。适用于文中弱耦合振子模型。",
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "d37fba9d568c59c67779b82bde6f46579a0a152f350c7782b2ebbf3d3200b5e4",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prl/abstract/10.1103/hgpw-33pw"
+        ]
+      },
+      "categories": [
+        "network_structure",
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "For weakly coupled oscillators with inversion symmetry, the parity of a many-body interaction in the receiving state restricts which phase harmonics can appear.",
+      "note_zh": "弱耦合振子具有反演对称性时，多体作用对目标状态的奇偶性限制了相位模型中能出现的谐波。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "3dfcf28147dc8d7971d51d0c8dc338326236a82a59a7c82140d3e2567c191c13",
+      "input_sha256": "b8726636c2d6421baff11704c7bfdab19ca9698f190fb3249a26604895b0f2ad",
+      "material_sha256": "d37fba9d568c59c67779b82bde6f46579a0a152f350c7782b2ebbf3d3200b5e4",
+      "review_evidence_kind": "abstract_excerpt",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "d37fba9d568c59c67779b82bde6f46579a0a152f350c7782b2ebbf3d3200b5e4",
+      "rule_sha256": "19f992102d15a534c0fa55342ebcab5181b342222d90924d2f244e5c4c30cbe4",
+      "featured": "PRL",
+      "evidence": [
+        "作者用孤立振子和多体作用的对称性限制高阶相位耦合谐波。建模者可在相位约化前筛掉不相容的项，允许项的系数仍须另求。适用于文中弱耦合振子模型。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2Fhgpw-33pw",
+      "evidence_url": "https://journals.aps.org/prl/abstract/10.1103/hgpw-33pw",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-12-03",
+        "published_date": "2026-12-22",
+        "previous_run": "reports/runs/2026-12-03-to-04-01",
+        "source_run": "reports/runs/2026-12-22-to-23-01",
+        "audit_sha256": "ee3972bd09f7b4253f89bb6c813aad2cba023d50c943d9de1c893c0637d771ee",
+        "previous_assessment_sha256": "edb75bae19d5d554d28175eeae651a49d2841c4504a1d60bbb553d33f288c5bf",
+        "assessment_sha256": "3dfcf28147dc8d7971d51d0c8dc338326236a82a59a7c82140d3e2567c191c13"
+      }
+    },
+    {
+      "doi": "10.1103/3wr7-t9hm",
+      "url": "https://doi.org/10.1103/3wr7-t9hm",
+      "title": "Emergent Self-Inhibition Governs the Landscape of Stable States in Complex Ecosystems",
+      "authors": [
+        "Nitesh Kumar Patro",
+        "Washington Taylor",
+        "Akshit Goyal"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "7ae7ee5cdadea652c9f6eefb7ce11a78e099dded899178539ca9319376e7fd2d",
+      "author_source_url": "https://api.crossref.org/works/10.1103%2F3wr7-t9hm",
+      "author_retrieved_at": "2026-12-22T23:35:17.745236+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Physical Review Letters",
+      "journal_short": "PRL",
+      "issns": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "date": "2026-12-22",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-22",
+        "basis": "published-online",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/3wr7-t9hm",
+        "publication_status": "published",
+        "published_date": "2026-12-22"
+      },
+      "publication_status": "published",
+      "accepted_date": "2026-11-18",
+      "published_date": "2026-12-22",
+      "article_type": null,
+      "type_provenance": {
+        "status": "verified",
+        "value": null,
+        "basis": "正式摘要报告原创分析，核对官方标题及目录无特殊类型冲突。在竞争占优且相互作用近对称的随机物种网络中，作者将稳定群落视作相互作用单元，用多样性和生物量解释随机初值下不同稳态到达概率的差别。读者可据此把吸引域大小与有效自抑制联系起来，适用范围限于所检验的模型区间。",
+        "basis_kind": "explicit_abstract_research_inference",
+        "research_nature": "original_research",
+        "material_sha256": "2118d2df59c6b4845a6f6b586de958ad77d5314ab62f211c1341e3851ca5a14f",
+        "special_type_check": "clear",
+        "specific_subtype": null,
+        "subtype_status": "not_required_for_inclusion",
+        "sources": [
+          "https://journals.aps.org/prl/abstract/10.1103/3wr7-t9hm"
+        ]
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "In predominantly competitive, nearly symmetric random ecosystems, stable communities with higher biomass show weaker self-inhibition and are reached more often from random initial conditions.",
+      "note_zh": "在以竞争为主、相互作用近对称的随机物种网络中，生物量较高的群落自抑制较弱，从随机初态到达这些稳态的概率更高。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "61e141b51b3c6d1cf92a35aaf43dd140b9b718c5de0df4192006b648f16abf66",
+      "input_sha256": "5ff86eed37d61489aadceee6d27c7ce02853dac9b307b7d446c2bad9fe80a387",
+      "material_sha256": "2118d2df59c6b4845a6f6b586de958ad77d5314ab62f211c1341e3851ca5a14f",
+      "review_evidence_kind": "abstract_excerpt",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "2118d2df59c6b4845a6f6b586de958ad77d5314ab62f211c1341e3851ca5a14f",
+      "rule_sha256": "19f992102d15a534c0fa55342ebcab5181b342222d90924d2f244e5c4c30cbe4",
+      "featured": "PRL",
+      "evidence": [
+        "在竞争占优且相互作用近对称的随机物种网络中，作者将稳定群落视作相互作用单元，用多样性和生物量解释随机初值下不同稳态到达概率的差别。读者可据此把吸引域大小与有效自抑制联系起来，适用范围限于所检验的模型区间。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1103%2F3wr7-t9hm",
+      "evidence_url": "https://journals.aps.org/prl/abstract/10.1103/3wr7-t9hm",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1",
+      "publication_transition": {
+        "kind": "accepted_to_published",
+        "accepted_date": "2026-11-18",
+        "published_date": "2026-12-22",
+        "previous_run": "reports/runs/2026-11-18-to-19-01",
+        "source_run": "reports/runs/2026-12-22-to-23-01",
+        "audit_sha256": "ee3972bd09f7b4253f89bb6c813aad2cba023d50c943d9de1c893c0637d771ee",
+        "previous_assessment_sha256": "f4f8c8465347489cd91ced3a0285c25be413501e81de08af6d50680175820489",
+        "assessment_sha256": "61e141b51b3c6d1cf92a35aaf43dd140b9b718c5de0df4192006b648f16abf66"
+      }
+    },
     {
       "doi": "10.1038/s41467-026-81181-5",
       "url": "https://doi.org/10.1038/s41467-026-81181-5",
@@ -14137,83 +14474,6 @@
       "screening_version": "newflow-1"
     },
     {
-      "doi": "10.1103/hgpw-33pw",
-      "url": "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw",
-      "title": "Symmetry-based selection rules for higher-order interactions in coupled oscillators",
-      "authors": [
-        "Iván Léon",
-        "Riccardo Muolo",
-        "Yuanzhao Zhang",
-        "Maxime Lucas"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "03736c84044fce893aeb9281430d631bf54669f4d20540b9b1d5b9cd03112fd6",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2Fhgpw-33pw",
-      "author_retrieved_at": "2026-12-03T23:57:56.640540+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review Letters",
-      "journal_short": "PRL",
-      "issns": [
-        "0031-9007",
-        "1079-7114"
-      ],
-      "date": "2026-12-03",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-12-03",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "source_url": "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw",
-        "accepted_date": "2026-12-03"
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-12-03",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "basis": "从单个振子的向量场和多体相互作用对称性推导哪些高阶相位谐波可以出现，无需求完整相位约化。结果给非成对耦合振子模型的构造提供通用选择规则。",
-        "material_sha256": "47ccac0f816253b551ff917982a82c6d76a817b25e3338a959eccd849dabcb6a",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw"
-        ]
-      },
-      "categories": [
-        "network_structure",
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "Symmetries of oscillators and their interactions restrict which harmonics can appear in higher-order phase coupling, without requiring the full phase reduction.",
-      "note_zh": "由振子与相互作用的对称性预测哪些高阶相位耦合谐波可以出现，无需求完整相位约化。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "edb75bae19d5d554d28175eeae651a49d2841c4504a1d60bbb553d33f288c5bf",
-      "input_sha256": "e34fd6bac1e8c70fe31a79d6d1d2ea5618079c18ce39abf5e99e80871553869d",
-      "material_sha256": "47ccac0f816253b551ff917982a82c6d76a817b25e3338a959eccd849dabcb6a",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "47ccac0f816253b551ff917982a82c6d76a817b25e3338a959eccd849dabcb6a",
-      "rule_sha256": "0f2d27ddb3bb9909bc89cd221107238ba00c580c07f0dbd5e16f7023c8fda929",
-      "featured": "PRL",
-      "evidence": [
-        "从单个振子的向量场和多体相互作用对称性推导哪些高阶相位谐波可以出现，无需求完整相位约化。结果给非成对耦合振子模型的构造提供通用选择规则。"
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2Fhgpw-33pw",
-      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/hgpw-33pw",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
       "doi": "10.1073/pnas.2627574123",
       "url": "https://doi.org/10.1073/pnas.2627574123",
       "title": "Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination",
@@ -14939,86 +15199,6 @@
       ],
       "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2518099123",
       "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2518099123",
-      "source": "Crossref and verified publisher/user evidence",
-      "retrieved_by": [
-        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
-      ],
-      "screening_version": "newflow-1"
-    },
-    {
-      "doi": "10.1103/3wr7-t9hm",
-      "url": "https://journals.aps.org/prl/accepted/10.1103/3wr7-t9hm",
-      "title": "Emergent self-inhibition governs the landscape of stable states in complex ecosystems",
-      "authors": [
-        "Nitesh Kumar Patro",
-        "Washington Taylor",
-        "Akshit Goyal"
-      ],
-      "author_metadata_status": "available",
-      "author_metadata_sha256": "1050f304ff4777afc979c4f911a70a8b0019c98aa3f7c5aaa0fabf149bd7ca88",
-      "author_source_url": "https://api.crossref.org/works/10.1103%2F3wr7-t9hm",
-      "author_retrieved_at": "2026-11-19T02:28:39.185770+00:00",
-      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
-      "journal": "Physical Review Letters",
-      "journal_short": "PRL",
-      "issns": [
-        "0031-9007",
-        "1079-7114"
-      ],
-      "date": "2026-11-18",
-      "date_source": "publisher.accepted",
-      "date_provenance": {
-        "status": "verified",
-        "value": "2026-11-18",
-        "basis": "publisher.accepted",
-        "publication_status": "accepted",
-        "published_date": null,
-        "accepted_date": "2026-11-18",
-        "source_url": "https://journals.aps.org/prl/accepted/10.1103/3wr7-t9hm",
-        "sources": [
-          "https://journals.aps.org/prl/accepted/10.1103/3wr7-t9hm"
-        ],
-        "basis_detail": "Calendar day from fixed publisher-verified inventory and explicit date resolution where recorded."
-      },
-      "publication_status": "accepted",
-      "accepted_date": "2026-11-18",
-      "published_date": null,
-      "article_type": null,
-      "type_provenance": {
-        "status": "verified",
-        "value": null,
-        "basis_kind": "explicit_abstract_research_inference",
-        "research_nature": "original_research",
-        "basis": "In random interspecies interaction systems, near-symmetric competitive coupling yields multiple stable communities whose accessibility is predicted by biomass and diversity after coarse-graining at the level of stable states. The contribution explains the attractor landscape of coupled ecological systems.",
-        "material_sha256": "024438c1dcffbd4621704e55be6797092b0c5fba881df23984a62940c1b2923f",
-        "special_type_check": "clear",
-        "specific_subtype": null,
-        "subtype_status": "not_required_for_inclusion",
-        "sources": [
-          "https://journals.aps.org/prl/accepted/10.1103/3wr7-t9hm"
-        ]
-      },
-      "categories": [
-        "network_collective"
-      ],
-      "scope_class": "core",
-      "note_en": "Nearly symmetric random competition produces alternative stable communities, whose accessibility is related to biomass and diversity.",
-      "note_zh": "近对称的随机竞争产生多种稳定生态群落，群落生物量和多样性有助于预测吸引态的可达性。",
-      "scope_authority": "assistant_abstract_screening",
-      "editorial_support_sha256": null,
-      "assessment_sha256": "f4f8c8465347489cd91ced3a0285c25be413501e81de08af6d50680175820489",
-      "input_sha256": "27f079ff62f73e69e567baa95341c3408507a1adbae0791d16c7f3e3e1fd13fa",
-      "material_sha256": "024438c1dcffbd4621704e55be6797092b0c5fba881df23984a62940c1b2923f",
-      "review_evidence_kind": "abstract",
-      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
-      "review_evidence_sha256": "024438c1dcffbd4621704e55be6797092b0c5fba881df23984a62940c1b2923f",
-      "rule_sha256": "1cc83fbc62e2babb4ac8bc45ef03997771a134356a19e72af1377bee37c92d29",
-      "featured": "PRL",
-      "evidence": [
-        "In random interspecies interaction systems, near-symmetric competitive coupling yields multiple stable communities whose accessibility is predicted by biomass and diversity after coarse-graining at the level of stable states. The contribution explains the attractor landscape of coupled ecological systems."
-      ],
-      "metadata_url": "https://api.crossref.org/works/10.1103%2F3wr7-t9hm",
-      "evidence_url": "https://journals.aps.org/prl/accepted/10.1103/3wr7-t9hm",
       "source": "Crossref and verified publisher/user evidence",
       "retrieved_by": [
         "Explicitly selected journal inventories; DOI-bound reviewed evidence"
@@ -24435,9 +24615,199 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "735974cfd0f80e85ade006d70b3e3894f1c55479ec2ae16bffdd18671651817e"
+    },
+    {
+      "current_run": "reports/runs/2026-12-22-to-23-01",
+      "candidate_sha256": "0b55873b62d2db13e5fe03f338916b656593d304c87679fb68e327cc9996ee66",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14",
+        "reports/runs/2026-12-06-to-07-01": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+        "reports/runs/2026-12-07-to-08-01": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663",
+        "reports/runs/2026-12-08-to-09-01": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a",
+        "reports/runs/2026-12-09-to-10-01": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16",
+        "reports/runs/2026-12-10-to-11-01": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72",
+        "reports/runs/2026-12-11-to-12-01": "2908a95921ed7ee1f86db1b5d4ce49b8481e7745a3bf73cfe69d6f07487655ab",
+        "reports/runs/2026-12-12-to-13-01": "e71ac451d55b958c17cfdc122431f82105a29a16049bf481695e1154c9ffbfd8",
+        "reports/runs/2026-12-13-to-14-01": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+        "reports/runs/2026-12-14-to-15-01": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+        "reports/runs/2026-12-15-to-16-01": "68e9cc9a2eef27fcc225f4313f09307fa71856aabe454b97c93c58ab98319a6d",
+        "reports/runs/2026-12-16-to-17-01": "13aac0048b2bad10453221491dc23c0d346ce6a915f2aae4c3e09ae2f9b24a3c",
+        "reports/runs/2026-09-01-to-12-17-expansion-01": "aaba04657109d1a112c6355d708035b04f3c65bb4f5d8aaedb58d92ba0fc56db",
+        "reports/runs/2026-12-17-to-18-01": "a52c24eb8e4964eef59eafc143e71030d4442d197b161ff4b1f1d04e63900a8b",
+        "reports/runs/2026-12-18-to-19-01": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8",
+        "reports/runs/2026-12-19-to-20-01": "9e66d06989298b74caa457e4206bf3978f4a9793dce9c553a85f5bd2efd8d651",
+        "reports/runs/2026-12-20-to-21-01": "82807eb4cfac4df9d0370a2ea4e917272e460ec598e76b446d72af4600c90767",
+        "reports/runs/2026-12-21-to-22-01": "488deb66e6866a5fd7ccd2f016d2e0aebb834b7f4b27cce0568d22e0ca2ffc40"
+      },
+      "counts": {
+        "in_window": 112,
+        "newly_reviewed": 90,
+        "aps_accepted_awaiting_publication": 3,
+        "historically_reviewed": 105,
+        "state_updates": 19,
+        "categories": {
+          "excluded": 105,
+          "core": 2,
+          "transferable_application": 2
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "ee3972bd09f7b4253f89bb6c813aad2cba023d50c943d9de1c893c0637d771ee"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1103/hgpw-33pw",
+      "recommended_on": "2026-12-23",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-12-22-to-23-01",
+      "assessment_sha256": "3dfcf28147dc8d7971d51d0c8dc338326236a82a59a7c82140d3e2567c191c13",
+      "input_sha256": "b8726636c2d6421baff11704c7bfdab19ca9698f190fb3249a26604895b0f2ad",
+      "evidence_sha256": "d37fba9d568c59c67779b82bde6f46579a0a152f350c7782b2ebbf3d3200b5e4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract_excerpt",
+      "reviewed_at": "2026-12-23T07:36:51.659771+08:00",
+      "fulltext_review": {
+        "doi": "10.1103/hgpw-33pw",
+        "title": "Symmetry-Based Selection Rules for Higher-Order Interactions in Coupled Oscillators",
+        "sha256": "ca6789ba45fae66bc96988a2d3779eb64ef39f6b7280dabef837242127e1d66b",
+        "version": "Physical Review Letters 137, 267201 (2026), Version of Record",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/hgpw-33pw",
+        "source_kind": "publisher_fulltext",
+        "pages": 9,
+        "read_scope": "逐页阅读 APS 正式版第 1–9 页，包括正文、图 1–4 及图注、参考文献列表、文末对近同振子、高次谐波衰减、对称性破缺指标和低阶截断的说明。未查补充材料与引文原文，未独立复现。",
+        "reviewed_at": "2026-12-23T07:36:51.659771+08:00"
+      },
+      "question": {
+        "zh": "三个振子一起作用时，为什么有的模型把目标振子的相位写成两倍，有的只写一倍？",
+        "en": "When three oscillators interact, why does the phase of the receiving oscillator appear twice in some models and only once in others?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "从同一个三元组开始",
+            "en": "Start with one triple"
+          },
+          "text": {
+            "zh": "把 j 当作接收者。两种常用写法把系数 2 分别放在 j 或一个邻居的相位上。它们涉及同样三个节点，却可能给出不同的成簇行为。",
+            "en": "Take j as the receiving oscillator. Two familiar terms put the factor of two on either j or one of its neighbors. They involve the same three nodes but can favor different clustering behavior."
+          }
+        },
+        {
+          "heading": {
+            "zh": "照着图 2 排除不相容的项",
+            "en": "Follow the filter in Fig. 2"
+          },
+          "text": {
+            "zh": "若孤立振子的向量场具有反演对称性，耦合函数对目标状态为奇函数时，目标相位只允许偶次谐波。换成偶函数，只允许奇次。还要检查另两个振子的奇偶性和共振条件。",
+            "en": "With inversion symmetry in the isolated dynamics, a coupling odd in the receiving state permits only even harmonics of its phase. An even coupling permits only odd ones. The other two arguments and the resonance condition must also agree."
+          }
+        },
+        {
+          "heading": {
+            "zh": "到图 4 看禁用项怎样出现",
+            "en": "Watch a missing term appear in Fig. 4"
+          },
+          "text": {
+            "zh": "作者逐渐打破 Stuart–Landau 振子的反演对称性。原先系数为零的三体项开始增强，最后两种耦合的强度接近。这给出了检验模型能否只留一项的办法。",
+            "en": "The authors gradually break inversion symmetry in a Stuart–Landau oscillator. A previously absent three-body term grows until the two coupling strengths are comparable. That gives a concrete way to test a one-term approximation."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合搭建高阶同步模型、从观测数据选择耦合函数或研究振子成簇的读者。",
+        "en": "For readers building higher-order synchronization models, selecting coupling functions from data or studying oscillator clusters."
+      },
+      "reading_caveat": {
+        "zh": "读过 APS 正式版全部 9 页和图 1–4，未核查补充材料或运行代码。本文讨论弱耦合、相同或近同振子的显式多体作用，成对耦合在二阶约化中诱导的多体项需要另行分析。",
+        "en": "I read all nine pages of the published APS paper, including Figs. 1–4. I did not check the supplement or run the code. The rules address explicit many-body interactions among weakly coupled, identical or nearly identical oscillators. Terms induced by pairwise coupling at second order need a separate treatment."
+      },
+      "reading_comment": {
+        "zh": [
+          "可以先遮住图 1 的结果，试着做一次预测。让三个振子的状态坐标相乘，作用到 j 上。若孤立动力学满足反演对称性，单独翻转 j 的坐标会让耦合项变号。此时两种常见写法中，留下的是目标相位带两倍系数的那一种。",
+          "再把乘积换成一个邻居的坐标乘以另一位邻居坐标的平方。翻转 j 不再改变耦合项，选择也随之反过来。读图 2 时值得区分两个问题。对称性能告诉你哪些项一定消失，剩余项有多强还得计算。"
+        ],
+        "en": [
+          "Try predicting Fig. 1 before looking at the results. Multiply one coordinate from each of three oscillators to drive j. Flipping the coordinate of j reverses the coupling. With inversion symmetry in the isolated dynamics, the term with twice the phase of j survives among the two familiar choices.",
+          "Now multiply one neighbor’s coordinate by the square of the other’s. Flipping j leaves the coupling unchanged, and the selection reverses. Fig. 2 helps separate two questions. Symmetry tells you which terms must vanish. Estimating the strength of the remaining terms takes more work."
+        ]
+      },
+      "publication_sha256": "63469efb31629e29cf7ac09042d9d577620bcf678ced75d539f1281823e7e545"
+    },
     {
       "doi": "10.1038/s41467-026-81181-5",
       "recommended_on": "2026-12-22",
@@ -29200,6 +29570,84 @@
       "publication_sha256": "488deb66e6866a5fd7ccd2f016d2e0aebb834b7f4b27cce0568d22e0ca2ffc40"
     },
     {
+      "doi": "10.1103/hgpw-33pw",
+      "recommended_on": "2026-12-23",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-12-22-to-23-01",
+      "assessment_sha256": "3dfcf28147dc8d7971d51d0c8dc338326236a82a59a7c82140d3e2567c191c13",
+      "input_sha256": "b8726636c2d6421baff11704c7bfdab19ca9698f190fb3249a26604895b0f2ad",
+      "evidence_sha256": "d37fba9d568c59c67779b82bde6f46579a0a152f350c7782b2ebbf3d3200b5e4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract_excerpt",
+      "reviewed_at": "2026-12-23T07:36:51.659771+08:00",
+      "fulltext_review": {
+        "doi": "10.1103/hgpw-33pw",
+        "title": "Symmetry-Based Selection Rules for Higher-Order Interactions in Coupled Oscillators",
+        "sha256": "ca6789ba45fae66bc96988a2d3779eb64ef39f6b7280dabef837242127e1d66b",
+        "version": "Physical Review Letters 137, 267201 (2026), Version of Record",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/hgpw-33pw",
+        "source_kind": "publisher_fulltext",
+        "pages": 9,
+        "read_scope": "逐页阅读 APS 正式版第 1–9 页，包括正文、图 1–4 及图注、参考文献列表、文末对近同振子、高次谐波衰减、对称性破缺指标和低阶截断的说明。未查补充材料与引文原文，未独立复现。",
+        "reviewed_at": "2026-12-23T07:36:51.659771+08:00"
+      },
+      "question": {
+        "zh": "三个振子一起作用时，为什么有的模型把目标振子的相位写成两倍，有的只写一倍？",
+        "en": "When three oscillators interact, why does the phase of the receiving oscillator appear twice in some models and only once in others?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "从同一个三元组开始",
+            "en": "Start with one triple"
+          },
+          "text": {
+            "zh": "把 j 当作接收者。两种常用写法把系数 2 分别放在 j 或一个邻居的相位上。它们涉及同样三个节点，却可能给出不同的成簇行为。",
+            "en": "Take j as the receiving oscillator. Two familiar terms put the factor of two on either j or one of its neighbors. They involve the same three nodes but can favor different clustering behavior."
+          }
+        },
+        {
+          "heading": {
+            "zh": "照着图 2 排除不相容的项",
+            "en": "Follow the filter in Fig. 2"
+          },
+          "text": {
+            "zh": "若孤立振子的向量场具有反演对称性，耦合函数对目标状态为奇函数时，目标相位只允许偶次谐波。换成偶函数，只允许奇次。还要检查另两个振子的奇偶性和共振条件。",
+            "en": "With inversion symmetry in the isolated dynamics, a coupling odd in the receiving state permits only even harmonics of its phase. An even coupling permits only odd ones. The other two arguments and the resonance condition must also agree."
+          }
+        },
+        {
+          "heading": {
+            "zh": "到图 4 看禁用项怎样出现",
+            "en": "Watch a missing term appear in Fig. 4"
+          },
+          "text": {
+            "zh": "作者逐渐打破 Stuart–Landau 振子的反演对称性。原先系数为零的三体项开始增强，最后两种耦合的强度接近。这给出了检验模型能否只留一项的办法。",
+            "en": "The authors gradually break inversion symmetry in a Stuart–Landau oscillator. A previously absent three-body term grows until the two coupling strengths are comparable. That gives a concrete way to test a one-term approximation."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合搭建高阶同步模型、从观测数据选择耦合函数或研究振子成簇的读者。",
+        "en": "For readers building higher-order synchronization models, selecting coupling functions from data or studying oscillator clusters."
+      },
+      "reading_caveat": {
+        "zh": "读过 APS 正式版全部 9 页和图 1–4，未核查补充材料或运行代码。本文讨论弱耦合、相同或近同振子的显式多体作用，成对耦合在二阶约化中诱导的多体项需要另行分析。",
+        "en": "I read all nine pages of the published APS paper, including Figs. 1–4. I did not check the supplement or run the code. The rules address explicit many-body interactions among weakly coupled, identical or nearly identical oscillators. Terms induced by pairwise coupling at second order need a separate treatment."
+      },
+      "reading_comment": {
+        "zh": [
+          "可以先遮住图 1 的结果，试着做一次预测。让三个振子的状态坐标相乘，作用到 j 上。若孤立动力学满足反演对称性，单独翻转 j 的坐标会让耦合项变号。此时两种常见写法中，留下的是目标相位带两倍系数的那一种。",
+          "再把乘积换成一个邻居的坐标乘以另一位邻居坐标的平方。翻转 j 不再改变耦合项，选择也随之反过来。读图 2 时值得区分两个问题。对称性能告诉你哪些项一定消失，剩余项有多强还得计算。"
+        ],
+        "en": [
+          "Try predicting Fig. 1 before looking at the results. Multiply one coordinate from each of three oscillators to drive j. Flipping the coordinate of j reverses the coupling. With inversion symmetry in the isolated dynamics, the term with twice the phase of j survives among the two familiar choices.",
+          "Now multiply one neighbor’s coordinate by the square of the other’s. Flipping j leaves the coupling unchanged, and the selection reverses. Fig. 2 helps separate two questions. Symmetry tells you which terms must vanish. Estimating the strength of the remaining terms takes more work."
+        ]
+      },
+      "publication_sha256": "63469efb31629e29cf7ac09042d9d577620bcf678ced75d539f1281823e7e545"
+    },
+    {
       "doi": "10.1073/pnas.2621837123",
       "recommended_on": "2026-12-17",
       "selection": "new_in_update",
@@ -29279,5 +29727,5 @@
       "supersedes_sha256": "9bbaeab5ccbe87538505825bed4b5f17c406949eb60f24274ea8c8882bf981a0"
     }
   ],
-  "daily_suggestions_sha256": "ca95854d721088e9ffb813da9b6e1398ba61f4207ee7c7aaeab1ca634e472d1c"
+  "daily_suggestions_sha256": "69bf72aa398e6f80c29b970258c204218ef14a561a2a623b240562258733a0e4"
 }

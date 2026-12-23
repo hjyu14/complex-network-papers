@@ -5976,6 +5976,84 @@
         ]
       },
       "publication_sha256": "488deb66e6866a5fd7ccd2f016d2e0aebb834b7f4b27cce0568d22e0ca2ffc40"
+    },
+    {
+      "doi": "10.1103/hgpw-33pw",
+      "recommended_on": "2026-12-23",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-12-22-to-23-01",
+      "assessment_sha256": "3dfcf28147dc8d7971d51d0c8dc338326236a82a59a7c82140d3e2567c191c13",
+      "input_sha256": "b8726636c2d6421baff11704c7bfdab19ca9698f190fb3249a26604895b0f2ad",
+      "evidence_sha256": "d37fba9d568c59c67779b82bde6f46579a0a152f350c7782b2ebbf3d3200b5e4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract_excerpt",
+      "reviewed_at": "2026-12-23T07:36:51.659771+08:00",
+      "fulltext_review": {
+        "doi": "10.1103/hgpw-33pw",
+        "title": "Symmetry-Based Selection Rules for Higher-Order Interactions in Coupled Oscillators",
+        "sha256": "ca6789ba45fae66bc96988a2d3779eb64ef39f6b7280dabef837242127e1d66b",
+        "version": "Physical Review Letters 137, 267201 (2026), Version of Record",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/hgpw-33pw",
+        "source_kind": "publisher_fulltext",
+        "pages": 9,
+        "read_scope": "逐页阅读 APS 正式版第 1–9 页，包括正文、图 1–4 及图注、参考文献列表、文末对近同振子、高次谐波衰减、对称性破缺指标和低阶截断的说明。未查补充材料与引文原文，未独立复现。",
+        "reviewed_at": "2026-12-23T07:36:51.659771+08:00"
+      },
+      "question": {
+        "zh": "三个振子一起作用时，为什么有的模型把目标振子的相位写成两倍，有的只写一倍？",
+        "en": "When three oscillators interact, why does the phase of the receiving oscillator appear twice in some models and only once in others?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "从同一个三元组开始",
+            "en": "Start with one triple"
+          },
+          "text": {
+            "zh": "把 j 当作接收者。两种常用写法把系数 2 分别放在 j 或一个邻居的相位上。它们涉及同样三个节点，却可能给出不同的成簇行为。",
+            "en": "Take j as the receiving oscillator. Two familiar terms put the factor of two on either j or one of its neighbors. They involve the same three nodes but can favor different clustering behavior."
+          }
+        },
+        {
+          "heading": {
+            "zh": "照着图 2 排除不相容的项",
+            "en": "Follow the filter in Fig. 2"
+          },
+          "text": {
+            "zh": "若孤立振子的向量场具有反演对称性，耦合函数对目标状态为奇函数时，目标相位只允许偶次谐波。换成偶函数，只允许奇次。还要检查另两个振子的奇偶性和共振条件。",
+            "en": "With inversion symmetry in the isolated dynamics, a coupling odd in the receiving state permits only even harmonics of its phase. An even coupling permits only odd ones. The other two arguments and the resonance condition must also agree."
+          }
+        },
+        {
+          "heading": {
+            "zh": "到图 4 看禁用项怎样出现",
+            "en": "Watch a missing term appear in Fig. 4"
+          },
+          "text": {
+            "zh": "作者逐渐打破 Stuart–Landau 振子的反演对称性。原先系数为零的三体项开始增强，最后两种耦合的强度接近。这给出了检验模型能否只留一项的办法。",
+            "en": "The authors gradually break inversion symmetry in a Stuart–Landau oscillator. A previously absent three-body term grows until the two coupling strengths are comparable. That gives a concrete way to test a one-term approximation."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合搭建高阶同步模型、从观测数据选择耦合函数或研究振子成簇的读者。",
+        "en": "For readers building higher-order synchronization models, selecting coupling functions from data or studying oscillator clusters."
+      },
+      "reading_caveat": {
+        "zh": "读过 APS 正式版全部 9 页和图 1–4，未核查补充材料或运行代码。本文讨论弱耦合、相同或近同振子的显式多体作用，成对耦合在二阶约化中诱导的多体项需要另行分析。",
+        "en": "I read all nine pages of the published APS paper, including Figs. 1–4. I did not check the supplement or run the code. The rules address explicit many-body interactions among weakly coupled, identical or nearly identical oscillators. Terms induced by pairwise coupling at second order need a separate treatment."
+      },
+      "reading_comment": {
+        "zh": [
+          "可以先遮住图 1 的结果，试着做一次预测。让三个振子的状态坐标相乘，作用到 j 上。若孤立动力学满足反演对称性，单独翻转 j 的坐标会让耦合项变号。此时两种常见写法中，留下的是目标相位带两倍系数的那一种。",
+          "再把乘积换成一个邻居的坐标乘以另一位邻居坐标的平方。翻转 j 不再改变耦合项，选择也随之反过来。读图 2 时值得区分两个问题。对称性能告诉你哪些项一定消失，剩余项有多强还得计算。"
+        ],
+        "en": [
+          "Try predicting Fig. 1 before looking at the results. Multiply one coordinate from each of three oscillators to drive j. Flipping the coordinate of j reverses the coupling. With inversion symmetry in the isolated dynamics, the term with twice the phase of j survives among the two familiar choices.",
+          "Now multiply one neighbor’s coordinate by the square of the other’s. Flipping j leaves the coupling unchanged, and the selection reverses. Fig. 2 helps separate two questions. Symmetry tells you which terms must vanish. Estimating the strength of the remaining terms takes more work."
+        ]
+      },
+      "publication_sha256": "63469efb31629e29cf7ac09042d9d577620bcf678ced75d539f1281823e7e545"
     }
   ],
   "revisions": [
