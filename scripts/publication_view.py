@@ -289,7 +289,9 @@ class FlatPublicationView(PublicationView):
         self.bindings = {digest(e['data']):base.input_sha for e in base.log.events
                          if e['kind'] in {'assessment','assessment_corrected'}}
         seen = {self.out}
-        for stage in self.manifest['revisions']:
+        self.withdrawn_dois = set()
+        self.previous_publications = {}
+        for index, stage in enumerate(self.manifest['revisions']):
             ref = stage['source']
             path = checked_path(screen.ROOT/'reports', Path(ref['run']).relative_to('reports'))
             if path in seen or (path/'publication.json').exists() or (path/'release-view.json').exists():
@@ -312,6 +314,20 @@ class FlatPublicationView(PublicationView):
                     raise ValueError('Pending adjudication must resolve exactly the unresolved set')
             elif stage['mode']!='explicit_revision':
                 raise ValueError('Unknown amendment mode')
+            # A withdrawal preserves the original bylines and any unrelated reading.
+            # Require the exact previous flat manifest, including the full revision prefix.
+            if 'previous_publication_sha256' in stage:
+                previous = stage['previous_publication_sha256']
+                if (stage['mode'] != 'explicit_revision' or not previous
+                        or ref['files'].get('parent-manifest.json') != previous
+                        or json.loads((path/'parent-manifest.json').read_bytes()) != {
+                            **self.manifest, 'revisions': self.manifest['revisions'][:index]}):
+                    raise ValueError('Withdrawal must bind the previous publication')
+                if any(self.latest[doi]['category'] not in {'core','transferable_application'}
+                       or new[doi]['category'] != 'excluded' for doi in relevant):
+                    raise ValueError('Withdrawal requires a previous inclusion and explicit exclusion')
+                self.previous_publications[previous] = {digest(d) for d in self.latest.values()}
+                self.withdrawn_dois.update(relevant)
             for doi in relevant:
                 d, old, t = new[doi], self.latest[doi], targets[doi]
                 if child.records[doi]!=self.records[doi] or d['category'] not in {'core','transferable_application','excluded'}:

@@ -952,11 +952,30 @@ test('explicit editorial revision adds six and preserves three exclusions with b
   assert.equal(updatedRelated.publication_status,'published');
   assert.equal(updatedRelated.published_date,'2026-11-02');
   assert.equal(updatedRelated.publication_transition.source_run,'reports/runs/2026-11-02-to-03-01');
-  const revisions=data.run_inputs.flatMap(i=>i.assessment_sources?.revisions || []).filter(r=>r.mode==='explicit_revision');
+  const revisions=data.run_inputs.flatMap(i=>i.assessment_sources?.revisions || [])
+    .filter(r=>r.mode==='explicit_revision' && r.source.run==='reports/reviews/2026-10-05-editorial-revision-01');
   assert.equal(revisions.length,2);
   assert.equal(revisions.flatMap(i=>i.targets).length,9);
-  assert.ok(revisions.every(i=>i.source.run==='reports/reviews/2026-10-05-editorial-revision-01'));
   assert.equal(updatedRelated.entry_kind,'editorial_related_reading');
+});
+
+test('December 24 withdrawals leave the original selection and its reading evidence intact', () => {
+  const data=JSON.parse(reportText('site/data/papers.json'));
+  const input=data.run_inputs.find(i=>i.run==='reports/runs/2026-12-23-to-24-01');
+  const stage=input.assessment_sources.revisions.find(r=>r.source.run==='reports/reviews/2026-12-24-editorial-revision-01');
+  assert.equal(stage.mode,'explicit_revision');
+  const removed=['10.1038/s41467-026-79766-1','10.1073/pnas.2619915123'];
+  assert.deepEqual(stage.targets.map(t=>t.doi).sort(),removed);
+  const decisions=releaseDecisions(input);
+  for (const doi of removed) assert.equal(decisions.get(doi).category,'excluded');
+  const pick=data.daily_suggestions.find(s=>s.recommended_on==='2026-12-24');
+  assert.equal(pick.doi,'10.1073/pnas.2612026123');
+  assert.equal(pick.publication_sha256,stage.previous_publication_sha256);
+  assert.equal(pick.input_sha256,decisions.get(pick.doi).input_sha256);
+  if (data.latest_update.run===input.run) {
+    assert.deepEqual(data.latest_update.newly_included_dois,[pick.doi]);
+    assert.ok(data.papers.every(p=>!removed.includes(p.doi)));
+  }
 });
 
 test('details preserve all authors and use the paper link instead of evidence APIs', async () => {

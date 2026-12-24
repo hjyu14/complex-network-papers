@@ -157,13 +157,14 @@ def attach_suggestions(artifacts, config_path, root, *, as_of):
             raise ValueError('Suggestion source must be an original publication run')
         if relative not in loaded:
             manifest_hash = hashlib.sha256((path / 'publication.json').read_bytes()).hexdigest()
-            if manifest_hash != entry['publication_sha256']:
-                raise ValueError('Pinned recommendation publication changed')
             w = publication_workflow(path)
-            decisions = w.assessments()
-            loaded[relative] = manifest_hash
-            for decision in decisions:
-                sources[(relative, digest(decision))] = {'decision': decision, 'publication_sha256': manifest_hash}
+            loaded[relative] = (manifest_hash, {digest(d): d for d in w.assessments()},
+                                getattr(w, 'previous_publications', {}))
+        current, decisions, previous = loaded[relative]
+        pinned, assessment = entry['publication_sha256'], entry['assessment_sha256']
+        if assessment not in decisions or (pinned != current and assessment not in previous.get(pinned, ())):
+            raise ValueError('Pinned recommendation publication changed')
+        sources[(relative, assessment)] = {'decision': decisions[assessment], 'publication_sha256': pinned}
     snapshot = artifacts['papers.json']
     archived = {r['doi'] for r in artifacts['screening-report.json'].get('archived_assessments', [])}
     entries = validate_suggestions(config, {p['doi']: p for p in snapshot['papers']}, sources,

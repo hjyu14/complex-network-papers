@@ -4,8 +4,10 @@ import json
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
+from tempfile import TemporaryDirectory
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
-from daily_suggestions import digest, validate_suggestions
+from daily_suggestions import attach_suggestions, digest, validate_suggestions
 
 
 class SuggestionTests(unittest.TestCase):
@@ -35,6 +37,33 @@ class SuggestionTests(unittest.TestCase):
         self.assertEqual(self.check()[0]['review_evidence_kind'], 'fulltext')
         wrong = deepcopy(self.config); wrong['entries'].append(deepcopy(wrong['entries'][0]))
         with self.assertRaisesRegex(ValueError, 'once'): self.check(wrong)
+
+    def test_pre_withdrawal_reading_requires_same_decision_in_both_publications(self):
+        entry=deepcopy(self.config['entries'][0])
+        decision=next(iter(self.sources.values()))['decision']
+        entry['assessment_sha256']=digest(decision)
+        self.papers[entry['doi']]['assessment_sha256']=digest(decision)
+        with TemporaryDirectory() as directory, patch('daily_suggestions.publication_workflow') as load:
+            root=Path(directory)
+            path=root/entry['source_run']
+            path.mkdir(parents=True)
+            (path/'publication.json').write_bytes(b'{}')
+            config=root/'suggestions.json'
+            config.write_text(json.dumps({**self.config,'entries':[entry],'revisions':[]}))
+            view=load.return_value
+            view.assessments.return_value=[decision]
+            prior={entry['publication_sha256']:{digest(decision)}}
+            view.previous_publications=prior
+            def attach():
+                data={'papers.json':{'papers':[dict(p,doi=k) for k,p in self.papers.items()]},
+                      'screening-report.json':{}}
+                return attach_suggestions(data,config,root,as_of=entry['recommended_on'])
+            self.assertEqual(attach()['papers.json']['daily_suggestions'],[entry])
+            view.previous_publications={entry['publication_sha256']:set()}
+            with self.assertRaisesRegex(ValueError,'Pinned recommendation'):attach()
+            view.previous_publications=prior
+            view.assessments.return_value=[dict(decision,category='excluded')]
+            with self.assertRaisesRegex(ValueError,'Pinned recommendation'):attach()
 
     def test_historical_selection_keeps_original_checks_and_blocks_new_archived_picks(self):
         def selected(cutoff):

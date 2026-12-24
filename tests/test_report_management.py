@@ -93,6 +93,52 @@ class FlatTests(unittest.TestCase):
         self.manifest['revisions'][0]['targets'][0]['previous_assessment_sha256']='bad';self.save()
         with self.assertRaisesRegex(ValueError,'previous assessment'):publication_workflow(self.parent)
 
+    def add_withdrawal(self):
+        # Withdraw the synthetic paper added by the first stage, preserving its author log.
+        other=self.f.make_run('withdrawal','10.1/a',category='excluded')
+        prior=publication_workflow(self.parent).assessments()[0]
+        parent_bytes=(self.parent/'publication.json').read_bytes()
+        (other/'parent-manifest.json').write_bytes(parent_bytes)
+        c=screen.Workflow(other)
+        row=c.records['10.1/a']
+        verdict=dict(doi=row['doi'],title=row['title'],record_sha256=digest(row),
+                     candidate_sha256=c.input_sha,authority='human user in current conversation',
+                     statement_kind='explicit_individual_verdict',verdict='exclude',
+                     user_statement='Remove this synthetic example.')
+        c.log.add('user_editorial_verdict',verdict)
+        target=dict(doi=row['doi'],previous_assessment_sha256=digest(prior),
+                    previous_input_sha256=prior['input_sha256'])
+        c.log.add('assessment_corrected',{**c.assessments()[0],**target,
+                  'editorial_basis':{'verdict_sha256':digest(verdict)}})
+        self.manifest['revisions'].append(dict(mode='explicit_revision',source=source_reference(c),
+            targets=[target],previous_publication_sha256=hashlib.sha256(parent_bytes).hexdigest()))
+        self.save()
+
+    def test_withdrawal_preserves_bylines_only_with_exact_previous_manifest(self):
+        self.add_withdrawal()
+        notes={**self.f.notes,'papers':{}}
+        self.assertEqual(publish.build_snapshot(self.parent,notes)['papers.json']['papers'],[])
+        stage=self.manifest['revisions'][-1]
+        stage['previous_publication_sha256']='0'*64
+        self.save()
+        with self.assertRaisesRegex(ValueError,'previous publication'):
+            publish.build_snapshot(self.parent,notes)
+        del stage['previous_publication_sha256']
+        self.save()
+        with self.assertRaisesRegex(ValueError,'Author metadata'):
+            publish.build_snapshot(self.parent,notes)
+
+    def test_rehashed_but_different_predecessor_is_rejected(self):
+        self.add_withdrawal()
+        other=self.f.root/'reports/withdrawal'
+        (other/'parent-manifest.json').write_bytes(b'{}')
+        stage=self.manifest['revisions'][-1]
+        stage['source']=source_reference(screen.Workflow(other))
+        stage['previous_publication_sha256']=hashlib.sha256(b'{}').hexdigest()
+        self.save()
+        with self.assertRaisesRegex(ValueError,'previous publication'):
+            publication_workflow(self.parent)
+
     def test_missing_target_rejected(self):
         self.manifest['revisions'][0]['targets']=[];self.save()
         with self.assertRaisesRegex(ValueError,'target set'):publication_workflow(self.parent)

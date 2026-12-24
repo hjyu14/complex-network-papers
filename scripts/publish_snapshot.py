@@ -167,8 +167,11 @@ def build_snapshot(out, notes=None, *, _superseded_dois=(), _editorial_history=N
     if set(notes['papers']) != {d['doi'] for d in included} - set(_superseded_dois):
         raise ValueError('Notes must match exactly the current included DOI set')
     author_data = json.loads((w.out/'author-metadata.json').read_text(encoding='utf-8'))
-    if author_data['candidate_sha256'] != w.input_sha or set(author_data['records']) != {d['doi'] for d in included}:
+    withdrawn = getattr(w, 'withdrawn_dois', set())
+    if author_data['candidate_sha256'] != w.input_sha or set(author_data['records']) != {d['doi'] for d in included} | withdrawn:
         raise ValueError('Author metadata must match the fixed inventory and included DOI set')
+    for doi in withdrawn:
+        author_record(author_data['records'][doi], w.records[doi])
     author_hash = digest(author_data)
     if not any(e['kind'] == 'author_metadata_completed' and e['data']['metadata_sha256'] == author_hash for e in getattr(w,'author_events',w.log.events)):
         raise ValueError('Author metadata lacks matching audit event')
