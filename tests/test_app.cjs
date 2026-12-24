@@ -37,6 +37,7 @@ class Node {
 }
 const collectionConfig = JSON.parse(fs.readFileSync(path.join(__dirname, '../config/sources.json'), 'utf8'));
 const selection = JSON.parse(reportText('config/collection-selection.json'));
+const laterRemovals = new Set(selection.reader_revisions.flatMap(r=>Object.keys(r.removed)));
 function historicalAssessments(data) {
   const audit = JSON.parse(reportText('site/data/screening-report.json'));
   assert.deepEqual(audit.collection_selection, data.collection_selection);
@@ -656,7 +657,17 @@ test('public export has notes for exactly the current included DOIs and preserve
   }
   const later = new Set(data.run_inputs.slice(data.run_inputs.indexOf(expansion)+1).flatMap(i=>[...releaseDecisions(i).keys()]));
   assert.deepEqual(data.papers.filter(p=>!later.has(p.doi)).map(p=>p.doi).sort(),
-    selected.filter(doi=>!later.has(doi)).sort());
+    selected.filter(doi=>!later.has(doi) && !laterRemovals.has(doi)).sort());
+  assert.ok([...data.papers,...data.daily_suggestions,...data.daily_suggestions_history]
+    .every(p=>!laterRemovals.has(p.doi)));
+  const auditRows = JSON.parse(reportText('site/data/screening-report.json')).archived_assessments;
+  for (const rev of selection.reader_revisions) {
+    for (const doi of Object.keys(rev.removed)) {
+      const row = auditRows.find(p=>p.doi===doi);
+      assert.equal(row.reason_code, 'E');
+      assert.equal(row.selection_cutoff, rev.cutoff);
+    }
+  }
   assert.ok(data.daily_suggestions.every(s=>data.papers.some(p=>p.doi===s.doi)));
   assert.ok(data.papers.every(p=>!['E','X','M'].includes(selection.decisions[p.doi]?.code)));
   for (const paper of data.papers) {
@@ -729,7 +740,7 @@ test('carryover preserves earlier transitions and binds the latest update', () =
   }
   const newDois=[...releaseDecisions(latest)]
     .filter(([doi,row])=>!seen.has(doi) && ['core','transferable_application'].includes(row.category))
-    .filter(([doi])=>!Object.hasOwn(selection.reader_selection.removed,doi))
+    .filter(([doi])=>!Object.hasOwn(selection.reader_selection.removed,doi) && !laterRemovals.has(doi))
     .map(([doi])=>doi).sort();
   assert.deepEqual(data.latest_update.newly_included_dois,newDois);
   assert.equal(data.latest_update.newly_included_count,newDois.length);
@@ -1050,5 +1061,10 @@ test('ordinary inferred research has no subtype badge while verified reviews are
   const review=historicalAssessments(data).find(p=>p.doi==='10.1063/5.0348359');
   assert.equal(review.article_type,'Review Article');
   assert.match(topics.papers[review.doi].note_en,/scoping review/);
-  assert.equal(data.papers.find(p=>p.doi==='10.1038/s41559-026-03188-x').article_type,'Review Article');
+  const matrixDoi='10.1038/s41559-026-03188-x';
+  assert.ok(!data.papers.some(p=>p.doi===matrixDoi));
+  const matrixReview=JSON.parse(reportText('site/data/screening-report.json'))
+    .archived_assessments.find(p=>p.doi===matrixDoi);
+  assert.equal(matrixReview.article_type,'Review Article');
+  assert.equal(matrixReview.selection_cutoff,'2026-12-24');
 });

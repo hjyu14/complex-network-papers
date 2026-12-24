@@ -12,6 +12,22 @@ from publish_snapshot import author_record, editorial_reference, continued_edito
 from screen_candidates import digest
 
 class SelectionTests(unittest.TestCase):
+    def test_later_selection_uses_visible_history_and_new_inclusions(self):
+        from publish_snapshot import verify_reader_selection
+        candidates = {d: {'record': {'journal': 'N'}, 'decision': {'doi': d, 'category': 'core'}}
+                      for d in ('kept', 'hidden', 'new')}
+        scope = {'decisions': {'kept': {'code':'A'}, 'hidden': {'code':'B'}}}
+        revision = {'authorization':'Confirmed', 'removed':{'new':'Outside selection'},
+                    'input_sha256':digest({d:digest(candidates[d]['decision']) for d in ('kept','new')}),
+                    'retained_sha256':digest(['kept'])}
+        verify_reader_selection(scope, candidates, set(), revision=revision, omitted={'hidden'})
+        for bad in [{'hidden','kept'}, set()]:
+            with self.assertRaisesRegex(ValueError, 'Reader selection'):
+                verify_reader_selection(scope, candidates, set(), revision=revision, omitted=bad)
+        with self.assertRaisesRegex(ValueError, 'Reader selection'):
+            verify_reader_selection(scope, candidates, set(), omitted={'hidden'},
+                                    revision=dict(revision, removed={'new':'ok','hidden':'duplicate'}))
+
     def test_reader_selection_binds_baseline_and_backfill(self):
         from publish_snapshot import verify_reader_selection
         candidates = {d: {'record': {'journal': j}, 'decision': {'doi': d, 'category': 'core'}}

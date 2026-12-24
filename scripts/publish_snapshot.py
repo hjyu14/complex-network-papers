@@ -432,13 +432,14 @@ def verify_selection_baseline(scope, candidates, retired):
         raise ValueError('Incomplete historical selection')
 
 
-def verify_reader_selection(scope, candidates, retired):
-    """Bind the display revision to the original selection plus its backfill."""
-    revision = scope['reader_selection']
+def verify_reader_selection(scope, candidates, retired, *, revision=None, omitted=()):
+    """Bind a display change to the exact visible assessments at its own cutoff."""
+    if revision is None:
+        revision = scope['reader_selection']
     previous = {
         doi: digest(v['decision']) for doi, v in candidates.items()
         if v['decision'] and v['decision']['category'] in {'core', 'transferable_application'}
-        and v['record']['journal'] not in retired
+        and v['record']['journal'] not in retired and doi not in omitted
         and scope['decisions'].get(doi, {}).get('code') not in {'E', 'X', 'M'}
     }
     removed = revision['removed']
@@ -490,6 +491,9 @@ def build_release(runs, *, selection=None):
                     a,b = sorted([prior,current_window])
                     allowed_overlaps.add((journal,a,b))
     previously_included = set()
+    revisions = iter(selection.get('reader_revisions', []) if selection else [])
+    next_revision = next(revisions, None)
+    removed = {}
     for run in runs:
         w = publication_workflow(run)
         relative = w.out.relative_to(ROOT).as_posix()
@@ -536,6 +540,14 @@ def build_release(runs, *, selection=None):
             verify_selection_baseline(selection, candidates, retired)
         if selection and relative == selection['backfill_run'] and 'reader_selection' in selection:
             verify_reader_selection(selection, candidates, retired)
+            removed.update(dict.fromkeys(selection['reader_selection']['removed'], selection['cutoff']))
+        if next_revision and relative == next_revision['run']:
+            if (current_window[1] != next_revision['cutoff'] or current_window[1] <= selection['cutoff']
+                    or not next_revision['removed'] or len(next_revision['protocol_sha256']) != 64):
+                raise ValueError('Invalid reader revision cutoff or evidence')
+            verify_reader_selection(selection, candidates, retired, revision=next_revision, omitted=removed)
+            removed.update(dict.fromkeys(next_revision['removed'], current_window[1]))
+            next_revision = next(revisions, None)
         for paper in part['papers']:
             doi = paper['doi']
             if doi in papers and papers[doi] != paper:
@@ -566,6 +578,8 @@ def build_release(runs, *, selection=None):
                        **({'publication_evidence': part['publication_evidence']} if 'publication_evidence' in part else {}),
                        'candidate_inventory_complete': part['candidate_inventory_complete'],
                        'metadata_reconciliation_complete': part['metadata_reconciliation_complete']})
+    if next_revision is not None:
+        raise ValueError('Missing or out-of-order reader revision run')
     window = (min(v[0] for v in windows), max(v[1] for v in windows))
     merged_coverage = merge_coverage(coverage_parts,allowed_overlaps,verified_dois)
     # Every displayed journal must span the advertised range, without an uncollected gap.
@@ -595,7 +609,6 @@ def build_release(runs, *, selection=None):
     archived = []
     if selection:
         coverage = {k:v for k,v in coverage.items() if k in active}
-        removed = selection.get('reader_selection', {}).get('removed', {})
         for doi,p in list(papers.items()):
             code = ('retired' if p['journal_short'] in retired else
                     'E' if doi in removed else
@@ -606,6 +619,8 @@ def build_release(runs, *, selection=None):
                         'editorial_support_sha256','entry_kind','scope_exception','article_type',
                         'review_evidence_kind','review_evidence_sha256','material_sha256')
                 archived.append({'reason_code': code, **{k:p[k] for k in keys if k in p}})
+                if doi in removed and removed[doi] != selection['cutoff']:
+                    archived[-1]['selection_cutoff'] = removed[doi]
                 del papers[doi]
         newly_included &= papers.keys()
     latest_transitions = sorted(doi for doi, value in transitions.items()

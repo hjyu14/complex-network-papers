@@ -76,6 +76,15 @@ class SuggestionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             selected('2026-10-06')
 
+    def test_later_archive_cutoff_is_specific_to_the_removed_doi(self):
+        doi = next(iter(self.papers))
+        def check(cutoffs):
+            return validate_suggestions(self.config, {}, self.sources, as_of='2026-10-07',
+                                        archived={doi}, cutoff='2026-10-05', archive_cutoffs=cutoffs)
+        self.assertEqual(check({doi:'2026-10-07'}), [])
+        with self.assertRaisesRegex(ValueError, 'outside'):
+            check({'another':'2026-10-07'})
+
     def test_cutoff_day_replacement_requires_archived_original_and_exact_binding(self):
         prior = self.config['revisions'][-1]
         replacement = deepcopy(prior)

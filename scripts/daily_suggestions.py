@@ -10,7 +10,9 @@ from publication_view import publication_workflow
 from screen_candidates import digest
 
 
-def validate_suggestions(config, papers, sources, *, as_of, archived=(), cutoff=None):
+def validate_suggestions(config, papers, sources, *, as_of, archived=(), cutoff=None, archive_cutoffs=None):
+    def cutoff_for(doi):
+        return (archive_cutoffs or {}).get(doi, cutoff)
     shapes = {'daily-suggestions-1': {'version', 'entries'},
               'daily-suggestions-2': {'version', 'entries', 'revisions'}}
     if config.get('version') not in shapes or set(config) != shapes[config['version']]:
@@ -37,7 +39,7 @@ def validate_suggestions(config, papers, sources, *, as_of, archived=(), cutoff=
             raise ValueError('Recommendation revision must bind its exact predecessor and original date')
         if entry['doi'] != prior['doi']:
             # A selection change may retire the pick on the cutoff day itself.
-            if (entry['recommended_on'] != cutoff or prior['doi'] not in archived
+            if (entry['recommended_on'] != cutoff_for(prior['doi']) or prior['doi'] not in archived
                     or entry['doi'] in seen_dois or entry['doi'] in archived or entry['doi'] not in papers
                     or entry['source_run'] != prior['source_run'] or entry['review_evidence_kind'] != 'fulltext'):
                 raise ValueError('Replacement requires an archived cutoff-day pick and a fresh full-text pick')
@@ -51,7 +53,7 @@ def validate_suggestions(config, papers, sources, *, as_of, archived=(), cutoff=
         active[entry['recommended_on']] = entry
     # Keep validating the complete recommendation chain, including archived sources.
     visible = [e for e in active.values() if e['doi'] not in archived]
-    if any(e['doi'] in archived and (not cutoff or e['recommended_on'] > cutoff)
+    if any(e['doi'] in archived and (not cutoff_for(e['doi']) or e['recommended_on'] > cutoff_for(e['doi']))
            for e in active.values()):
         raise ValueError('New recommendation outside the selected collection')
     latest_date = max((e['recommended_on'] for e in visible), default=None)
@@ -166,9 +168,11 @@ def attach_suggestions(artifacts, config_path, root, *, as_of):
             raise ValueError('Pinned recommendation publication changed')
         sources[(relative, assessment)] = {'decision': decisions[assessment], 'publication_sha256': pinned}
     snapshot = artifacts['papers.json']
-    archived = {r['doi'] for r in artifacts['screening-report.json'].get('archived_assessments', [])}
+    archive_rows = artifacts['screening-report.json'].get('archived_assessments', [])
+    archived = {r['doi'] for r in archive_rows}
+    archive_cutoffs = {r['doi']: r['selection_cutoff'] for r in archive_rows if 'selection_cutoff' in r}
     entries = validate_suggestions(config, {p['doi']: p for p in snapshot['papers']}, sources,
-                                   as_of=as_of, archived=archived,
+                                   as_of=as_of, archived=archived, archive_cutoffs=archive_cutoffs,
                                    cutoff=snapshot.get('collection_selection', {}).get('cutoff'))
     snapshot['daily_suggestions'] = entries
     if config.get('revisions'):
