@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T00:00:33.132962+00:00",
+  "generated_at": "2026-12-24T00:14:03.424641+00:00",
   "window_start": "2026-09-01",
-  "window_end": "2026-12-23",
-  "window_days": 114,
+  "window_end": "2026-12-24",
+  "window_days": 115,
   "release_kind": "reviewed_multi_run_snapshot",
   "screening_version": "newflow-1",
   "config_sha256": "013298a5009628ce5502519a889c37793a7d1afb38cd31f60f286915d58d3fc1",
   "current_rule_sha256": null,
   "screening_log_sha256": null,
-  "reading_notes_sha256": "5a2addd1161fb41fe99ee69dd5720524e873e2206d2f887e246f3d33e0754b30",
-  "author_metadata_sha256": "bb3f0550282345ff37d7a9cabab43e964feb1e9c8985d24a30cbcebe20a5f698",
+  "reading_notes_sha256": "60872abe9764f1eca05b85501ad13224805f4fc70466afedbcaa6acbdb2ca397",
+  "author_metadata_sha256": "a5c477af64bbd83cf7803a6a0d058d652abec46caf7bdd5adda895896f7c014d",
   "run_inputs": [
     {
       "run": "reports/runs/2026-09",
@@ -5176,9 +5176,53 @@
       },
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true
+    },
+    {
+      "run": "reports/runs/2026-12-23-to-24-01",
+      "config_sha256": "e090663e9dd199b76d1660bb3fde3c8466a7ae0a83e8be0ffbe321bb2d9deb19",
+      "window_start": "2026-12-23",
+      "window_end": "2026-12-24",
+      "rule_sha256": "0695c588e33612c47743874279135c68515fee9cb4f1daa36ce738b656cca3e9",
+      "screening_log_sha256": "064055c3f10dfd7b4417e0a62c97828071df37a0a49beffc2ad8bb350055c751",
+      "candidate_sha256": "6b6dc0b2d06fca5b2014d26bb7e94266aaadda3795661a5cdfd41a16861c2229",
+      "author_metadata_sha256": "7c9743f9ef32862086858980891d0a25bd42e264d59b491633ed0d30e12ddcf6",
+      "run_manifest_sha256": "fb728def5679307a651961bf97e7a6fc03afc68a1f0828f098b09de9a0b4fa05",
+      "assessment_sources": {
+        "version": "flat-publication-1",
+        "inventory": {
+          "run": "reports/runs/2026-12-23-to-24-01",
+          "files": {
+            "candidates.json": "6b6dc0b2d06fca5b2014d26bb7e94266aaadda3795661a5cdfd41a16861c2229",
+            "coverage.json": "597cca456b4e0cca1379b9cb2c5ca02d390ca0b305275c9a18ea7bfd8141a7ee",
+            "collection-log.jsonl": "e96890b62381bb1ef5f6676a5ed0274c92804a392e6ebc5ad4b03817e966ee32",
+            "screening-log.jsonl": "b6475616b26bd9cad2b9b86d8b296b04221c56dd31ff943a838edabf48334161",
+            "inputs/manifest.json": "3af6527286448fdaeb8811919c5b95c9fb52b84872b4eb558f42889137479f3d",
+            "inputs/sources.json": "7565c30fb4b7c1795ac619130224fd104214a04a9abdc0747b6315f53efd2ce4",
+            "inputs/screening-protocol.md": "e1f0351796a5357379a25c6e2a0680b2a195e2a0d392ac6c06e9e8f55bc50a25"
+          },
+          "candidate_sha256": "6b6dc0b2d06fca5b2014d26bb7e94266aaadda3795661a5cdfd41a16861c2229",
+          "rule_sha256": "0695c588e33612c47743874279135c68515fee9cb4f1daa36ce738b656cca3e9",
+          "screening_log_sha256": "064055c3f10dfd7b4417e0a62c97828071df37a0a49beffc2ad8bb350055c751"
+        },
+        "revisions": [],
+        "authors": {
+          "file": "author-metadata.json",
+          "metadata_sha256": "7c9743f9ef32862086858980891d0a25bd42e264d59b491633ed0d30e12ddcf6",
+          "audit": {
+            "path": "reports/runs/2026-12-23-to-24-01/screening-log.jsonl",
+            "sha256": "b6475616b26bd9cad2b9b86d8b296b04221c56dd31ff943a838edabf48334161"
+          }
+        },
+        "carryover_audit": {
+          "file": "evidence/cross-run-audit.json",
+          "sha256": "4db7e4f5200ae201fded9caaa54c87e61ddc5967e8ae2d35e2d72ec625c45a84"
+        }
+      },
+      "candidate_inventory_complete": true,
+      "metadata_reconciliation_complete": true
     }
   ],
-  "author_available_count": 78,
+  "author_available_count": 81,
   "source": "Explicit journal inventory runs and traced screening decisions",
   "categories": [
     {
@@ -5322,8 +5366,8 @@
   "coverage": [
     {
       "journal": "Nature",
-      "candidate_count": 1476,
-      "publisher_verified_inventory_count": 1476,
+      "candidate_count": 1506,
+      "publisher_verified_inventory_count": 1506,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -6116,6 +6160,15 @@
           "publisher_verified_inventory_count": 7,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "Nature",
+          "candidate_count": 30,
+          "publisher_verified_inventory_count": 30,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -6872,13 +6925,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "Science",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NC",
-      "candidate_count": 3431,
-      "publisher_verified_inventory_count": 3419,
+      "candidate_count": 3492,
+      "publisher_verified_inventory_count": 3480,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -7619,13 +7681,22 @@
           "publisher_verified_inventory_count": 54,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "NC",
+          "candidate_count": 61,
+          "publisher_verified_inventory_count": 61,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NMI",
-      "candidate_count": 65,
-      "publisher_verified_inventory_count": 65,
+      "candidate_count": 66,
+      "publisher_verified_inventory_count": 66,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -8364,6 +8435,15 @@
           "journal": "NMI",
           "candidate_count": 3,
           "publisher_verified_inventory_count": 3,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "NMI",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -9113,13 +9193,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "NCS",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRX",
-      "candidate_count": 148,
-      "publisher_verified_inventory_count": 148,
+      "candidate_count": 149,
+      "publisher_verified_inventory_count": 149,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -9860,13 +9949,22 @@
           "publisher_verified_inventory_count": 3,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "PRX",
+          "candidate_count": 2,
+          "publisher_verified_inventory_count": 2,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PRL",
-      "candidate_count": 1170,
-      "publisher_verified_inventory_count": 1170,
+      "candidate_count": 1185,
+      "publisher_verified_inventory_count": 1185,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -10605,6 +10703,15 @@
           "journal": "PRL",
           "candidate_count": 33,
           "publisher_verified_inventory_count": 33,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "PRL",
+          "candidate_count": 30,
+          "publisher_verified_inventory_count": 30,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -11354,13 +11461,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "SA",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "PNAS",
-      "candidate_count": 1538,
-      "publisher_verified_inventory_count": 1538,
+      "candidate_count": 1547,
+      "publisher_verified_inventory_count": 1547,
       "candidate_inventory_complete": false,
       "metadata_reconciliation_complete": false,
       "windows": [
@@ -12101,6 +12217,15 @@
           "publisher_verified_inventory_count": 11,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "PNAS",
+          "candidate_count": 9,
+          "publisher_verified_inventory_count": 9,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
@@ -12803,13 +12928,22 @@
           "publisher_verified_inventory_count": 0,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "NP",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     },
     {
       "journal": "NHB",
-      "candidate_count": 90,
-      "publisher_verified_inventory_count": 90,
+      "candidate_count": 91,
+      "publisher_verified_inventory_count": 91,
       "candidate_inventory_complete": true,
       "metadata_reconciliation_complete": true,
       "windows": [
@@ -12873,6 +13007,15 @@
           "journal": "NHB",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "NHB",
+          "candidate_count": 1,
+          "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
         }
@@ -12942,6 +13085,15 @@
         {
           "window_start": "2026-12-22",
           "window_end": "2026-12-23",
+          "journal": "NCities",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
           "journal": "NCities",
           "candidate_count": 0,
           "publisher_verified_inventory_count": 0,
@@ -13019,33 +13171,43 @@
           "publisher_verified_inventory_count": 1,
           "candidate_inventory_complete": true,
           "metadata_reconciliation_complete": true
+        },
+        {
+          "window_start": "2026-12-23",
+          "window_end": "2026-12-24",
+          "journal": "NEE",
+          "candidate_count": 0,
+          "publisher_verified_inventory_count": 0,
+          "candidate_inventory_complete": true,
+          "metadata_reconciliation_complete": true
         }
       ]
     }
   ],
-  "candidate_count": 11971,
+  "candidate_count": 12089,
   "screening_counts": {
-    "excluded": 11465,
-    "core": 68,
+    "excluded": 11580,
+    "core": 71,
     "transferable_application": 10,
     "outside_selection": 421,
     "aps_accepted_awaiting_publication": 7,
     "review": 0,
     "deferred_unassessed": 0,
-    "included": 78
+    "included": 81
   },
-  "published_count": 74,
+  "published_count": 77,
   "accepted_count": 4,
   "latest_update": {
-    "run": "reports/runs/2026-12-22-to-23-01",
-    "reviewed_at": "2026-12-22T23:47:45.449353+00:00",
-    "newly_included_count": 0,
-    "newly_included_dois": [],
-    "accepted_to_published_count": 2,
-    "accepted_to_published_dois": [
-      "10.1103/3wr7-t9hm",
-      "10.1103/hgpw-33pw"
+    "run": "reports/runs/2026-12-23-to-24-01",
+    "reviewed_at": "2026-12-23T23:57:49.115413+00:00",
+    "newly_included_count": 3,
+    "newly_included_dois": [
+      "10.1038/s41467-026-79766-1",
+      "10.1073/pnas.2612026123",
+      "10.1073/pnas.2619915123"
     ],
+    "accepted_to_published_count": 0,
+    "accepted_to_published_dois": [],
     "aps_accepted_awaiting_publication_dois": [
       "10.1103/57fp-dg3l",
       "10.1103/7xh9-y1ql",
@@ -13064,6 +13226,226 @@
     "Assistant screening of authorized evidence and explicit user decisions; not full-text expert review."
   ],
   "papers": [
+    {
+      "doi": "10.1073/pnas.2619915123",
+      "url": "https://doi.org/10.1073/pnas.2619915123",
+      "title": "Time-resolved metagenomics reveals microbiome–resistome crosstalk and population-genomic turnover in a One Health ecosystem",
+      "authors": [
+        "Jiabao Xing",
+        "Zhiying Xu",
+        "Yichao Zhang",
+        "Hang Zhang",
+        "Yuying Zhang",
+        "Leyin Zheng",
+        "Meng Zhang",
+        "Wei Guo",
+        "Jianhua Liu",
+        "Yushan Pan",
+        "Junkai Zhang",
+        "Zhijun Jie",
+        "Guy Baele",
+        "Changchao Li",
+        "Alaric W. D’Souza",
+        "Jinxin Zhao",
+        "Jian Li",
+        "Tianmu Chen",
+        "Hua Wu"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "32e93f118b0fbabfd5e5fed0340ea0afa02cd3131ddfceeabd379412fd5ee7fc",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2619915123",
+      "author_retrieved_at": "2026-12-23T23:41:58.396779+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-23",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-23",
+        "basis": "published-online",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2619915123",
+        "publication_status": "published",
+        "published_date": "2026-12-23"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-23",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Publisher directory label."
+      },
+      "categories": [
+        "network_structure",
+        "network_spreading"
+      ],
+      "scope_class": "core",
+      "note_en": "A year of sampling on one farm revealed extensive strain sharing between animals and their surroundings, with farm workers more integrated into the network than nonfarming residents.",
+      "note_zh": "在一座农场一年的菌株共享网络中，联系集中在动物与周围环境之间，农场工人比非务农居民更深地嵌入网络。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "c69fb1c87908dc1d55ae7e4c52f5fc1cf9a6183c008eae0ae64043d3f7e2de66",
+      "input_sha256": "e52b57f479b5fb4993c3e009717fa1c9166ac3415da3992f2cc8ffd6ff761273",
+      "material_sha256": "5d0bd1aa909bc47d6b1f822a366204ebef8d987fd004b229e59e848dff669941",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "5d0bd1aa909bc47d6b1f822a366204ebef8d987fd004b229e59e848dff669941",
+      "rule_sha256": "0695c588e33612c47743874279135c68515fee9cb4f1daa36ce738b656cca3e9",
+      "featured": "PNAS",
+      "evidence": [
+        "一年农场观测中，共享菌株的关系主要集中于动物及其近旁环境，职业接触者比非务农居民嵌入更深。比较环境和宿主的关系角色，能区分某类样本携带多与跨类共享多，只需理解共享连边。不能推断传播方向或分离生活方式影响。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2619915123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2619915123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1073/pnas.2612026123",
+      "url": "https://doi.org/10.1073/pnas.2612026123",
+      "title": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+      "authors": [
+        "Kaining Peng",
+        "Zixiang Luo",
+        "Zhu Zhuo",
+        "Shengyuan Cai",
+        "Yinuo Zhang",
+        "Quanying Liu"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "c1667655fca20a6ecf20f297914b34133dac3edf9859c8ac73831bc5ed7f4e2c",
+      "author_source_url": "https://api.crossref.org/works/10.1073%2Fpnas.2612026123",
+      "author_retrieved_at": "2026-12-23T23:41:53.271665+00:00",
+      "author_basis": "crossref.author; DOI, normalized title and whitelist ISSN matched",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "journal_short": "PNAS",
+      "issns": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "date": "2026-12-23",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-23",
+        "basis": "published-online",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2612026123",
+        "publication_status": "published",
+        "published_date": "2026-12-23"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-23",
+      "article_type": "Research Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Research Article",
+        "basis": "Publisher directory label."
+      },
+      "categories": [
+        "network_inference",
+        "network_resilience"
+      ],
+      "scope_class": "core",
+      "note_en": "Across a family of directed networks inferred from brain activity, cognitive tasks shifted communication toward higher efficiency between systems at a greater spatial cost.",
+      "note_zh": "作者从同一组脑活动信号推断出一系列有向网络，发现任务时跨系统的通信效率上升，连接的空间成本也随之增加。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "8ccfef6c1a9f3c57c0c161e68d17aadddc9a77959fdd425c7c0a577bb753d509",
+      "input_sha256": "0c6f48bfe98d7606f0c3381615b8b8cb6389f232623a991f7ce046c40635402a",
+      "material_sha256": "2bef78640dc5fff3c5aeaa6b885e9e7e26c351228b394c7fcea3b2ba4a2481c4",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "2bef78640dc5fff3c5aeaa6b885e9e7e26c351228b394c7fcea3b2ba4a2481c4",
+      "rule_sha256": "0695c588e33612c47743874279135c68515fee9cb4f1daa36ce738b656cca3e9",
+      "featured": "PNAS",
+      "evidence": [
+        "同一组功能成像数据可容许多张有效连接网络。静息解靠近成本效率边界的拐点，任务时跨网络通信增强，工作点沿同一谱移向更高成本和效率。懂路径效率和权重即可理解为何应把单张推断图放在可行解集合里比较。为模型推断，不能等同于直接测量的神经传输。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2612026123",
+      "evidence_url": "https://api.crossref.org/works/10.1073%2Fpnas.2612026123",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
+    {
+      "doi": "10.1038/s41467-026-79766-1",
+      "url": "https://doi.org/10.1038/s41467-026-79766-1",
+      "title": "Strong excitatory-inhibitory connectivity enables dynamic functional interactions in modular cortex",
+      "authors": [
+        "Deyue Kong",
+        "Joe Barreto",
+        "Lorenzo Butti",
+        "Matthias Kaschube",
+        "Benjamin Scholl"
+      ],
+      "author_metadata_status": "available",
+      "author_metadata_sha256": "0ae5d39b1ccf94209562e6f52fb3feac55de3ac79b8715cdea2aabc975c83b02",
+      "author_source_url": "https://www.nature.com/articles/s41467-026-79766-1",
+      "author_retrieved_at": "2026-12-23T23:40:32.300Z",
+      "author_basis": "Complete Nature Communications publisher byline, title, DOI, date and journal verified against official article and matched publisher metadata",
+      "journal": "Nature Communications",
+      "journal_short": "NC",
+      "issns": [
+        "2041-1723"
+      ],
+      "date": "2026-12-23",
+      "date_source": "published-online",
+      "date_provenance": {
+        "status": "verified",
+        "value": "2026-12-23",
+        "basis": "publisher.directory_item_date",
+        "source_url": "https://www.nature.com/articles/s41467-026-79766-1",
+        "publication_status": "published",
+        "published_date": "2026-12-23"
+      },
+      "publication_status": "published",
+      "accepted_date": null,
+      "published_date": "2026-12-23",
+      "article_type": "Article",
+      "type_provenance": {
+        "status": "verified",
+        "value": "Article",
+        "basis": "Publisher directory label."
+      },
+      "categories": [
+        "network_collective"
+      ],
+      "scope_class": "core",
+      "note_en": "In ferret visual cortex, stimulating a neuron enhanced its partner’s activity at weak visual input but suppressed it at strong input, a reversal the model links to inhibitory feedback.",
+      "note_zh": "在雪貂视觉皮层，刺激一个神经元对其耦合伙伴的作用随视觉输入增强从促进转为抑制，模型将这种反转与强抑制反馈联系起来。",
+      "scope_authority": "assistant_abstract_screening",
+      "editorial_support_sha256": null,
+      "assessment_sha256": "54467ce983a416995eff5da1439c2ae64203af41f491183991029f8e0d48fd79",
+      "input_sha256": "9910929974c6b4e24b7b61e84a92d3d54cff9834c73366d1328e02eeefed42da",
+      "material_sha256": "7e1feb55383bf56bb2a262761d091f866647eadb66b163c5b9f4e1a9ba584449",
+      "review_evidence_kind": "abstract",
+      "review_basis": "title, explicit abstract and bibliographic evidence; assistant screening, not full-text expert review",
+      "review_evidence_sha256": "7e1feb55383bf56bb2a262761d091f866647eadb66b163c5b9f4e1a9ba584449",
+      "rule_sha256": "0695c588e33612c47743874279135c68515fee9cb4f1daa36ce738b656cca3e9",
+      "featured": "NC",
+      "evidence": [
+        "同一功能耦合伙伴在弱输入下被增强、强输入下受抑。网络模型把符号翻转联系到抑制对兴奋的影响强于兴奋间相互作用，直接刺激抑制性细胞支持预测。理解正负耦合就能看出静态边符号可能误导，证据限于雪貂视觉皮层的有效作用。"
+      ],
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-79766-1",
+      "evidence_url": "https://www.nature.com/articles/s41467-026-79766-1",
+      "source": "Crossref and verified publisher/user evidence",
+      "retrieved_by": [
+        "Explicitly selected journal inventories; DOI-bound reviewed evidence"
+      ],
+      "screening_version": "newflow-1"
+    },
     {
       "doi": "10.1103/hgpw-33pw",
       "url": "https://doi.org/10.1103/hgpw-33pw",
@@ -24727,9 +25109,199 @@
         "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
       ],
       "audit_sha256": "ee3972bd09f7b4253f89bb6c813aad2cba023d50c943d9de1c893c0637d771ee"
+    },
+    {
+      "current_run": "reports/runs/2026-12-23-to-24-01",
+      "candidate_sha256": "6b6dc0b2d06fca5b2014d26bb7e94266aaadda3795661a5cdfd41a16861c2229",
+      "previous_publications": {
+        "reports/runs/2026-09": "d7aa21c1c69ddfdeec8bb5ec57a64dfcd21e680507bc4992c9d143dec98b4aac",
+        "reports/runs/2026-09-expansion-01": "0cf57ba8a1e9bc05401576c10ba97285350e7fe163200e917decf5922e3f369e",
+        "reports/runs/2026-10-01-to-05-01": "0697a9139931667ca802f81eea2f8034661671c52cdb8f22e65bee8be761936e",
+        "reports/runs/2026-10-06-01": "63a924d0841bbbcf1c292337bbeb11bd8261466aeb20124b4ad842f5e7c936af",
+        "reports/runs/2026-10-05-to-06-carryover-01": "97eb3c1939c32d7bab8f27277a0de717a35aceee84a866053f143ec34c32a297",
+        "reports/runs/2026-10-06-to-07-01": "53c0febe4453aeef5637398099a5c1699e5ef1b64625bf544c1a17ff3ead75a9",
+        "reports/runs/2026-10-07-to-08-02": "be4b15d3ed032f8e2f36fbbd4bc495255a7b14649c435c26aee23414b86db8a8",
+        "reports/runs/2026-09-01-to-10-08-np-01": "95437a868684d968d7d52fe234660afbf9d09f22066bb8ce059690d40d75fe8c",
+        "reports/runs/2026-10-08-to-09-02": "3e68111e5b663d18d66af9769d3c7008ffd1d19e17e54e6cc145ce49f07f246f",
+        "reports/runs/2026-10-09-to-10-01": "66aadf1a83ea8e543ad2866883a434842dbadd4191edda22adb9f5f759b47edf",
+        "reports/runs/2026-10-10-to-11-01": "df34ae38c540b280c8031ef8ed185c1fc9ad99b1836784b0f3bdb627ceb28189",
+        "reports/runs/2026-10-11-to-12-02": "9c45f5863107e377595afae63d8ea1b0e75468c16898974c8ab13cd03e853a39",
+        "reports/runs/2026-10-12-to-13-03": "2a405f46e1d295e3a8a36bf08ff7857fb8a22042dea5892d5dd25059ed24ca32",
+        "reports/runs/2026-10-13-to-14-01": "24a936e56da094886799247fcc3fae5767ca1e6677d6e01c15b4d880aced5ad5",
+        "reports/runs/2026-10-14-to-15-01": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+        "reports/runs/2026-10-15-to-16-01": "12b03338adfccbea8188169dccf523fc78774c6b2f485e4a511bea7bd2937a81",
+        "reports/runs/2026-10-16-to-17-01": "9132cb83a7ea6587cd3d4db325e0c68a1334906ddca7cb571046f46cc85d5604",
+        "reports/runs/2026-10-17-to-18-01": "7d0fc2898de84f7650d7f0e2200e2b982ceba1a42372c95bd10e990c98ef703d",
+        "reports/runs/2026-10-18-to-19-01": "5cadc177123c01defcbaf915e0de25f697a01b06ace73a5a2c07f576d6e0c945",
+        "reports/runs/2026-10-19-to-20-01": "5b1de1f7bbf33ab5d1a61407ea55b86ab31aba549c84c0d91ca408a7e69065f0",
+        "reports/runs/2026-10-20-to-21-01": "578f3a6d1fec9ad96b3d2c4be48858c155bfde641ccf41eb834f255d75a5e323",
+        "reports/runs/2026-10-21-to-22-01": "3d317bb6f270f83455cbe18bb930800ca7aaf8881e3d99c69018b2f1f916a8d9",
+        "reports/runs/2026-10-22-to-23-01": "dde7d3e47953c8cd228190763bd4e91ccafdf6fa38fb6867d0b8570aac26cad3",
+        "reports/runs/2026-10-23-to-24-01": "6edf48904c773741696b500bd23eb1ec84b4ef61ca5b6916c0c80ebcf2c55de0",
+        "reports/runs/2026-10-24-to-25-01": "307ea97da17a73f6db8eb576b0695ef280a552f077898f22bbf5aa4f0ac3981c",
+        "reports/runs/2026-10-25-to-26-01": "b9a736a44fff052686b2c957303782282a33b10f7741e59b0dd13d5249dfc1ac",
+        "reports/runs/2026-10-26-to-27-01": "fb9c44c86537c653e37b39c9c0a15c76f3c5af2d826f911c9c112a84e84d1057",
+        "reports/runs/2026-10-27-to-28-02": "986b5def0dce2dc52f2eee5b506a4a157fdbca10641a063a21596dce074dd8c5",
+        "reports/runs/2026-10-21-to-28-nature-backfill-01": "24bf9c03f3e5b8bd40f6c2e973a42298356fbbe084c2c711099cfdb1e2beff31",
+        "reports/runs/2026-10-28-to-29-01": "181b4987dce9fcdc0d4e38c833fd0ec37d51f247b58bea85eddda112289192fd",
+        "reports/runs/2026-10-29-to-30-01": "16a717d6a0c5d5e364a9ddd7c6d5ce2ff67971aedc37c587cef7630d8d458293",
+        "reports/runs/2026-10-30-to-31-02": "104acce3b61ab944a261fea31e248b4576b02c580b548c8ceeadd6d865aedfe2",
+        "reports/runs/2026-10-31-to-11-01-01": "ad77218e95a6c8cb378854ad6a743bba3176173917fbe7b5ed863e7044582dce",
+        "reports/runs/2026-11-01-to-02-01": "7d96cf2079d345cc457b772d064b17fa99d588b164ef59ba076908764d8421a4",
+        "reports/runs/2026-11-02-to-03-01": "8251199bf9436150d873221ef72edd49ea4f283c2632ef5ea9f7d7568954ba49",
+        "reports/runs/2026-11-03-to-04-01": "433287647538c2939372fed91f9361ab4b59cee5298a109cd93066d15562abc3",
+        "reports/runs/2026-11-04-to-05-01": "57aa0bfe8a4af5e804d6a5704e4252b13d7697975d4c3ca89e5cc86b8e63f595",
+        "reports/runs/2026-11-05-to-06-01": "f89dd33bf47c57845c93cbb0c21c847584c53a7f4b14a700381f509c70aa4a8d",
+        "reports/runs/2026-11-06-to-07-01": "f044624cc4947568249399d1360fd2547141af19a6b51877f01d18ac877cddba",
+        "reports/runs/2026-11-07-to-08-01": "7b82dd83c8b5e889fea2a05538f82ea17a41e2d879d609f4cee34d46a075ddd1",
+        "reports/runs/2026-11-08-to-09-02": "438bdeca6b9a3255acb44180d9a235177e0e21dc255dad5ed8d1110fed09b5df",
+        "reports/runs/2026-11-08-to-10-science-backfill-01": "6521b7cc928632151076ea26069d9c4b354f9281252e7a4c29bcc5b09051732c",
+        "reports/runs/2026-11-09-to-10-02": "437a33962e541e96b88f6794bc8c136926514a01520ff18949b2c211cec85280",
+        "reports/runs/2026-11-10-to-11-01": "dbbd5053a1b70a1978331a79f3491e7744140e5003bb704d01fce2acb35d7df0",
+        "reports/runs/2026-11-02-nature-backfill-01": "9030cf9957bd03da604c10f6a6d7fde0b79588dd42ecb2a2c9a4e1875dde818e",
+        "reports/runs/2026-11-11-to-12-01": "ad4a08ed83bdac33ac21128c6922cf1aca85dc20be26d30c56f0d64c7616ed1d",
+        "reports/runs/2026-11-12-to-13-01": "eddca5e40dd67dd57467db78009e6343290e10eaea907abd39dda30a4a329b54",
+        "reports/runs/2026-11-13-to-14-01": "7ebccfe7954480128dae2fdb71710c3fb77e6bde3d9cd31f0a9ded01390f45bc",
+        "reports/runs/2026-11-14-to-15-01": "f626264fd87ce9b8178e40c8ea717defc58604232f72d242ae5bbecbeed45301",
+        "reports/runs/2026-11-15-to-16-01": "20b9b4dabd85722d9401a2eee31e5e8c2eea0088fb49f52070ca65047e002be8",
+        "reports/runs/2026-11-16-to-17-01": "7de06630294d7ca99b4963fad7fd5d5332ab2f35ef7d8d5bcd031b11cf60caf6",
+        "reports/runs/2026-11-17-to-18-02": "b02968c95dbaf36de81bddd434c6e824d7ab757a9bb542cef48e2db2fc03827c",
+        "reports/runs/2026-11-11-to-12-nature-backfill-01": "c6e62a2cdb8593a7326d63ee4fbd658192e104d8d611f9e553de6f1e35ef26ef",
+        "reports/runs/2026-11-18-to-19-01": "67a6755feab9f9f22a9c7c4199b43a543a0d8d84a92f6e5cea8868aa4ea0a1ed",
+        "reports/runs/2026-11-19-to-20-01": "cda85df6eba4993d2297eb038848314f195f0245eef1b9c53e9549f9000ffdbb",
+        "reports/runs/2026-11-20-to-21-01": "e01776f44cc4dc33405decce591c4f09ad9be8b75fd4fc5cdecd4c27189342c3",
+        "reports/runs/2026-11-21-to-22-01": "143997f5d26feeb9be7b5978d9105bac5e18f4608426abef84f33166a60ff104",
+        "reports/runs/2026-11-22-to-23-01": "a9a7da63af08ff3285b749a91c66d4e446e4c75c7d5932b2eeeceb94b1c49da3",
+        "reports/runs/2026-11-23-to-24-01": "a83e7377a514dfc35e2e17408f7fd1d77918016260e4888d976478eca53b2409",
+        "reports/runs/2026-11-24-to-25-01": "d7db8a9eea094c97d2875916127d35d9428c8772b2114174d66c25472d564462",
+        "reports/runs/2026-10-28-nature-backfill-02": "c31d135095095543625dc63060843b721aa99bef203c9b80e5447093367876a0",
+        "reports/runs/2026-11-25-to-26-01": "905a433503264fdf17148325df2df4efc1110929d3bc867af8ee47d185d370bd",
+        "reports/runs/2026-11-26-to-27-01": "ad9a1883a4bb3bc55f42ca487236f8bcb71d357c28ef93d6b46ecd7b4f175c60",
+        "reports/runs/2026-11-27-to-28-01": "831041e29fc8a3c9b9fec9796a5e57b9dd54e4be48c010c15fa1c1b009bc0e4c",
+        "reports/runs/2026-11-28-to-29-01": "c5afb16e3381cf4389ab055373bb2af41ac04783338b78d5178b53e8d6df6c48",
+        "reports/runs/2026-11-29-to-30-01": "da08fe006e8f343ce98c837c0eea61bbf4ebe26812dae009a2df07eba186ff47",
+        "reports/runs/2026-11-30-to-12-01-01": "670ad74ee5a3943abca0f4cada8f0f859dfe7027f6afbec4f5ed9c8cdb475c98",
+        "reports/runs/2026-12-01-to-02-01": "5a50cbd09ae8c37adcc62d69483baf5eccde9f9b968fdbc2272b1965074535e6",
+        "reports/runs/2026-11-23-nature-backfill-01": "d24ff720eb1463c0a1f68fd29601749a2798c20a85416c00e19999ce99ff32c6",
+        "reports/runs/2026-12-02-to-03-01": "62052916dd3f7556eb735dbc976b2885378c9a41beca8b236cfbfa9d0ef27fc4",
+        "reports/runs/2026-12-03-to-04-01": "d845bc19dd3cada1cae2700d0a4c4568626a38c2cfe6b1a0c4262f49140b5a73",
+        "reports/runs/2026-12-04-to-05-01": "bb948bb3c744bc96aea114fc2a0e6e267279563ceaf1b58f65138f2bf1cd9d34",
+        "reports/runs/2026-12-05-to-06-01": "f3702a3104d0fc3f0479cada7c9f5694e9616a5f15318c9fe8325327a01d2c14",
+        "reports/runs/2026-12-06-to-07-01": "095eab65735030d0b49e1a833a6340172238785b0dfa5032c7b63e78cb819d57",
+        "reports/runs/2026-12-07-to-08-01": "0c5ba4e583b6d3ef8264208eeff3b2dc7bf599a6efb1f956df47f8bb6b4ef663",
+        "reports/runs/2026-12-08-to-09-01": "785f1f9d44cddc663db4525273add5239118874fbbe737d66d31d80040937a4a",
+        "reports/runs/2026-12-09-to-10-01": "3692523014c260a354867e0c99490b6cf18d82c920fcd99a6655a25b3e6cbd16",
+        "reports/runs/2026-12-10-to-11-01": "20bc25398c0de04d091ad3e04251d522649ce706d0cc682816d5ceebbbbd1a72",
+        "reports/runs/2026-12-11-to-12-01": "2908a95921ed7ee1f86db1b5d4ce49b8481e7745a3bf73cfe69d6f07487655ab",
+        "reports/runs/2026-12-12-to-13-01": "e71ac451d55b958c17cfdc122431f82105a29a16049bf481695e1154c9ffbfd8",
+        "reports/runs/2026-12-13-to-14-01": "63fe2c0d60733e86daea86f2cbf350311b6f9361dd283c12f0c4e87ee74af7fe",
+        "reports/runs/2026-12-14-to-15-01": "235d5e0513a825920e8bec196cdc5e6c49bf24c5315d002f42e2aed84d356fb0",
+        "reports/runs/2026-12-15-to-16-01": "68e9cc9a2eef27fcc225f4313f09307fa71856aabe454b97c93c58ab98319a6d",
+        "reports/runs/2026-12-16-to-17-01": "13aac0048b2bad10453221491dc23c0d346ce6a915f2aae4c3e09ae2f9b24a3c",
+        "reports/runs/2026-09-01-to-12-17-expansion-01": "aaba04657109d1a112c6355d708035b04f3c65bb4f5d8aaedb58d92ba0fc56db",
+        "reports/runs/2026-12-17-to-18-01": "a52c24eb8e4964eef59eafc143e71030d4442d197b161ff4b1f1d04e63900a8b",
+        "reports/runs/2026-12-18-to-19-01": "b78ff8c8455397fe64d68f4e32dcb3f81835d8d0742f84c73d4cf4e7b64768f8",
+        "reports/runs/2026-12-19-to-20-01": "9e66d06989298b74caa457e4206bf3978f4a9793dce9c553a85f5bd2efd8d651",
+        "reports/runs/2026-12-20-to-21-01": "82807eb4cfac4df9d0370a2ea4e917272e460ec598e76b446d72af4600c90767",
+        "reports/runs/2026-12-21-to-22-01": "488deb66e6866a5fd7ccd2f016d2e0aebb834b7f4b27cce0568d22e0ca2ffc40",
+        "reports/runs/2026-12-22-to-23-01": "63469efb31629e29cf7ac09042d9d577620bcf678ced75d539f1281823e7e545"
+      },
+      "counts": {
+        "in_window": 134,
+        "newly_reviewed": 118,
+        "historically_reviewed": 69,
+        "state_updates": 16,
+        "categories": {
+          "excluded": 130,
+          "core": 3,
+          "transferable_application": 1
+        }
+      },
+      "limitations": [
+        "Coverage ends at recorded source retrieval times; short overlap does not guarantee detection of arbitrarily old backfills."
+      ],
+      "audit_sha256": "ad919f7a3d82c1ab5f7a77337cb816bb5819d090af42217cd230ddf1558b2f48"
     }
   ],
   "daily_suggestions": [
+    {
+      "doi": "10.1073/pnas.2612026123",
+      "recommended_on": "2026-12-24",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-23-to-24-01",
+      "assessment_sha256": "8ccfef6c1a9f3c57c0c161e68d17aadddc9a77959fdd425c7c0a577bb753d509",
+      "input_sha256": "0c6f48bfe98d7606f0c3381615b8b8cb6389f232623a991f7ce046c40635402a",
+      "evidence_sha256": "2bef78640dc5fff3c5aeaa6b885e9e7e26c351228b394c7fcea3b2ba4a2481c4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-24T07:45:56.816788+08:00",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2612026123",
+        "title": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+        "sha256": "15fc119a30cc4bce1418d6bcb5af086b31ddce30ae358d015c5020254ca0dcf1",
+        "version": "PNAS 123 (52), e2612026123 (2026), Version of Record",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2612026123",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "逐页阅读 PNAS 正式版第 1–12 页，包括正文、图 1–6 及图注、建模、网络指标与优化方法、数据和代码声明、参考文献表。未另读补充材料或引文原文，未运行代码或独立复现。",
+        "reviewed_at": "2026-12-24T07:45:56.816788+08:00"
+      },
+      "question": {
+        "zh": "同一组时间序列可以拟合出许多张网络，凭什么选出其中一张来研究抗毁性？",
+        "en": "When many networks fit the same time series, which one should we use to study robustness?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让长边逐渐变贵",
+            "en": "Raise the price of long edges"
+          },
+          "text": {
+            "zh": "作者用一个时刻的脑区信号预测下一时刻，逐步加大对远距离连接的惩罚。每次都保留绝对权重最大的 15% 的非自环边。这样比较各张图时，变的是边连到哪里，边数保持相同。",
+            "en": "The model predicts the next set of regional signals while progressively penalizing long connections. Each graph retains the top 15% of off-diagonal weights by magnitude. This fixes the edge count while letting the endpoints change."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用外部数据选图",
+            "en": "Choose a graph with external evidence"
+          },
+          "text": {
+            "zh": "图 2 中，模型与直接电刺激记录、虚拟扰动结果的吻合程度分别在 λ 为 0.66 和 0.70 时最高。作者取 0.70，再到图 3 中看它落在成本与效率权衡曲线的什么位置。",
+            "en": "In Fig. 2, agreement with electrical stimulation recordings peaks at λ = 0.66 and agreement with virtual perturbations peaks at 0.70. The authors use 0.70, then locate that graph on the cost–efficiency curve in Fig. 3."
+          }
+        },
+        {
+          "heading": {
+            "zh": "改变对照，重看删边结果",
+            "en": "Change the benchmark for edge removal"
+          },
+          "text": {
+            "zh": "图 4 中，按边介数从高到低删边，推断网络比初始效率相同的对照保留了更大比例的全局效率。换成空间成本相同的对照，优势就小了。",
+            "en": "In Fig. 4, removing high-betweenness edges first leaves the inferred network with a larger fraction of its initial efficiency than a reference matched for efficiency. The advantage shrinks against a reference matched for spatial cost."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合从观测序列推断网络、设计抗毁性实验，或给空间网络选择对照的读者。",
+        "en": "For readers inferring networks from observations, designing robustness tests or choosing benchmarks for spatial networks."
+      },
+      "reading_caveat": {
+        "zh": "读完 PNAS 正式版 12 页，未另读补充材料或复现实验。边反映血氧信号之间的预测关系，不能直接解释为突触连接。成本按距离计算，效率基于有向最短路，两者都不能直接测量神经活动的能耗或传输速度。",
+        "en": "I read all 12 pages of the published PNAS article, without reviewing the supplement or reproducing the analysis. Edges capture predictive coupling between blood oxygen signals. They do not establish synaptic links. Distance and directed shortest paths are proxies for cost and efficiency, with no direct measurement of energy use or transmission speed."
+      },
+      "reading_comment": {
+        "zh": [
+          "如果允许增加一条远距离连接，最短路可能一下子缩短很多。可一旦这条捷径承担了大量路径，删掉它又会怎样？读图 4 时，先把横轴上删边的比例固定，再看每张图还保留了最初效率的几成。",
+          "我会把这篇的两组对照带到自己的删边实验里。相同的初始效率，问的是同样好用的两张网谁更耐删。相同的空间成本，问的是给定同一笔布线预算，谁能承受更多损失。两种比较给出的优势大小不同，恰好提醒我们先说清想控制什么。"
+        ],
+        "en": [
+          "A long shortcut can shorten many paths. What happens when that shortcut carries so many paths that it becomes an early target? Pick one fraction of edges removed in Fig. 4 and compare how much of its starting efficiency each graph retains.",
+          "I would borrow both controls for an edge removal experiment. Matching initial efficiency asks which of two equally efficient networks better withstands damage. Matching spatial cost asks what survives on the same wiring budget. The different margins make a useful case for stating up front which constraint matters."
+        ]
+      },
+      "publication_sha256": "fb728def5679307a651961bf97e7a6fc03afc68a1f0828f098b09de9a0b4fa05"
+    },
     {
       "doi": "10.1103/hgpw-33pw",
       "recommended_on": "2026-12-23",
@@ -29648,6 +30220,84 @@
       "publication_sha256": "63469efb31629e29cf7ac09042d9d577620bcf678ced75d539f1281823e7e545"
     },
     {
+      "doi": "10.1073/pnas.2612026123",
+      "recommended_on": "2026-12-24",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-23-to-24-01",
+      "assessment_sha256": "8ccfef6c1a9f3c57c0c161e68d17aadddc9a77959fdd425c7c0a577bb753d509",
+      "input_sha256": "0c6f48bfe98d7606f0c3381615b8b8cb6389f232623a991f7ce046c40635402a",
+      "evidence_sha256": "2bef78640dc5fff3c5aeaa6b885e9e7e26c351228b394c7fcea3b2ba4a2481c4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-24T07:45:56.816788+08:00",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2612026123",
+        "title": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+        "sha256": "15fc119a30cc4bce1418d6bcb5af086b31ddce30ae358d015c5020254ca0dcf1",
+        "version": "PNAS 123 (52), e2612026123 (2026), Version of Record",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2612026123",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "逐页阅读 PNAS 正式版第 1–12 页，包括正文、图 1–6 及图注、建模、网络指标与优化方法、数据和代码声明、参考文献表。未另读补充材料或引文原文，未运行代码或独立复现。",
+        "reviewed_at": "2026-12-24T07:45:56.816788+08:00"
+      },
+      "question": {
+        "zh": "同一组时间序列可以拟合出许多张网络，凭什么选出其中一张来研究抗毁性？",
+        "en": "When many networks fit the same time series, which one should we use to study robustness?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让长边逐渐变贵",
+            "en": "Raise the price of long edges"
+          },
+          "text": {
+            "zh": "作者用一个时刻的脑区信号预测下一时刻，逐步加大对远距离连接的惩罚。每次都保留绝对权重最大的 15% 的非自环边。这样比较各张图时，变的是边连到哪里，边数保持相同。",
+            "en": "The model predicts the next set of regional signals while progressively penalizing long connections. Each graph retains the top 15% of off-diagonal weights by magnitude. This fixes the edge count while letting the endpoints change."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用外部数据选图",
+            "en": "Choose a graph with external evidence"
+          },
+          "text": {
+            "zh": "图 2 中，模型与直接电刺激记录、虚拟扰动结果的吻合程度分别在 λ 为 0.66 和 0.70 时最高。作者取 0.70，再到图 3 中看它落在成本与效率权衡曲线的什么位置。",
+            "en": "In Fig. 2, agreement with electrical stimulation recordings peaks at λ = 0.66 and agreement with virtual perturbations peaks at 0.70. The authors use 0.70, then locate that graph on the cost–efficiency curve in Fig. 3."
+          }
+        },
+        {
+          "heading": {
+            "zh": "改变对照，重看删边结果",
+            "en": "Change the benchmark for edge removal"
+          },
+          "text": {
+            "zh": "图 4 中，按边介数从高到低删边，推断网络比初始效率相同的对照保留了更大比例的全局效率。换成空间成本相同的对照，优势就小了。",
+            "en": "In Fig. 4, removing high-betweenness edges first leaves the inferred network with a larger fraction of its initial efficiency than a reference matched for efficiency. The advantage shrinks against a reference matched for spatial cost."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合从观测序列推断网络、设计抗毁性实验，或给空间网络选择对照的读者。",
+        "en": "For readers inferring networks from observations, designing robustness tests or choosing benchmarks for spatial networks."
+      },
+      "reading_caveat": {
+        "zh": "读完 PNAS 正式版 12 页，未另读补充材料或复现实验。边反映血氧信号之间的预测关系，不能直接解释为突触连接。成本按距离计算，效率基于有向最短路，两者都不能直接测量神经活动的能耗或传输速度。",
+        "en": "I read all 12 pages of the published PNAS article, without reviewing the supplement or reproducing the analysis. Edges capture predictive coupling between blood oxygen signals. They do not establish synaptic links. Distance and directed shortest paths are proxies for cost and efficiency, with no direct measurement of energy use or transmission speed."
+      },
+      "reading_comment": {
+        "zh": [
+          "如果允许增加一条远距离连接，最短路可能一下子缩短很多。可一旦这条捷径承担了大量路径，删掉它又会怎样？读图 4 时，先把横轴上删边的比例固定，再看每张图还保留了最初效率的几成。",
+          "我会把这篇的两组对照带到自己的删边实验里。相同的初始效率，问的是同样好用的两张网谁更耐删。相同的空间成本，问的是给定同一笔布线预算，谁能承受更多损失。两种比较给出的优势大小不同，恰好提醒我们先说清想控制什么。"
+        ],
+        "en": [
+          "A long shortcut can shorten many paths. What happens when that shortcut carries so many paths that it becomes an early target? Pick one fraction of edges removed in Fig. 4 and compare how much of its starting efficiency each graph retains.",
+          "I would borrow both controls for an edge removal experiment. Matching initial efficiency asks which of two equally efficient networks better withstands damage. Matching spatial cost asks what survives on the same wiring budget. The different margins make a useful case for stating up front which constraint matters."
+        ]
+      },
+      "publication_sha256": "fb728def5679307a651961bf97e7a6fc03afc68a1f0828f098b09de9a0b4fa05"
+    },
+    {
       "doi": "10.1073/pnas.2621837123",
       "recommended_on": "2026-12-17",
       "selection": "new_in_update",
@@ -29727,5 +30377,5 @@
       "supersedes_sha256": "9bbaeab5ccbe87538505825bed4b5f17c406949eb60f24274ea8c8882bf981a0"
     }
   ],
-  "daily_suggestions_sha256": "69bf72aa398e6f80c29b970258c204218ef14a561a2a623b240562258733a0e4"
+  "daily_suggestions_sha256": "3062e013381a352e0f0292ba16b3c6513eecaf8115824e22542ca5183d3f3a3d"
 }

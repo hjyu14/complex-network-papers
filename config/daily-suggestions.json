@@ -6054,6 +6054,84 @@
         ]
       },
       "publication_sha256": "63469efb31629e29cf7ac09042d9d577620bcf678ced75d539f1281823e7e545"
+    },
+    {
+      "doi": "10.1073/pnas.2612026123",
+      "recommended_on": "2026-12-24",
+      "selection": "new_in_update",
+      "source_run": "reports/runs/2026-12-23-to-24-01",
+      "assessment_sha256": "8ccfef6c1a9f3c57c0c161e68d17aadddc9a77959fdd425c7c0a577bb753d509",
+      "input_sha256": "0c6f48bfe98d7606f0c3381615b8b8cb6389f232623a991f7ce046c40635402a",
+      "evidence_sha256": "2bef78640dc5fff3c5aeaa6b885e9e7e26c351228b394c7fcea3b2ba4a2481c4",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-24T07:45:56.816788+08:00",
+      "fulltext_review": {
+        "doi": "10.1073/pnas.2612026123",
+        "title": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+        "sha256": "15fc119a30cc4bce1418d6bcb5af086b31ddce30ae358d015c5020254ca0dcf1",
+        "version": "PNAS 123 (52), e2612026123 (2026), Version of Record",
+        "source_url": "https://www.pnas.org/doi/10.1073/pnas.2612026123",
+        "source_kind": "publisher_fulltext",
+        "pages": 12,
+        "read_scope": "逐页阅读 PNAS 正式版第 1–12 页，包括正文、图 1–6 及图注、建模、网络指标与优化方法、数据和代码声明、参考文献表。未另读补充材料或引文原文，未运行代码或独立复现。",
+        "reviewed_at": "2026-12-24T07:45:56.816788+08:00"
+      },
+      "question": {
+        "zh": "同一组时间序列可以拟合出许多张网络，凭什么选出其中一张来研究抗毁性？",
+        "en": "When many networks fit the same time series, which one should we use to study robustness?"
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "让长边逐渐变贵",
+            "en": "Raise the price of long edges"
+          },
+          "text": {
+            "zh": "作者用一个时刻的脑区信号预测下一时刻，逐步加大对远距离连接的惩罚。每次都保留绝对权重最大的 15% 的非自环边。这样比较各张图时，变的是边连到哪里，边数保持相同。",
+            "en": "The model predicts the next set of regional signals while progressively penalizing long connections. Each graph retains the top 15% of off-diagonal weights by magnitude. This fixes the edge count while letting the endpoints change."
+          }
+        },
+        {
+          "heading": {
+            "zh": "用外部数据选图",
+            "en": "Choose a graph with external evidence"
+          },
+          "text": {
+            "zh": "图 2 中，模型与直接电刺激记录、虚拟扰动结果的吻合程度分别在 λ 为 0.66 和 0.70 时最高。作者取 0.70，再到图 3 中看它落在成本与效率权衡曲线的什么位置。",
+            "en": "In Fig. 2, agreement with electrical stimulation recordings peaks at λ = 0.66 and agreement with virtual perturbations peaks at 0.70. The authors use 0.70, then locate that graph on the cost–efficiency curve in Fig. 3."
+          }
+        },
+        {
+          "heading": {
+            "zh": "改变对照，重看删边结果",
+            "en": "Change the benchmark for edge removal"
+          },
+          "text": {
+            "zh": "图 4 中，按边介数从高到低删边，推断网络比初始效率相同的对照保留了更大比例的全局效率。换成空间成本相同的对照，优势就小了。",
+            "en": "In Fig. 4, removing high-betweenness edges first leaves the inferred network with a larger fraction of its initial efficiency than a reference matched for efficiency. The advantage shrinks against a reference matched for spatial cost."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合从观测序列推断网络、设计抗毁性实验，或给空间网络选择对照的读者。",
+        "en": "For readers inferring networks from observations, designing robustness tests or choosing benchmarks for spatial networks."
+      },
+      "reading_caveat": {
+        "zh": "读完 PNAS 正式版 12 页，未另读补充材料或复现实验。边反映血氧信号之间的预测关系，不能直接解释为突触连接。成本按距离计算，效率基于有向最短路，两者都不能直接测量神经活动的能耗或传输速度。",
+        "en": "I read all 12 pages of the published PNAS article, without reviewing the supplement or reproducing the analysis. Edges capture predictive coupling between blood oxygen signals. They do not establish synaptic links. Distance and directed shortest paths are proxies for cost and efficiency, with no direct measurement of energy use or transmission speed."
+      },
+      "reading_comment": {
+        "zh": [
+          "如果允许增加一条远距离连接，最短路可能一下子缩短很多。可一旦这条捷径承担了大量路径，删掉它又会怎样？读图 4 时，先把横轴上删边的比例固定，再看每张图还保留了最初效率的几成。",
+          "我会把这篇的两组对照带到自己的删边实验里。相同的初始效率，问的是同样好用的两张网谁更耐删。相同的空间成本，问的是给定同一笔布线预算，谁能承受更多损失。两种比较给出的优势大小不同，恰好提醒我们先说清想控制什么。"
+        ],
+        "en": [
+          "A long shortcut can shorten many paths. What happens when that shortcut carries so many paths that it becomes an early target? Pick one fraction of edges removed in Fig. 4 and compare how much of its starting efficiency each graph retains.",
+          "I would borrow both controls for an edge removal experiment. Matching initial efficiency asks which of two equally efficient networks better withstands damage. Matching spatial cost asks what survives on the same wiring budget. The different margins make a useful case for stating up front which constraint matters."
+        ]
+      },
+      "publication_sha256": "fb728def5679307a651961bf97e7a6fc03afc68a1f0828f098b09de9a0b4fa05"
     }
   ],
   "revisions": [
