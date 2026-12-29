@@ -6132,6 +6132,84 @@
         ]
       },
       "publication_sha256": "fb728def5679307a651961bf97e7a6fc03afc68a1f0828f098b09de9a0b4fa05"
+    },
+    {
+      "doi": "10.1103/rvlj-fmf9",
+      "recommended_on": "2026-12-25",
+      "selection": "from_archive",
+      "source_run": "reports/runs/2026-10-14-to-15-01",
+      "publication_sha256": "6d38d1c968ba807694b0ec0166e7891b5d1ce35104f34f3acd2bf4a262b0e0a8",
+      "assessment_sha256": "c074f9dd1dbdcebc8d5d727b20162ab436d9ae07e1f135cea72cf2bdb65aefb1",
+      "input_sha256": "c83c42034768c330b7e6eb35488d965f1fdf7dd49fd1c9a9f4e88d8164a216f8",
+      "evidence_sha256": "2dee20c817b99c79137657a72b68b9397a115ebde70e9ad6579893faf3fdf800",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2026-12-25T07:29:00.365534+08:00",
+      "fulltext_review": {
+        "doi": "10.1103/rvlj-fmf9",
+        "title": "Nested Hyperedges Promote the Onset of Collective Transitions but Suppress Explosive Behavior",
+        "version": "Physical Review Letters 137, 167402 (2026), Version of Record",
+        "source_kind": "publisher_fulltext",
+        "source_url": "https://journals.aps.org/prl/abstract/10.1103/rvlj-fmf9",
+        "sha256": "cb50614878a0779c710277d2aa8047d0d8841a8dac738681bcdbd5b831baddd9",
+        "pages": 9,
+        "read_scope": "逐页阅读 APS 正式版第 1–9 页，含图 1–4、数据声明、参考文献表和附录 A–F。未另读补充材料或所引论文，未独立复现。",
+        "reviewed_at": "2026-12-25T07:29:00.365534+08:00"
+      },
+      "question": {
+        "zh": "为什么让两人之间的联系更多地落在三人组内，传播会更早开始，集体突变却更难出现？",
+        "en": "Why can putting more pairwise links inside triples make spreading easier to start but abrupt transitions harder to sustain?"
+      },
+      "reading_comment": {
+        "zh": [
+          "把三人小组想成一个需要两名成员先行动，第三人才会跟进的场景。组内多一条两人之间的联系，最早行动的那个人就更容易带动第二个人。",
+          "可一旦小组里已有两人行动，两人联系和三人互动就可能反复触及同一位成员。这篇论文值得细读的地方，在于它把启动所需的条件和维持突变所需的反馈分开检验。"
+        ],
+        "en": [
+          "Imagine a group of three where two members must act before the third follows. A link inside the group gives the first mover a way to recruit the second.",
+          "Once two are active, the pairwise and group routes may reach the very same person. The paper separates what helps a process start from what sustains an abrupt transition."
+        ]
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "把连接数固定下来",
+            "en": "Hold degrees fixed"
+          },
+          "text": {
+            "zh": "保持各阶度数不变，改变两人联系嵌入三人组的比例，就能单独考察不同阶相互作用的重叠。",
+            "en": "The model changes how many pairwise links lie within triples while holding degrees at each order fixed. This isolates the effect of overlap."
+          }
+        },
+        {
+          "heading": {
+            "zh": "分开读两道阈值",
+            "en": "Compare two thresholds"
+          },
+          "text": {
+            "zh": "对照图 2 和图 3，看集体活动从哪里启动，再看出现双稳态需要多强的高阶作用。两道阈值随嵌套程度向不同方向移动。",
+            "en": "Read Figures 2 and 3 together. Increasing nesting lowers the onset threshold but raises the higher-order strength required for bistability."
+          }
+        },
+        {
+          "heading": {
+            "zh": "检查通道是否重复",
+            "en": "Check for redundant routes"
+          },
+          "text": {
+            "zh": "两条传播路径都指向同一个成员时，新增反馈会变弱。这个解释也给研究同步或自旋系统的读者提供了一个可检验的问题。",
+            "en": "When two routes reach the same member, the extra feedback weakens. Figure 4 invites a similar check in synchronization and spin models."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究高阶网络传播、同步与相变，或正在为超图设计结构对照的读者。",
+        "en": "For readers studying spreading, synchronization and phase transitions, or designing controls for hypergraph models."
+      },
+      "reading_caveat": {
+        "zh": "已读 PRL 正式版全部 9 页，含图和附录。解析结果依赖规则超图和均匀性近似，未独立复现。嵌套增强后，足够强的高阶作用仍可能维持双稳态。",
+        "en": "I read all nine pages of the published PRL paper, including figures and appendices. The analysis uses regular hypergraphs and a homogeneous approximation. Strong group interactions can still support bistability. I did not independently reproduce the results."
+      }
     }
   ],
   "revisions": [
