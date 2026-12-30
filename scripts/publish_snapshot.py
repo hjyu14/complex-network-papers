@@ -176,6 +176,14 @@ def build_snapshot(out, notes=None, *, _superseded_dois=(), _editorial_history=N
     if not any(e['kind'] == 'author_metadata_completed' and e['data']['metadata_sha256'] == author_hash for e in getattr(w,'author_events',w.log.events)):
         raise ValueError('Author metadata lacks matching audit event')
     evidence_events = w.evidence_events if isinstance(w, PublicationView) else w.log.events
+    papers = render_inclusions(w, included, notes, author_data, evidence_events, legacy,
+                               _superseded_dois, _editorial_history)
+    papers.sort(key=lambda p: (p['date'], p['doi']), reverse=True)
+    return snapshot_artifacts(w, papers, notes, author_hash, legacy, waiting, latest)
+
+
+def render_inclusions(w, included, notes, author_data, evidence_events, legacy=False,
+                      _superseded_dois=(), _editorial_history=None, *, original=None):
     history = {digest(e['data']): e['data'] for e in evidence_events
                if e['kind'] in {'assessment', 'assessment_corrected'}}
     theme_ids = {c['id'] for c in notes['categories']}
@@ -230,7 +238,7 @@ def build_snapshot(out, notes=None, *, _superseded_dois=(), _editorial_history=N
         visited = set()
         while lineage and digest(lineage) not in visited:
             visited.add(digest(lineage))
-            binding = w.candidate_binding(lineage) if isinstance(w, PublicationView) else w.input_sha
+            binding = w.candidate_binding(original or lineage) if isinstance(w, PublicationView) else w.input_sha
             proof = (_editorial_history or {}).get(d['doi']) if lineage is d and scope_basis else None
             verdict, inherited_basis = continued_editorial_reference(lineage, r, binding, evidence_events, proof)
             if lineage.get('user_verdict') == 'include' or lineage.get('scope_authority') == 'human user in current conversation':
@@ -275,7 +283,10 @@ def build_snapshot(out, notes=None, *, _superseded_dois=(), _editorial_history=N
         if scope_basis.get('scope_exception'):
             papers[-1].update(scope_exception=True, entry_kind='editorial_related_reading',
                 scope_class_semantics=scope_basis['category_semantics'])
-    papers.sort(key=lambda p: (p['date'], p['doi']), reverse=True)
+    return papers
+
+
+def snapshot_artifacts(w, papers, notes, author_hash, legacy, waiting, latest):
     inventory = w
     while isinstance(inventory, PublicationView):
         inventory = inventory.sources[0]
@@ -443,11 +454,64 @@ def verify_reader_selection(scope, candidates, retired, *, revision=None, omitte
         and scope['decisions'].get(doi, {}).get('code') not in {'E', 'X', 'M'}
     }
     removed = revision['removed']
+    restored = revision.get('restored', {})
+    additions = revision.get('inclusions', {})
+    for doi, sha in restored.items():
+        value = candidates.get(doi)
+        if (doi not in omitted or not value or value['record']['journal'] in retired
+                or scope['decisions'].get(doi, {}).get('code') in {'E', 'X', 'M'}
+                or not value['decision'] or value['decision']['category'] not in {'core', 'transferable_application'}
+                or sha != digest(value['decision'])):
+            raise ValueError('Restoration lacks a previously hidden inclusion: '+doi)
+    for doi in additions:
+        value = candidates.get(doi)
+        if (not value or not value['decision'] or value['decision']['category'] != 'excluded'
+                or value['record']['journal'] in retired or doi in omitted or doi in scope['decisions']):
+            raise ValueError('Reader inclusion requires a previously excluded candidate: '+doi)
+    retained = (previous.keys() - removed.keys()) | restored.keys() | additions.keys()
     if (not revision['authorization'].strip() or digest(previous) != revision['input_sha256']
             or not removed.keys() <= previous.keys()
             or any(not reason.strip() for reason in removed.values())
-            or digest(sorted(previous.keys() - removed.keys())) != revision['retained_sha256']):
+            or digest(sorted(retained)) != revision['retained_sha256']):
         raise ValueError('Reader selection does not match reviewed papers')
+
+
+def reader_inclusion(doi, pin, views, candidate, notes):
+    """Apply a signed scope change without modifying the original inventory or evidence."""
+    path = (ROOT/pin['file']).resolve()
+    if not path.is_relative_to(ROOT/'reports/reviews') or path.parent.name != 'evidence':
+        raise ValueError('Invalid reader inclusion path')
+    raw = path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != pin['sha256']:
+        raise ValueError('Reader inclusion evidence changed')
+    review = json.loads(raw)
+    source = views[review['source_run']]
+    old, record = candidate['decision'], candidate['record']
+    verdict, author, decision = review['verdict'], review['author'], review['assessment']
+    if (not isinstance(source, PublicationView)
+            or hashlib.sha256(source.manifest_path.read_bytes()).hexdigest() != review['publication_sha256']
+            or source.records.get(doi) != record or old not in source.assessments()
+            or old['doi'] != doi or old['category'] != 'excluded' or not old['material_sha256']
+            or old['record_sha256'] != digest(record) or old['candidate_sha256'] != source.candidate_binding(old)
+            or decision['previous_assessment_sha256'] != digest(old)
+            or decision['previous_input_sha256'] != old['input_sha256']
+            or decision['category'] not in {'core', 'transferable_application'}
+            or not decision['reason'].strip() or not decision['assessed_at']
+            or decision['editorial_basis'] != {'verdict_sha256': digest(verdict)}
+            or not {'title','record_sha256','candidate_sha256'} <= verdict.keys()
+            or author['status'] != 'available' or author['title'] != record['title']
+            or author['issns'] != record['issns']):
+        raise ValueError('Unverified reader inclusion: '+doi)
+    # Scope may change, but neither the screened material nor the hard checks can.
+    fields = {'category', 'reason', 'assessed_at', 'reviewer', 'editorial_basis',
+              'previous_assessment_sha256', 'previous_input_sha256'}
+    if {k:v for k,v in decision.items() if k not in fields} != {k:v for k,v in old.items() if k not in fields}:
+        raise ValueError('Reader inclusion changed original evidence: '+doi)
+    events = [{'kind':'user_editorial_verdict', 'data':verdict}]
+    paper, = render_inclusions(source, [decision], notes, {'records':{doi:author}}, events, original=old)
+    if paper['editorial_support_sha256'] != digest(verdict) or paper['publication_status'] != 'published':
+        raise ValueError('Reader inclusion lacks a verified published article and user decision')
+    return paper, decision
 
 
 def build_release(runs, *, selection=None):
@@ -546,6 +610,15 @@ def build_release(runs, *, selection=None):
                     or not next_revision['removed'] or len(next_revision['protocol_sha256']) != 64):
                 raise ValueError('Invalid reader revision cutoff or evidence')
             verify_reader_selection(selection, candidates, retired, revision=next_revision, omitted=removed)
+            for doi in next_revision.get('restored', {}):
+                del removed[doi]
+            for doi, pin in next_revision.get('inclusions', {}).items():
+                paper, decision = reader_inclusion(doi, pin, views, candidates[doi], notes)
+                if doi in papers or doi in previously_included:
+                    raise ValueError('Duplicate reader inclusion: '+doi)
+                papers[doi] = paper
+                candidates[doi]['decision'] = decision
+                previously_included.add(doi)
             removed.update(dict.fromkeys(next_revision['removed'], current_window[1]))
             next_revision = next(revisions, None)
         for paper in part['papers']:

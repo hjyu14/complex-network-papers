@@ -12,6 +12,48 @@ from publish_snapshot import author_record, editorial_reference, continued_edito
 from screen_candidates import digest
 
 class SelectionTests(unittest.TestCase):
+    def test_restoration_requires_prior_omission_and_original_assessment(self):
+        from publish_snapshot import verify_reader_selection
+        candidates = {doi: {'record': {'journal':'N'}, 'decision': {'doi':doi, 'category':category}}
+                      for doi,category in [('old','core'),('out','core'),('new','excluded')]}
+        rev = {'authorization':'Confirmed', 'removed':{'out':'Reviewed'},
+               'restored':{'old':digest(candidates['old']['decision'])}, 'inclusions':{'new':{}},
+               'input_sha256':digest({'out':digest(candidates['out']['decision'])}),
+               'retained_sha256':digest(['new','old'])}
+        def check(r):
+            verify_reader_selection({'decisions':{}}, candidates, set(), revision=r, omitted={'old'})
+        check(rev)
+        for bad in [{'restored':{'old':'changed'}}, {'restored':{'out':digest(candidates['out']['decision'])}},
+                    {'inclusions':{'out':{}}}, {'inclusions':{'unknown':{}}}, {'retained_sha256':digest(['old'])}]:
+            with self.assertRaises(ValueError):
+                check(dict(rev, **bad))
+
+    def test_single_paper_revision_is_bound_to_its_source_and_verdict(self):
+        from publish_snapshot import reader_inclusion
+        from publication_view import publication_workflow
+        doi = '10.1073/pnas.2626763123'
+        scope = json.loads((ROOT/'config/collection-selection.json').read_bytes())
+        revision = next(r for r in scope['reader_revisions'] if doi in r.get('inclusions', {}))
+        pin = revision['inclusions'][doi]
+        protocol = (ROOT/pin['file']).parents[1]/'inputs/screening-protocol.md'
+        self.assertEqual(hashlib.sha256(protocol.read_bytes()).hexdigest(), revision['protocol_sha256'])
+        proof = json.loads((ROOT/pin['file']).read_bytes())
+        run = proof['source_run']
+        source = publication_workflow(ROOT/run)
+        old = next(d for d in source.assessments() if d['doi']==doi)
+        notes = json.loads((ROOT/'config/publication-notes.json').read_bytes())
+        def render(ref, previous):
+            return reader_inclusion(doi, ref, {run:source}, {'record':source.records[doi], 'decision':previous}, notes)
+        paper, new = render(pin, old)
+        self.assertEqual(old['category'], 'excluded')
+        self.assertEqual(paper['assessment_sha256'], digest(new))
+        self.assertEqual(paper['editorial_support_sha256'], digest(proof['verdict']))
+        self.assertEqual(paper['authors'], proof['author']['authors'])
+        with self.assertRaises(ValueError):
+            render(dict(pin, sha256='0'*64), old)
+        with self.assertRaises(ValueError):
+            render(pin, dict(old, material_sha256='changed'))
+
     def test_later_selection_uses_visible_history_and_new_inclusions(self):
         from publish_snapshot import verify_reader_selection
         candidates = {d: {'record': {'journal': 'N'}, 'decision': {'doi': d, 'category': 'core'}}

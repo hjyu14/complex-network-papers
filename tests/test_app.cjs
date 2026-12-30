@@ -37,7 +37,17 @@ class Node {
 }
 const collectionConfig = JSON.parse(fs.readFileSync(path.join(__dirname, '../config/sources.json'), 'utf8'));
 const selection = JSON.parse(reportText('config/collection-selection.json'));
-const laterRemovals = new Set(selection.reader_revisions.flatMap(r=>Object.keys(r.removed)));
+const laterRemovals = new Set();
+const readerInclusions = new Map();
+for (const rev of selection.reader_revisions) {
+  for (const doi of Object.keys(rev.removed)) laterRemovals.add(doi);
+  for (const doi of Object.keys(rev.restored ?? {})) assert.ok(laterRemovals.delete(doi));
+  for (const [doi,pin] of Object.entries(rev.inclusions ?? {})) {
+    const raw = reportText(pin.file);
+    assert.equal(require('node:crypto').createHash('sha256').update(raw).digest('hex'),pin.sha256);
+    readerInclusions.set(doi,JSON.parse(raw));
+  }
+}
 function historicalAssessments(data) {
   const audit = JSON.parse(reportText('site/data/screening-report.json'));
   assert.deepEqual(audit.collection_selection, data.collection_selection);
@@ -67,6 +77,24 @@ function setup(version = 'newflow-1', fixtureConfig = config) {
   return { node, context, data };
 }
 const ready = () => new Promise(setImmediate);
+
+test('the full collection finds both historical additions, separate from the latest update', async () => {
+  const snapshot = JSON.parse(reportText('site/data/papers.json'));
+  const {node,data} = setup('newflow-1',collectionConfig);
+  Object.assign(data,snapshot);
+  await ready();
+  node('#period').events.change({target:{value:'0'}});
+  assert.equal(node('#result-count').textContent, snapshot.papers.length+' papers');
+  for (const doi of ['10.1038/s41467-026-78228-y','10.1073/pnas.2626763123']) {
+    node('#search').events.input({target:{value:doi}});
+    assert.equal(node('#result-count').textContent,'1 paper');
+    assert.equal(node('#paper-list').children[0].children[1].children[0].textContent,
+      snapshot.papers.find(p=>p.doi===doi).title);
+    assert.ok(!snapshot.latest_update.newly_included_dois.includes(doi));
+  }
+  node('#search').events.input({target:{value:'10.1073/pnas.2612026123'}});
+  assert.equal(node('#result-count').textContent,'0 papers');
+});
 
 function setupReviews({ unavailable = false } = {}) {
   const nodes = new Map();
@@ -638,6 +666,13 @@ test('public export has notes for exactly the current included DOIs and preserve
   for (const input of data.run_inputs) {
     for (const [doi,decision] of releaseDecisions(input)) latest.set(doi,decision);
   }
+  for (const [doi,review] of readerInclusions) {
+    assert.equal(latest.get(doi).category,'excluded');
+    assert.equal(review.assessment.input_sha256,latest.get(doi).input_sha256);
+    assert.equal(review.verdict.verdict,'include');
+    assert.equal(review.verdict.doi,doi);
+    latest.set(doi,review.assessment);
+  }
   const included=[...latest.values()].filter(d => ['core','transferable_application'].includes(d.category));
   assert.deepEqual(historicalAssessments(data).map(p => p.doi).sort(),included.map(d => d.doi).sort());
   const decisions = Object.entries(selection.decisions);
@@ -657,13 +692,19 @@ test('public export has notes for exactly the current included DOIs and preserve
   }
   const later = new Set(data.run_inputs.slice(data.run_inputs.indexOf(expansion)+1).flatMap(i=>[...releaseDecisions(i).keys()]));
   assert.deepEqual(data.papers.filter(p=>!later.has(p.doi)).map(p=>p.doi).sort(),
-    selected.filter(doi=>!later.has(doi) && !laterRemovals.has(doi)).sort());
+    [...selected,...readerInclusions.keys()].filter(doi=>!later.has(doi) && !laterRemovals.has(doi)).sort());
   assert.ok([...data.papers,...data.daily_suggestions,...data.daily_suggestions_history]
     .every(p=>!laterRemovals.has(p.doi)));
   const auditRows = JSON.parse(reportText('site/data/screening-report.json')).archived_assessments;
   for (const rev of selection.reader_revisions) {
     for (const doi of Object.keys(rev.removed)) {
       const row = auditRows.find(p=>p.doi===doi);
+      if (!laterRemovals.has(doi)) {
+        assert.equal(row,undefined);
+        const restored = selection.reader_revisions.find(r=>r.restored?.[doi]);
+        assert.equal(data.papers.find(p=>p.doi===doi).assessment_sha256,restored.restored[doi]);
+        continue;
+      }
       assert.equal(row.reason_code, 'E');
       assert.equal(row.selection_cutoff, rev.cutoff);
     }
@@ -685,6 +726,7 @@ test('public export has notes for exactly the current included DOIs and preserve
 test('all thirteen journals have traced author records and enter Spotlight', () => {
   const data=JSON.parse(fs.readFileSync(path.join(__dirname,'../site/data/papers.json'),'utf8'));
   const authorRows=new Map();
+  for (const {author} of readerInclusions.values()) authorRows.set(author.metadata_sha256,author);
   for (const input of data.run_inputs) {
     const metadata=JSON.parse(reportText(`${input.run}/author-metadata.json`));
     for (const row of Object.values(metadata.records)) authorRows.set(row.metadata_sha256,row);
@@ -979,8 +1021,10 @@ test('December 24 withdrawals leave the original selection and its reading evide
   assert.deepEqual(stage.targets.map(t=>t.doi).sort(),removed);
   const decisions=releaseDecisions(input);
   for (const doi of removed) assert.equal(decisions.get(doi).category,'excluded');
-  const pick=data.daily_suggestions.find(s=>s.recommended_on==='2026-12-24');
+  const pick=JSON.parse(reportText('config/daily-suggestions.json')).entries.find(s=>s.recommended_on==='2026-12-24');
   assert.equal(pick.doi,'10.1073/pnas.2612026123');
+  assert.ok(laterRemovals.has(pick.doi));
+  assert.ok(!data.daily_suggestions.some(s=>s.doi===pick.doi));
   assert.equal(pick.publication_sha256,stage.previous_publication_sha256);
   assert.equal(pick.input_sha256,decisions.get(pick.doi).input_sha256);
   if (data.latest_update.run===input.run) {
