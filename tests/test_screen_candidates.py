@@ -23,6 +23,21 @@ class EvidenceTests(unittest.TestCase):
                   'retrieved_at': '2026-10-03T00:00:00Z', 'abstract_basis': 'crossref.abstract',
                   'abstract': 'An explicit abstract.', 'abstract_sha256': s.sha('An explicit abstract.')}
 
+    def test_publisher_link_remains_usable_when_crossref_is_null(self):
+        w = object.__new__(s.Workflow)
+        w.collection_doi = self.r['doi']
+        url = 'https://www.pnas.org/doi/10.1073/pnas.123'
+        w.records = {w.collection_doi: dict(self.r, crossref=None,
+                     publisher_records=[{'article_url':url}])}
+        w.log = s.BufferedLog([])
+        w.current_material = lambda: None
+        w.attempt('cache', None, 'missing')
+        w.attempt('crossref', None, 'http_error', http_status=404)
+        with patch.object(s, 'urlopen', side_effect=HTTPError(url,403,'Forbidden',{},None)) as request:
+            w.fetch('publisher')
+        self.assertEqual(request.call_args.args[0].full_url, url)
+        self.assertEqual(w.log.events[-1]['data']['http_status'],403)
+
     def test_identity_and_hash(self):
         s.validate_material(self.m, self.r)
         for k, v in [('doi', '10.1/wrong'), ('issns', []), ('abstract', 'Corrupted'),

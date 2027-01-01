@@ -1,6 +1,7 @@
 """Trace daily overlap candidates to effective history; never classify scientific content."""
 import argparse
 from collections import Counter
+from datetime import date, timedelta
 import json
 from pathlib import Path
 from collect_candidates import normalized_title
@@ -153,10 +154,26 @@ def editorial_revisions(current, history):
     return result
 
 
+def year_boundary_rescan(current, cutoff, prior, short):
+    """Only join Jan 1 to an audited, same-as-of Dec 31 rescan for this journal."""
+    if not cutoff or not cutoff.endswith('-12-31') or not prior:
+        return False
+    pool, audit = prior
+    start = current.pool['window_start']
+    old_windows = audit['previous_windows'].get(short, [])
+    return (start == (date.fromisoformat(cutoff) + timedelta(days=1)).isoformat()
+            and pool['window_end'] == cutoff
+            and pool.get('as_of_date') == current.pool.get('as_of_date')
+            and (pool.get('as_of_date') or '') >= current.pool['window_end']
+            and any(pool['window_start'] <= end <= cutoff for _, end in old_windows)
+            and not audit['blockers'])
+
+
 def build_audit(current, previous_runs, *, _memo=None):
     memo = {} if _memo is None else _memo
     verify_assessments(current)
     history, refs, windows, historical_waiting = {}, {}, {}, {}
+    last_audited = {}
     for index, path in enumerate(previous_runs):
         old = publication_workflow(path)
         relative = old.out.relative_to(ROOT).as_posix()
@@ -167,6 +184,7 @@ def build_audit(current, previous_runs, *, _memo=None):
         replacements = {r['doi']:r for r in prior_audit['records'] if r.get('assessment_sha256') and r['history_status']=='assessed'} if prior_audit else {}
         for journal in old.config['journals']:
             windows.setdefault(journal['short'], []).append([old.pool['window_start'],old.pool['window_end']])
+            last_audited[journal['short']] = (old.pool, prior_audit) if prior_audit else None
         for doi, deferral in awaiting_aps_publication(old).items():
             historical_waiting[doi] = {**deferral, 'run': relative}
         for d in old.assessments():
@@ -207,7 +225,8 @@ def build_audit(current, previous_runs, *, _memo=None):
                 and e['data'].get('window')==[start,end]
                 and e['data'].get('reason') and e['data'].get('authorization_source')
                 for e in current.log.events))
-        if not cutoff or not (start <= cutoff <= end or historical):
+        if not cutoff or not (start <= cutoff <= end or historical
+                              or year_boundary_rescan(current, cutoff, last_audited.get(short), short)):
             blockers.append({'journal':short,'reason':'Overlap must scan previous cutoff through current cutoff'})
         if not coverage['journals'][short]['candidate_inventory_complete']:
             blockers.append({'journal':short,'reason':'Incomplete current journal inventory'})

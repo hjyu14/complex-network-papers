@@ -12,6 +12,24 @@ from report_io import file_sha
 
 
 class CarryoverTests(unittest.TestCase):
+    def test_year_boundary_requires_same_day_audited_rescan(self):
+        from types import SimpleNamespace
+        today = '2027-01-01'
+        cutoff = '2026-12-31'
+        current = SimpleNamespace(pool=dict(window_start=today, window_end=today, as_of_date=today))
+        prior = dict(window_start=cutoff, window_end=cutoff, as_of_date=today)
+        evidence = dict(previous_windows={'J': [['2026-12-30', cutoff]]}, blockers=[])
+        def joined(p=prior, a=evidence, journal='J'):
+            return audit.year_boundary_rescan(current, cutoff, (p, a), journal)
+        self.assertTrue(joined())
+        self.assertFalse(joined(journal='K'))
+        self.assertFalse(joined(dict(prior, as_of_date=cutoff)))
+        self.assertFalse(joined(a=dict(evidence, blockers=['unresolved'])))
+        self.assertFalse(joined(a=dict(evidence, previous_windows={})))
+        self.assertFalse(audit.year_boundary_rescan(current, cutoff, None, 'J'))
+        current.pool.update(window_start='2027-01-02', window_end='2027-01-02', as_of_date='2027-01-02')
+        self.assertFalse(joined(dict(prior, as_of_date='2027-01-02')))
+
     def setUp(self):
         self.f = fixtures.RunTests(); self.f.setUp()
         self.root_patch = patch.object(audit,'ROOT',self.f.root); self.root_patch.start()

@@ -804,7 +804,7 @@ class Workflow:
             url = 'https://api.openalex.org/works/https://doi.org/'+quote(r['doi'], safe='')
         else:
             url = next((x['article_url'] for x in r.get('publisher_records', []) if x.get('article_url')),
-                       r.get('crossref', {}).get('resource', {}).get('primary', {}).get('URL'))
+                       (r.get('crossref') or {}).get('resource', {}).get('primary', {}).get('URL'))
             if not url:
                 self.attempt(channel, None, 'missing_url', next_reason='Try OpenAlex')
                 return {'result': 'missing_url'}
