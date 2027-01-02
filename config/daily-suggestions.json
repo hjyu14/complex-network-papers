@@ -6366,6 +6366,84 @@
       "assessment_sha256": "7403c7d28425551ca864b98d35a18e88af9a0beba6087b319d2579146de44cdb",
       "input_sha256": "0c1187bdaa26617fe065fe7aba674bf2482b0703b4e0f26ad5bed64d215f4488",
       "evidence_sha256": "2ce4c97adbfd5d269598d8d28b958496efdfb03d897e057d36a3e8254021c715"
+    },
+    {
+      "doi": "10.1126/sciadv.aeh9104",
+      "recommended_on": "2027-01-02",
+      "selection": "new_in_update",
+      "review_evidence_kind": "fulltext",
+      "screening_evidence_kind": "abstract",
+      "reviewed_at": "2027-01-02T11:21:12.588688+08:00",
+      "fulltext_review": {
+        "doi": "10.1126/sciadv.aeh9104",
+        "title": "Staged diffusion in urban mobility and its quantum walk characterization",
+        "version": "Science Advances 13 (1), eaeh9104, 1 January 2027, version of record",
+        "source_url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeh9104?download=true",
+        "source_kind": "publisher_fulltext",
+        "pages": 13,
+        "read_scope": "Read the 12 numbered pages of the article including Figs. 1–6, methods, references and end matter, plus the publisher citation sheet (PDF page 13). No separate supplementary file review or replication.",
+        "reviewed_at": "2027-01-02T11:21:12.588688+08:00",
+        "sha256": "04dd2282122eb9bda41e587e1afd3144874b7a096c0149cab6dafabb756a5064"
+      },
+      "question": {
+        "zh": "整段轨迹看似超扩散，为什么走到后半程却慢了下来？",
+        "en": "How can a trip look superdiffusive overall yet spread more slowly later on?"
+      },
+      "reading_comment": {
+        "zh": [
+          "把图 3B 和 3C 并排看。给整段均方位移曲线拟合一个指数，12 座城市里有 11 座超过 1。沿曲线逐段看斜率，却能看见它从峰值落到 1 以下。",
+          "再看图 4D。转折后，32 个城市与活动范围的组合里，有 31 组步速降低，全部 32 组的相邻记录时间间隔都变长了。"
+        ],
+        "en": [
+          "Compare Fig. 3B with Fig. 3C. A single exponent fitted to the entire mean squared displacement curve exceeds one in 11 of 12 cities. The local slope on log axes tells a different story. It peaks and then drops below one.",
+          "Now look at Fig. 4D. After the transition, step speed fell in 31 of 32 city and activity-range groups. The gap between successive observations grew in all 32."
+        ]
+      },
+      "reasons": [
+        {
+          "heading": {
+            "zh": "转折如何定义",
+            "en": "Pinpoint the transition"
+          },
+          "text": {
+            "zh": "作者按回转半径分组，把超扩散后瞬时指数第一次低于 1 的采样时刻记为转折点。比较城市时，采样间隔也值得检查。",
+            "en": "The authors grouped trajectories by radius of gyration and marked the first sampled drop below one after superdiffusion. Check the sampling interval when comparing cities."
+          }
+        },
+        {
+          "heading": {
+            "zh": "路网怎样进入模型",
+            "en": "Follow the roads"
+          },
+          "text": {
+            "zh": "图 5 把路口作为节点，按路段长度的倒数赋权。图 6 比较模型和数据时，起点、时间尺度和振幅都参与了拟合。",
+            "en": "In Fig. 5, intersections become nodes and shorter roads receive larger weights. The fits in Fig. 6 involved choosing a starting node, a time scale and an amplitude."
+          }
+        },
+        {
+          "heading": {
+            "zh": "留出哪些数据",
+            "en": "What was held out?"
+          },
+          "text": {
+            "zh": "作者在同一条曲线内部每隔三个点留出一个。模型要补齐的是曲线中间的空白，换到另一座城市能否预测仍待检验。",
+            "en": "The authors withheld every third interior point on each curve. This tests interpolation within a curve. Prediction in a new city remains an open question."
+          }
+        }
+      ],
+      "audience": {
+        "zh": "适合研究空间网络、图上游走和人类出行的读者。",
+        "en": "For readers studying spatial networks, walks on graphs or human mobility."
+      },
+      "reading_caveat": {
+        "zh": "已读 Science Advances 正式版全部 12 页及书目页，核对图 1–6。轨迹来源包括模拟数据。量子游走是数学模型，拟合吻合不能确定个人决策机制。未另读补充材料或复现实验。",
+        "en": "I read the 12-page Science Advances article and its citation page and checked Figs. 1–6. The datasets include simulated trajectories. The quantum walk is a mathematical model. Its fit cannot identify how individuals make decisions. I did not review the separate supplement or replicate the analysis."
+      },
+      "source_run": "reports/runs/2027-01-01-to-02-01",
+      "publication_sha256": "75776e4785f4f5bf5294589f1102d55a1b443f2eb7fe97b4d6a55fed5ba58e3e",
+      "assessment_sha256": "c22e103526fe2cf380097958d4af337f065ce067e40fac0f642933799f46d936",
+      "input_sha256": "ab92a57e092706052b3a32339bca7ae40ca70500dacc920d48c074f31217c770",
+      "evidence_sha256": "637eaf7bf08346a66296881c134a0589c9aee674d176957698d8aff1e36ce670"
     }
   ],
   "revisions": [
